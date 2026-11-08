@@ -16,6 +16,9 @@
     - Added netherite scraps & netherite ingots to nether fortress loot tables 
     - Added necromium ingots to JNE Sanctum loot tables 
 
+- Heart Crystals
+    - Heart lanterns are crafted with stone instead of silver
+
 - Farmer's Delight
     - Dough changes!
         - 4 wheats OR Flour Create can be used to craft 2 doughs. 
