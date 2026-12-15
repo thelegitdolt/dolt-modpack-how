@@ -9,7 +9,7 @@
 [ADDON] DelightoFlight-1.21.1-1.4.3.jar
 [ADDON] MyNethersDelight-1.21.1-1.10.4.1.jar
 [ADDON] QuarkOddities-1.21.1.jar
-[ADDON] abnormals_delight-1.21.1-6.0.3.jar
+[ADDON] abnormals_delight-1.21.1-6.1.0.jar
 [ADDON] doom_and_gloom-3.0.2-forge.jar
 [ADDON] dye-the-world-3.0.2.jar
 [ADDON] farmersrespite-1.21.1-3.0.1.jar
@@ -46,12 +46,12 @@
 [CONTENT] Quark-4.1-490.jar
 [CONTENT] abundant_atmosphere-1.21.1-2.0.0-beta2-neoforge.jar
 [CONTENT] alexscaves-2.0.4.jar
-[CONTENT] atmospheric-1.21.1-7.0.1.jar
-[CONTENT] autumnity-1.21.1-6.0.1.jar
+[CONTENT] atmospheric-1.21.1-7.1.0.jar
+[CONTENT] autumnity-1.21.1-6.1.1.jar
 [CONTENT] beta-immersiveenchanting-6.0.1-neoforge-1.21.1.jar
 [CONTENT] blasted_barrens-1.21.1-2.0.2.jar
 [CONTENT] buzzier_bees-1.21.1-7.0.1.jar
-[CONTENT] caverns_and_chasms-1.21.1-3.0.1.jar
+[CONTENT] caverns_and_chasms-1.21.1-3.1.0.jar
 [CONTENT] cherishedworlds-neoforge-10.1.1+1.21.1.jar
 [CONTENT] clayworks-1.21.1-4.0.3.jar
 [CONTENT] clutternomore-neoforge-3.1.5+1.21.1.jar
@@ -60,7 +60,7 @@
 [CONTENT] creaturefeature-1.3.0.jar
 [CONTENT] darkerdepths-2.1.6.jar
 [CONTENT] dye-depot-1.21.1-neoforge-2.1.3.jar
-[CONTENT] environmental-1.21.1-5.0.1.jar
+[CONTENT] environmental-1.21.1-5.1.1.jar
 [CONTENT] etcetera-neoforge-1.21.1-2.3.0.jar
 [CONTENT] etched-5.1.0.jar
 [CONTENT] everycomp-1.21-2.11.62-neoforge.jar
@@ -75,7 +75,7 @@
 [CONTENT] naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar
 [CONTENT] neapolitan-1.21.1-6.0.1.jar
 [CONTENT] nirvana-forge-2.0.11.jar
-[CONTENT] nomansland-1.6.3.jar
+[CONTENT] nomansland-1.6.4.jar
 [CONTENT] peaceless-1.0.jar
 [CONTENT] pet_cemetery-1.21.1-3.0.1.jar
 [CONTENT] piglinproliferation-1.21.1-2.0.16.jar
@@ -86,7 +86,7 @@
 [CONTENT] supplementaries-1.21.1-4.1.4-neoforge.jar
 [CONTENT] the_beyond-1.0.2.jar
 [CONTENT] tolerable_creepers-neoforge-1.21.1-2.3.0.jar
-[CONTENT] upgrade_aquatic-1.21.1-7.0.2.jar
+[CONTENT] upgrade_aquatic-1.21.1-7.0.3.jar
 [CONTENT] wallpapers_continued_1.0.0.jar
 [CONTENT] windswept-1.21.1-4.0.4.jar
 [CONTENT] woodworks-1.21.1-4.0.2.jar
@@ -99,7 +99,7 @@
 [MINOR] architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar
 [MINOR] berry_good-1.21.1-8.0.2.jar
 [MINOR] betterdays-1.21.1-3.3.6.3-NEOFORGE.jar
-[MINOR] boatload-1.21.1-6.1.1.jar
+[MINOR] boatload-1.21.1-6.1.3.jar
 [MINOR] carryon-neoforge-1.21.1-2.2.6.13.jar
 [MINOR] change_of_cart-1.21.1-3.0.1.jar
 [MINOR] connectiblechains-2.6.1+1.21.1-neoforge.jar
@@ -164,7 +164,7 @@
 {LIB} asphodel_api-1.4.2+1.21.1-neoforge.jar
 {LIB} balm-neoforge-1.21.1-21.0.68.jar
 {LIB} biolith-neoforge-3.0.14.jar
-{LIB} blueprint-1.21.1-8.2.1.jar
+{LIB} blueprint-1.21.1-8.2.4.jar
 {LIB} bookshelf-neoforge-1.21.1-21.1.81.jar
 {LIB} citadel-2.7.1-1.21.1.jar
 {LIB} cloth-config-15.0.140-neoforge.jar

@@ -1,0 +1,27 @@
+	[items.boats]
+		#If the model of boats and large boats should have their corners filled in, for a more cubed look (requires restart)
+		"Boat model corners" = false
+		#If a boat item with a banner attached will display the banner info in the tooltip
+		"Display banner in tooltip" = true
+
+	[items.vehicles]
+		#In this context, 'vehicle' refers to both boats and minecarts, not just boats
+		#If a named vehicle will render a name tag when hovering over the entity
+		#This occurs in vanilla, but is disabled here because of the vehicle naming feature
+		"Display vehicle name tag" = false
+
+		[items.vehicles.chests]
+			#If a vehicle item with a chest will display the chest name in the tooltip
+			"Display chest name in tooltip" = false
+			#If a vehicle item with a chest will have a dynamic item name based on the chest
+			#(i.e. 'Spruce Boat with Acacia Chest'
+			#This will likely not work properly for many languages
+			"Dynamic chest vehicle item name" = true
+			#If a vehicle item with a chest will display an overlay of the chest on its item model (may require restart)
+			"Display chest variant overlay" = true
+
+		[items.vehicles.cushions]
+			#If a vehicle item with a cushion will display the cushion name in the tooltip
+			"Display cushion name in tooltip" = true
+			#If a vehicle item with a cushion will display an overlay of the cushion on its item model (may require restart)
+			"Display cushion overlay" = true

@@ -1,6 +1,11 @@
 	[items.boats]
 		"Furnace boats" = true
 		"Large boats" = true
+		#If rarely, when boats fall, they break into planks and sticks (vanilla feature, removed in 1.21.1)
+		"Boat fall damage" = false
+		#If Boats should have place, hit, and break sounds
+		#These sounds are taken from their plank's sounds
+		"Boat sounds" = true
 
 		[items.boats.banners]
 			#If banners can be put on boats by right-clicking to look like a sail
@@ -8,12 +13,18 @@
 			#If a boat will drop its equipped banner when broken
 			#If false, the boat will retain the banner as an item and have it the next time it is placed
 			"Boat banners drop when broken" = false
+			#If banners can be put on boats in the crafting table
+			"Banner boat crafting recipe" = true
 
 	[items.vehicles]
 		#In this context, 'vehicle' refers to both boats and minecarts, not just boats
 		#If named vehicles will display their name on either side of their model
 		#The text can also be dyed with dyes and made to glow with glow ink
 		"Vehicle naming" = true
+		#If shift right-clicking a vehicle with a chest, furnace, or other allowed content in hand will place it in the vehicle in-world
+		"Place items in vehicles" = true
+		#If shift right-clicking a vehicle that has a chest, furnace, or other content with a pickaxe or axe respectively will remove it in-world 
+		"Remove items from vehicles" = true
 
 		[items.vehicles.chests]
 			#If vehicles with chests will render the specific chest variant they were crafted with
@@ -33,3 +44,5 @@
 			"Vehicle cushions drop when broken" = false
 			#If non-player entities can not get into vehicles with cushions
 			"Vehicle cushions prevent riders" = true
+			#If cushions can be put on vehicles in the crafting table
+			"Vehicle cushion crafting recipe" = true

@@ -37,6 +37,9 @@
 		# Default: 10
 		# Range: > 0
 		"Maximum rat pack size" = 10
+		# Default: 320
+		# Range: -64 ~ 320
+		"Rat max spawn height" = 320
 
 	[blocks.fragile_stone]
 		#If ores next to or within Fragile Stone and Deepslate fall when the neighbor blocks crumble

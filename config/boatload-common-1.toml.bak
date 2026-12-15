@@ -1,0 +1,35 @@
+	[items.boats]
+		"Furnace boats" = true
+		"Large boats" = true
+
+		[items.boats.banners]
+			#If banners can be put on boats by right-clicking to look like a sail
+			"Banner boats" = true
+			#If a boat will drop its equipped banner when broken
+			#If false, the boat will retain the banner as an item and have it the next time it is placed
+			"Boat banners drop when broken" = false
+
+	[items.vehicles]
+		#In this context, 'vehicle' refers to both boats and minecarts, not just boats
+		#If named vehicles will display their name on either side of their model
+		#The text can also be dyed with dyes and made to glow with glow ink
+		"Vehicle naming" = true
+
+		[items.vehicles.chests]
+			#If vehicles with chests will render the specific chest variant they were crafted with
+			"Variant chest vehicles" = true
+			#If additional non-wooden chests can be put in vehicles
+			#Anything in #boatload:additional_chests_allowed_in_vehicles, which by default is only Ender Chests
+			"Additional chests vehicles" = true
+			#If the aforementioned additional chest vehicles will show up in Creative mode
+			"Additional chest vehicle in Creative" = true
+
+		[items.vehicles.cushions]
+			#If wool carpets can be put on vehicles by right-clicking to give the boat a cushion
+			#This will be changed to use actual cushions in 26.3+
+			"Vehicle cushions" = true
+			#If a vehicle will drop its equipped cushion when broken
+			#If false, the vehicle will retain the cushion as an item and have it the next time it is placed
+			"Vehicle cushions drop when broken" = false
+			#If non-player entities can not get into vehicles with cushions
+			"Vehicle cushions prevent riders" = true

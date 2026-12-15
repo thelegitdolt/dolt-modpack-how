@@ -1,3 +1,13 @@
-	[tweaks.foul_berries]
+	[blocks.foul_berries]
 		#If Foul Berry Bushes require pips to place, to prevent accidental placement (requires Berry Good)
 		"Foul Berries require pips" = true
+
+	[blocks.maple_log]
+		#If stripping Maple Logs with an axe can create Sappy Maple Logs
+		"Sappy Maple Logs" = true
+		#The base chance for a Maple Log to have sap when stripped
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		"Sappy Maple Log chance" = 0.25
+		#If Fortune affects the odds for a Maple Log to have sap when stripped
+		"Fortune affects Maple Logs" = true

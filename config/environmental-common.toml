@@ -77,3 +77,5 @@
 [blocks]
 	#Cacti generate with a Cactus Bobble on top to prevent natural growth
 	"Cactus bobble" = true
+	#If Pink Petals can spread to nearby blocks when Bone Meal is used on them instead of always popping a new item
+	"Pink Petals spread with Bone Meal" = true
