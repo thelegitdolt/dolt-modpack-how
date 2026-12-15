@@ -36,7 +36,7 @@ val hoe = <item:caverns_and_chasms:copper_hoe>;
         [ing, ing], [RUtil.air, stick], [RUtil.air, stick]
     ]);
 
-val knife = <item:abnormals_delight:copper_knife>;
+val knife = <item:caverns_and_chasms:copper_knife>;
 craftingTable.addShaped("john_copper_knife_knife_good", knife, [
     [ing], [stick]
 ]);
@@ -67,7 +67,7 @@ val boots = <item:caverns_and_chasms:copper_boots>;
 for i in CUtil.coppers {
     craftingTable.removeByName("caverns_and_chasms:" + i + "copper_pickaxe");
     craftingTable.removeByName("caverns_and_chasms:" + i + "copper_axe");
-    craftingTable.removeByName("abnormals_delight:" + i + "copper_knife");
+    craftingTable.removeByName("caverns_and_chasms:" + i + "copper_knife");
     craftingTable.removeByName("caverns_and_chasms:" + i + "copper_shovel");
     craftingTable.removeByName("caverns_and_chasms:" + i + "copper_sword");
     craftingTable.removeByName("caverns_and_chasms:" + i + "copper_hoe");

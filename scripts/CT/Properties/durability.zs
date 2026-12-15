@@ -59,7 +59,7 @@ DebugUtil.startScript("properties/durability");
 <item:caverns_and_chasms:silver_helmet>.definition.maxDamage = 256;
 <item:caverns_and_chasms:silver_leggings>.definition.maxDamage = 256;
 <item:caverns_and_chasms:silver_boots>.definition.maxDamage = 256;
-<item:abnormals_delight:silver_knife>.definition.maxDamage = 128;
+<item:caverns_and_chasms:silver_knife>.definition.maxDamage = 128;
 		#Necromium
 <item:caverns_and_chasms:necromium_hoe>.definition.maxDamage = 4096;
 <item:caverns_and_chasms:necromium_pickaxe>.definition.maxDamage = 4096;
@@ -70,7 +70,7 @@ DebugUtil.startScript("properties/durability");
 <item:caverns_and_chasms:necromium_helmet>.definition.maxDamage = 1664;
 <item:caverns_and_chasms:necromium_leggings>.definition.maxDamage = 1664;
 <item:caverns_and_chasms:necromium_boots>.definition.maxDamage = 1664;
-<item:abnormals_delight:necromium_knife>.definition.maxDamage = 4096;
+<item:caverns_and_chasms:necromium_knife>.definition.maxDamage = 4096;
 		#Netherite
 
 
@@ -153,7 +153,7 @@ for i in CUtil.coppers {
 	<item:caverns_and_chasms:${i}copper_pickaxe>.definition.maxDamage = 544;
 	<item:caverns_and_chasms:${i}copper_hoe>.definition.maxDamage = 544;
 	<item:caverns_and_chasms:${i}copper_axe>.definition.maxDamage = 544;
-	<item:abnormals_delight:${i}copper_knife>.definition.maxDamage = 544;
+	<item:caverns_and_chasms:${i}copper_knife>.definition.maxDamage = 544;
 
 	<item:caverns_and_chasms:${i}copper_chestplate>.definition.maxDamage = 640; 
 	<item:caverns_and_chasms:${i}copper_helmet>.definition.maxDamage = 640; 
