@@ -1,11 +1,48 @@
-
 [general]
 	tooltip_hints = true
-	custom_configured_screen = true
+	#Makes dynamically generated assets depend on texture packs too and not just vanilla files
+	texture_pack_support = false
+	#Allowed Values: ALWAYS, CACHED, CACHED_ZIPPED, NEVER
+	dynamic_assets_generation_mode = "CACHED"
+
+[sign]
+	#Gives signs a pixel consistent model and texture. Also affects other mods. This also makes them use a Block Model, making them render much much much faster than as block entities
+	pixel_consistent = true
+	#A scalar multiplier that will be applied to sign text making it brighter, supposedly more legible
+	# Default: 1.2
+	# Range: 0.0 ~ 5.0
+	text_color_multiplier = 1.2
+	#A list of sign blocks that will NOT be affected by the pixel consistent sign setting
+	sign_blacklist = []
+
+[projectiles]
+	#Makes snowballs render in 3D
+	snowball_3d = false
+	#Makes snowballs leave a trail of snowflakes and spawn more of them on hit
+	extra_particles = true
+	#Makes slimeballs render in 3D (supplementaries only)
+	slimeball_3d = true
+	#Makes Environmental mud balls render in 3D (environmental only)
+	mudball_3d = false
+	#Makes ghast & blazes fireballs render in 3D
+	fireball_3d = true
+	#Makes ghast & blazes fireballs leave a trail of particles when moving
+	ghast_fireball_trail = true
+	#Makes dragon fireballs leave a trail of particles when moving
+	dragon_fireball_trail = true
+	#Makes 3D charges tumble in the air when moving
+	charges_tumble = true
+	#Makes 3D snowballs, slimeballs (supp compat) and mud balls (environmental compat) tumble in the air when moving
+	projectiles_tumble = false
+
+	[projectiles.dragon_fireball]
+		#Makes dragon's breath particles emissive to better match new visuals
+		dragon_breath_emissive = true
 
 [lily_pad]
 	#set to 0 tho have lilypads at the same exact position as vanilla.negative numbers will place them in their own blockspace right below avoiding any clipping.best of both worlds at default as its barely within its space
-	#Range: -1.0 ~ 1.0
+	# Default: -0.016625
+	# Range: -1.0 ~ 1.0
 	y_offset = -0.016625
 
 [bell]
@@ -27,7 +64,8 @@
 
 [hanging_sign]
 	#Scale of items on hanging signs (unit is in pixel they would occupy). Set to 8 to better match the pixels on the sign
-	#Range: 0.0 ~ 32.0
+	# Default: 10.0
+	# Range: 0.0 ~ 32.0
 	item_pixel_scale = 10.0
 	#Makes signs swing!
 	swinging_signs = true
@@ -35,19 +73,20 @@
 	sign_attachment = true
 
 	[hanging_sign.swing_physics]
-		min_angle = 0.79999995
+		min_angle = 0.7999999523162842
 		collision_force = 15.0
-		damping = 0.525
+		damping = 0.5249999761581421
 		collision_inertia = 1.0
 		collision_considers_entity_hitbox = true
-		frequency = 0.6
+		frequency = 0.6000000238418579
 		max_angle = 60.0
 
 [lantern]
 	#Makes wall lantern use a simple block model instead of the animated tile entity renderer. This will make them render much faster but will also remove the animationNote that this option only affect lanterns close by as the one far away render as fast by default
 	fast_lanterns = false
 	#Size lanterns when held in hand
-	#Range: 0.0 ~ 2.0
+	# Default: 0.625
+	# Range: 0.0 ~ 2.0
 	lantern_item_size = 0.625
 	#Gives a special animation to lanterns when held in hand
 	lantern_item_holding = true
@@ -55,12 +94,12 @@
 	lantern_item_holding_up = false
 
 	[lantern.swing_physics]
-		min_angle = 0.79999995
+		min_angle = 0.7999999523162842
 		collision_force = 15.0
-		damping = 0.525
+		damping = 0.5249999761581421
 		collision_inertia = 1.0
 		collision_considers_entity_hitbox = true
-		frequency = 0.6
+		frequency = 0.6000000238418579
 		max_angle = 60.0
 
 [cauldron]
@@ -69,52 +108,62 @@
 
 [jukebox]
 	#Use the new jukebox model
-	new_model = false
+	new_model = true
 	#Makes jukebox disc spin while playing
-	disc_spin = false
+	disc_spin = true
+
+	[jukebox.disc_spin_pivot]
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		x = 8.0
+		# Default: 15.25
+		# Range: 0.0 ~ 16.0
+		y = 15.25
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		z = 8.0
 
 [misc]
 	#Gives a special animation to torches when held in hand
 	torch_item_holding = true
 	#Size lanterns when held in hand
-	#Range: 0.0 ~ 2.0
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
 	torch_item_size = 1.0
+	#Renders a flame particle on top of held torches
+	torch_item_flame = false
 	#Gives a special animation to supplementaries candle holders when held in hand
 	candle_holder_item_holding = true
-	#Size lanterns when held in hand
-	#Range: 0.0 ~ 2.0
-	handle_holder_item_size = 0.625
+	#Size of candle holders when held in hand
+	# Default: 0.625
+	# Range: 0.0 ~ 2.0
+	candle_holder_item_size = 0.625
 	#Makes Torch and Lantern holding animation be fixed, not changing with player facing
 	fixed_holding_animations = false
 	#Prevents campfire smoke from rendering if there is a solid block above it
 	campfire_smoke_through_blocks = false
+	#Gives the villager trade buttons the same look loom and stonecutter buttons have
+	villager_trade_buttons = true
+	#Shuts up the experimental settings warning screen
+	disable_experimental_warning = true
 
-[sign]
-	#Gives signs a pixel consistent model and texture. Also affects other mods. This also makes them use a Block Model, making them render much much much faster than as block entities
-	pixel_consistent = true
-	#A scalar multiplier that will be applied to sign text making it brighter, supposedly more legible
-	#Range: 0.0 ~ 5.0
-	text_color_multiplier = 1.2
-	#A list of sign blocks that will NOT be affected by the pixel consistent sign setting. Use full registry names separated by commas
-	sign_blacklist = []
+	[misc.treading_water_swim]
+		#Players and humanoid mobs move their arms and legs like swimming when upright in water
+		enabled = true
+		#Spread legs a bit sideways while swimming upright
+		leg_splay = false
 
-[projectiles]
-	#Makes snowballs render in 3D
-	snowball_3d = true
-	#Makes ghast & blazes fireballs render in 3D
-	fireball_3d = true
-	#Makes ghast & blazes fireballs leave a trail of particles when moving
-	ghast_fireball_trail = true
-	#Makes dragon fireballs leave a trail of particles when moving
-	dragon_fireball_trail = true
-	#Makes 3D charges tumble in the air when moving
-	charges_tumble = true
-	#Makes 3D snowballs and slimeballs (supp compat) tumble in the air when moving
-	projectiles_tumble = false
-	#Makes slimeballs render in 3D (supplementaries only)
-	slimeball_3d = true
+[hotbar]
+	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
+	raise_bar = false
 
-	[projectiles.dragon_fireball]
-		#Makes dragon's breath particles emissive to better match new visuals
-		dragon_breath_emissive = true
-
+	[hotbar.slot_animation]
+		#Makes the selected hotbar slot slide to its new position. Higher is faster, 0 for vanilla behavior
+		# Default: 2.5
+		# Range: 0.0 ~ 5.0
+		speed = 2.5
+		#If the hotbar slot animation wraps around the edges
+		wrap = true
+		#Draws the sliding selection in front of or behind the items. AUTO puts it behind when the selection texture has a background
+		#Allowed Values: AUTO, FOREGROUND, BACKGROUND
+		layer = "AUTO"

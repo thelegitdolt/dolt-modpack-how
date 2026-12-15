@@ -17,7 +17,7 @@ val pumpkins = [
 ];
 
 for i in pumpkins {
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:${i}>); 
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:${i}>);
 }
 
 val cactus = [
@@ -27,10 +27,10 @@ val cactus = [
 ];
 
 for i in cactus {
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:${i}>); 
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:${i}>);
 }
 
-<tag:blocks:farmersdelight:mineable/knife>.addId(<resource:atmospheric:barrel_cactus>); 
+<tag:block:farmersdelight:mineable/knife>.addId(<resource:atmospheric:barrel_cactus>);
 
 val fleshies = [
     "caverns_and_chasms:rotten_flesh_block",
@@ -82,16 +82,16 @@ val fleshies = [
 ]; 
 
 for i in fleshies {
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:${i}>); 
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:${i}>);
 }
 
 for color in TLUtil.colors {
     if (color != "black") {
-        <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:dye_depot:${color}_dye_basket>);
+        <tag:block:farmersdelight:mineable/knife>.addId(<resource:dye_depot:${color}_dye_basket>);
     }
 }
 for weirdColor in TLUtil.dyeDepotColors {
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:dye_depot:${weirdColor}_dye_basket>);
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:dye_depot:${weirdColor}_dye_basket>);
 }
 
 
@@ -102,7 +102,7 @@ val fiberies = [
 
 for i in fiberies {
     
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:${i}>); 
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:${i}>);
 }
 
 val foodies = [
@@ -111,7 +111,7 @@ val foodies = [
 ]; 
 
 for i in foodies {
-    <tag:blocks:farmersdelight:mineable/knife>.addId(<resource:${i}>); 
+    <tag:block:farmersdelight:mineable/knife>.addId(<resource:${i}>);
 }
 
 val sculkers = [
@@ -124,7 +124,7 @@ val sculkers = [
 ];
 
 for i in sculkers {
-    <tag:blocks:farmersdelight:mineable/knife>.removeId(<resource:${i}>);
+    <tag:block:farmersdelight:mineable/knife>.removeId(<resource:${i}>);
 }
 
 TLUtil.endScript("tags/farmers_delight/mineable_knife"); 

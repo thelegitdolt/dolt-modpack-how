@@ -1,59 +1,48 @@
-
-[sunflower-changes]
-	#Whether vanilla Sunflowers are replaced by new ones that follow the sun and give Sunflower Seeds.
-	sunflower_replacement = true
-
-[spawn-general]
-	#Whether Spawn items are added to the Minecraft creative tabs.
+[spawn_general]
+	#config.spawn.add_onto_tabs.tooltip
 	add_onto_tabs = true
-	#Whether Spawn items are all found in a spawn tab.
+	#config.spawn.creative_tab.tooltip
 	creative_tab = true
-	#Whether Spawn Spawn Eggs are all found in a different tab and aren't present in the spawn tab.
+	#config.spawn.spawn_egg_tab.tooltip
 	spawn_egg_tab = false
-	#Whether Chests locked by an octopus can't be broken by non-owner players. If enabled, they can still be broken with explosives
+	#config.spawn.unbreakable_locked_chests.tooltip
 	unbreakable_locked_chests = true
+	#config.spawn.fly_particle_mode.tooltip
+	#Allowed Values: BATCH, INDIVIDUAL
+	fly_particle_mode = "INDIVIDUAL"
 
-[parrot-changes]
-	#Whether you only dismount Parrots while shifting in the air.
-	parrot_dismounting_changes = true
-
-[turtle-changes]
-	#Whether Turtles have a chance of spawning with barnacles covering their shell.
+[vanilla_additions]
+	#config.spawn.barnacle_turtle.tooltip
 	barnacle_turtle = true
-
-[evoker-changes]
-	#Whether Evokers turn Blue Footed Boobies into Red Footed Boobies.
-	evoker_booby_transformation = true
-
-[fish-changes]
-	#Whether Fish only spawn in the pools rather than the ocean in Tide Pools.
-	fish_tide_pool_spawning_change = true
-	#Whether Fish have a chance of swimming towards Stranded.
+	#config.spawn.fish_follow_stranded.tooltip
 	fish_follow_stranded = true
-	#Whether Fish have a chance of swimming towards Sea Cows.
+	#config.spawn.fish_follow_sea_cows.tooltip
 	fish_follow_sea_cows = true
-
-[skeleton-changes]
-	#Whether Skeletons convert into Barbed after sitting in the water for a while.
+	#config.spawn.skeleton_convert_into_barbed.tooltip
 	skeleton_convert_into_barbed = true
-
-[drowned-changes]
-	#Whether Drowneds can spawn on land at night in biomes marked as #spawns_water_hostiles_on_land. If disabled, make sure to also remove them from the #overridden_spawns tag.
-	drowned_placement_changes = true
-	#Whether Baby Drowned killed when riding a Seahorse drop a new disc.
+	#config.spawn.seahorse_jockeys_drop_disc.tooltip
 	seahorse_jockeys_drop_disc = true
-
-[creeper-changes]
-	#Whether Creepers killed by a Barb drop a new Disc.
+	#config.spawn.creeper_drops_barbaric.tooltip
 	creeper_drops_barbaric = true
 
-[aggression-changes-and-additions]
-	#Whether Wolves hunt Dodos.
-	wolves_hunt_dodos = true
-	#Whether Cats hunt Dodos.
-	cats_hunt_dodos = true
-	#Whether Ocelots hunt Dodos.
-	ocelots_hunt_dodos = true
-	#Whether Polar Bears hunt Seals.
-	polar_bears_hunt_seals = true
+[vanilla_changes]
+	#config.spawn.sunflower_replacement.tooltip
+	sunflower_replacement = true
+	#config.spawn.parrot_dismounting_changes.tooltip
+	parrot_dismounting_changes = true
+	#config.spawn.evoker_booby_transformation.tooltip
+	evoker_booby_transformation = true
+	#config.spawn.fish_tide_pool_spawning_change.tooltip
+	fish_tide_pool_spawning_change = true
+	#config.spawn.drowned_placement_changes.tooltip
+	drowned_placement_changes = true
 
+[aggression_additions]
+	#config.spawn.wolves_hunt_dodos.tooltip
+	wolves_hunt_dodos = true
+	#config.spawn.cats_hunt_dodos.tooltip
+	cats_hunt_dodos = true
+	#config.spawn.ocelots_hunt_dodos.tooltip
+	ocelots_hunt_dodos = true
+	#config.spawn.polar_bears_hunt_seals.tooltip
+	polar_bears_hunt_seals = true

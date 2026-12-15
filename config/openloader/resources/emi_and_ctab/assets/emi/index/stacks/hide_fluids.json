@@ -3,293 +3,212 @@
   "removed": [
     {
       "type": "fluid",
-      "id": "sob:sunrise_seltzer",
-      "amount": 0
+      "id": "minecraft:water"
     },
     {
       "type": "fluid",
-      "id": "sob:eumozz_cheese",
-      "amount": 0
+      "id": "dolts_metadelights:wardenzola"
     },
     {
       "type": "fluid",
-      "id": "sob:portal_drink",
-      "amount": 0
+      "id": "minecraft:lava"
     },
     {
       "type": "fluid",
-      "id": "sob:creeper_drink",
-      "amount": 0
+      "id": "netherexp:ectoplasm"
     },
     {
       "type": "fluid",
-      "id": "sob:pale_daiquiri",
-      "amount": 0
+      "id": "delighto_flight:charged_rose_tea"
     },
     {
       "type": "fluid",
-      "id": "sob:root_beer",
-      "amount": 0
+      "id": "create:potion"
     },
     {
       "type": "fluid",
-      "id": "sob:bitter_tea",
-      "amount": 0
+      "id": "create:tea"
     },
     {
       "type": "fluid",
-      "id": "sob:aloe_tea",
-      "amount": 0
+      "id": "alexscaves:acid"
     },
     {
       "type": "fluid",
-      "id": "sob:tequila",
-      "amount": 0
+      "id": "alexscaves:purple_soda"
     },
     {
       "type": "fluid",
-      "id": "sob:bustling_brew",
-      "amount": 0
+      "id": "supplementaries:lumisene"
     },
     {
       "type": "fluid",
-      "id": "sob:liquid_experience",
-      "amount": 0
+      "id": "oreganized:molten_lead"
     },
     {
       "type": "fluid",
-      "id": "sob:prickly_melomel",
-      "amount": 0
+      "id": "create:honey"
     },
     {
       "type": "fluid",
-      "id": "sob:death_drink",
-      "amount": 0
+      "id": "create:chocolate"
     },
     {
       "type": "fluid",
-      "id": "sob:hard_cider",
-      "amount": 0
+      "id": "farmersrespite:hot_cocoa"
     },
     {
       "type": "fluid",
-      "id": "minecraft:water",
-      "amount": 0
+      "id": "farmersrespite:melon_juice"
     },
     {
       "type": "fluid",
-      "id": "dolt_mod_how:wardenzola",
-      "amount": 0
+      "id": "farmersrespite:dandelion_tea"
     },
     {
       "type": "fluid",
-      "id": "dolt_mod_how:tequila",
-      "amount": 0
+      "id": "farmersrespite:purulent_tea"
     },
     {
       "type": "fluid",
-      "id": "minecraft:lava",
-      "amount": 0
+      "id": "farmersrespite:gamblers_tea"
     },
     {
       "type": "fluid",
-      "id": "netherexp:ectoplasm",
-      "amount": 0
+      "id": "farmersrespite:coffee"
     },
     {
       "type": "fluid",
-      "id": "delighto_flight:charged_rose_tea",
-      "amount": 0
+      "id": "farmersrespite:apple_cider"
     },
     {
       "type": "fluid",
-      "id": "sullysmod:molten_amber_fluid",
-      "amount": 0
+      "id": "brewinandchewin:honey"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:beer"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:rice_wine"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:strongroot_ale"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:egg_grog"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:mead"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:vodka"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:glittering_grenadine"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:steel_toe_stout"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:dread_nog"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:kombucha"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:saccharine_rum"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:withering_dross"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:red_rum"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:salty_folly"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:bloody_mary"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:pale_jane"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:flaxen_cheese"
+    },
+    {
+      "type": "fluid",
+      "id": "brewinandchewin:scarlet_cheese"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:green_tea"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:yellow_tea"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:black_tea"
+    },
+
+    {
+      "type": "fluid",
+      "id": "the_beyond:gellid_void"
+    },
+    {
+      "type": "fluid",
+      "id": "minecraft:milk"
+    },
+    {
+      "type": "fluid",
+      "id": "aeronautics:levitite_blend"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:melon_juice_with_milk"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:dandelion_tea_with_sugar"
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:hot_cocoa_with_milk"
+    },
+    {
+      "type": "fluid",
+      "id": "nomansland:resin_oil"
     },
     {
       "type": "fluid",
       "id": "create:potion",
-      "amount": 0
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"dolt_mod_how:generosity\"}}",
+      "amount": 1000
     },
     {
       "type": "fluid",
-      "id": "create:tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "alexscaves:acid",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "alexscaves:purple_soda",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "supplementaries:lumisene",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "oreganized:molten_lead",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "create:honey",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "create:chocolate",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:hot_cocoa",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:melon_juice",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:dandelion_tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:purulent_tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:gamblers_tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:coffee",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:apple_cider",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:honey",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:beer",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:rice_wine",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:strongroot_ale",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:egg_grog",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:mead",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:vodka",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:glittering_grenadine",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:steel_toe_stout",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:dread_nog",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:kombucha",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:saccharine_rum",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:withering_dross",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:red_rum",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:salty_folly",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:bloody_mary",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:pale_jane",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:flaxen_cheese",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "brewinandchewin:scarlet_cheese",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:green_tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:yellow_tea",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
-      "id": "farmersrespite:black_tea",
-      "amount": 0
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:regeneration\"}}",
+      "amount": 1000
     }
   ]
 }

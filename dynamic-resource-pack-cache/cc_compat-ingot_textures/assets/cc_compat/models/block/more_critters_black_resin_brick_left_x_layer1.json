@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_left_x_layer1",
+  "textures": {
+    "ingot": "cc_compat:block/more_critters_black_resin_brick"
+  }
+}

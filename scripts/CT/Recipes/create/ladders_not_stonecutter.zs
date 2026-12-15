@@ -26,7 +26,7 @@ function ladder(type as string) as void  {
 
 
 ladder("brass");
-ladder_real(<item:create:copper_ladder>, <tag:items:forge:ingots/copper>, <tag:items:forge:ingots/copper>, 12);
-ladder_real(<item:create:andesite_ladder>, <tag:items:forge:ingots/iron>, <tag:items:forge:nuggets/iron>);
+ladder_real(<item:create:copper_ladder>, <tag:item:c:ingots/copper>, <tag:item:c:ingots/copper>, 12);
+ladder_real(<item:create:andesite_ladder>, <tag:item:c:ingots/iron>, <tag:item:c:nuggets/iron>);
 
 DebugUtil.endScript("recipes/create/ladders_not_stonecutter"); 

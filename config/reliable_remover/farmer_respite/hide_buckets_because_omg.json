@@ -1,0 +1,8 @@
+[
+    {
+        "action": "remove",
+        "patterns": [
+            "farmersrespite:.*_bucket"
+        ]
+    }
+]

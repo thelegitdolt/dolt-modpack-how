@@ -1,0 +1,44 @@
+	[farmersdelight.Ballistic]
+		#If knives can receive the Ballistic enchantment, which gives them the effect of Dungeon's Delight cleavers to be thrown. REQUIRES DUNGEON's DELIGHT.
+		"Cleaverfication Enchantment" = false
+
+	[nethersdelight.fungus_colonies]
+		#If fungus colonies should grow on normal rich soil instead of soul rich soil
+		"Rich Fungus" = true
+
+	[nethersdelight.bullet_peppers]
+		#If bullet peppers should become unplaceable, thus killing letios plants forever
+		"Kill letios plants" = true
+
+	[nethersdelight.magma_cakes]
+		#If frogs should become unable to consume magma cakes
+		"Magma Cakes Good" = false
+
+	[nethersdelight.ghasta]
+		#If the ghasta with cream should be stopped from regenerating itself
+		"Be normal ghasta" = false
+
+	[nethersdelight."hoglin mounts"]
+		#If hoglin mounts should never zombify and whatever
+		"Abnormal Hoglins" = false
+
+	["Dungeon's Delight"."Brewing and Chewing Wardenzola"]
+		#If Wardenzola Dungeons Delight Should be Brewing and Chewingified; this means that they are placeable and have a keg recipe, as well as wedges.
+		"Wardenzola Wheel" = true
+
+	[atmospheric.Oranges]
+		#If oranges can no longer be jumped on to be broken and to create a vapor cloud
+		"Normal Oranges" = true
+
+["Hunger Removal"]
+	#These are a series of tweaks intended for people who remove hunger from their mod. Not for the faint of heart.
+	#The persistence effect from atmospheric will check your speed according to how low your health is instead of your hunger.
+	"Other Criterion for Persistence" = true
+	#If quark's food tooltip will display hearts instead of chicken shanks.
+	"Hunger is gone" = false
+	#If having the vanilla Hunger effect should prevent the player from sprinting.
+	"Hunger Prevents Sprinting" = true
+	#If strawberries from neapolitan should heal you instantly instead of over time.
+	"Instahealing Strawbs" = false
+	#If the nutrition of all foods should be nerfed so they give less hunger
+	"Sweeping Nerfs to Hunger" = false

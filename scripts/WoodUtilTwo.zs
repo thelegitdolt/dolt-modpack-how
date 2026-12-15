@@ -11,7 +11,7 @@ public class WoodResourcePair {
 
      public static create(namespace as string, path as string, type as WoodTypeInstance) as WoodResourcePair {
         var pair = new WoodResourcePair(); 
-        pair.location = new ResourceLocation(namespace, path);
+        pair.location = ResourceLocation.fromNamespaceAndPath(namespace, path);
 
         var listOfItems = new stdlib.List<ResourceLocation>();
         for item in game.items {
@@ -37,12 +37,12 @@ public class WoodResourcePair {
             } return true; 
         } as function(a as ResourceLocation) as bool;
 
-        return create(namespace, path, WoodTypeInstance.create((rl) => true, newPred, new ResourceLocation("minecraft", "air"))); 
+        return create(namespace, path, WoodTypeInstance.create((rl) => true, newPred, ResourceLocation.fromNamespaceAndPath("minecraft", "air"))); 
     }
 
     public fullCopy(type as WoodTypeInstance) as WoodResourcePair {
         var pair = new WoodResourcePair();
-        pair.location = new ResourceLocation(this.location.getNamespace(), this.location.getPath()); 
+        pair.location = ResourceLocation.fromNamespaceAndPath(this.location.getNamespace(), this.location.getPath()); 
 
         var listOfItems = new stdlib.List<ResourceLocation>();
         for i in this.items {
@@ -57,15 +57,15 @@ public class WoodResourcePair {
 public class WoodTypeInstance {    
     public var mainPred as function(a as ResourceLocation) as bool: get, set = (res) => true; 
     public var otherPred as function(a as ResourceLocation) as bool: get, set = (res) => true; 
-    public var nameOverride as ResourceLocation: get, set = new ResourceLocation("minecraft", "air");
+    public var nameOverride as ResourceLocation: get, set = ResourceLocation.fromNamespaceAndPath("minecraft", "air");
 
-    private static var hierarchy = ["dolt_mod_how", "woodworks", "quark"] as string[];
-    private static var everyCompHierarchy = ["abnww", "q"] as string[];
+    private static var hierarchy = ["dolt_mod_how", "woodworks", "quark", "nomansland"] as string[];
+    private static var everyCompHierarchy = ["abnww", "q", "nml"] as string[];
 
 
     public static create(mainPred as function(a as ResourceLocation) as bool = (res) => true, 
                     otherPred as function(a as ResourceLocation) as bool = (res) => true, 
-                    nameOverride as ResourceLocation = new ResourceLocation("minecraft", "air")) as WoodTypeInstance {
+                    nameOverride as ResourceLocation = <resource:minecraft:air>) as WoodTypeInstance {
         var instance = new WoodTypeInstance();
         instance.otherPred = otherPred;
         instance.mainPred = mainPred;
@@ -145,10 +145,10 @@ public class WoodListTwo {
         "bamboo": WoodResourcePair.defaultMake("minecraft", "bamboo"),
         "mangrove": WoodResourcePair.defaultMake("minecraft", "mangrove"),
 
-        "willow": WoodResourcePair.defaultMake("environmental", "willow"),
+        "willow": WoodResourcePair.forOverlap("environmental", "willow", "nomansland"),
         "plum": WoodResourcePair.defaultMake("environmental", "plum"),
         "wisteria": WoodResourcePair.defaultMake("environmental", "wisteria"),
-        "pine": WoodResourcePair.forOverlap("environmental", "pine", "windswept"),
+        "pine": WoodResourcePair.forOverlap("environmental", "pine", "windswept", "nomansland"),
         "rosewood": WoodResourcePair.defaultMake("atmospheric", "rosewood"),
         "morado": WoodResourcePair.defaultMake("atmospheric", "morado"),
         "poise": WoodResourcePair.defaultMake("endergetic", "poise"),
@@ -157,12 +157,12 @@ public class WoodListTwo {
         "aspen": WoodResourcePair.defaultMake("atmospheric", "aspen"),
         "grimwood": WoodResourcePair.defaultMake("atmospheric", "grimwood"),
         "laurel": WoodResourcePair.defaultMake("atmospheric", "laurel"),
-        "maple": WoodResourcePair.defaultMake("autumnity", "maple"),
+        "maple": WoodResourcePair.forOverlap("autumnity", "maple", "nomansland"),
         "driftwood": WoodResourcePair.defaultMake("upgrade_aquatic", "driftwood"),
         "river": WoodResourcePair.defaultMake("upgrade_aquatic", "river"),
         "azalea": WoodResourcePair.forOverlap("caverns_and_chasms", "azalea", "quark"),
         "vessel": WoodResourcePair.defaultMake("sniffed_out", "vessel"),
-        "fir": WoodResourcePair.forOverlap("windswept", "pine", "environmental"),
+        "fir": WoodResourcePair.forOverlap("windswept", "pine", "environmental", "nomansland"),
         "holly": WoodResourcePair.defaultMake("windswept", "holly"),
         "chestnut": WoodResourcePair.defaultMake("windswept", "chestnut"),
 
@@ -294,12 +294,6 @@ public class WoodGroup {
         var a = new WoodGroup(); 
         a.blacklist = blackList;
         return a;
-    }
-    
-    public length() as usize {
-        for name, woodlist in woodLists {
-            return woodlist.map.keys.length; 
-        } return 0; 
     }
 
     public forceOverride(member as string, name as string, overrider as ResourceLocation) as WoodGroup {    

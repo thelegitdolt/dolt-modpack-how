@@ -1,0 +1,18 @@
+{
+	"pack": {
+    "description": "Overcomplicated loot tables changes :(",
+    "pack_format": 15
+  },
+	"filter": {
+    "block": [
+      {
+        "namespace": "windswept",
+        "path": "modifiers/loot_tables/underwater_ruin_small"            
+      },
+	  {
+        "namespace": "windswept",
+        "path": "modifiers/loot_tables/village_fisher"            
+      }
+    ]    
+  }
+}

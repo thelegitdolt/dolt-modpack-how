@@ -1,9 +1,0 @@
-{
-  "asset_name": "create_rose_quartz",
-  "description": {
-    "color": "#F45974",
-    "translate": "trim_material.create.rose_quartz"
-  },
-  "ingredient": "create:polished_rose_quartz",
-  "item_model_index": -1
-}

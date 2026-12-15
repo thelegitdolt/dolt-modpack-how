@@ -7,12 +7,7 @@ import crafttweaker.api.entity.effect.MobEffect;
 import crafttweaker.api.item.IItemStack;
 
 
-<item:brewinandchewin:pizza_slice>.food = <item:brewinandchewin:pizza_slice>.food.setNutrition(5);
-<item:brewinandchewin:ham_and_cheese_sandwich>.food = <item:brewinandchewin:ham_and_cheese_sandwich>.food.setNutrition(12);
-sevenLol(<item:brewinandchewin:horror_lasagna>);
-
-function sevenLol(a as IItemStack) as void {
-    a.food = a.food.setNutrition(14);
-}
+<item:brewinandchewin:pizza_slice>.definition.food = <item:brewinandchewin:pizza_slice>.food.withNutrition(5);
+<item:brewinandchewin:ham_and_cheese_sandwich>.definition.food = <item:brewinandchewin:ham_and_cheese_sandwich>.food.withNutrition(12);
 
 DebugUtil.endScript("foods/brewinandchewin/buffs"); 

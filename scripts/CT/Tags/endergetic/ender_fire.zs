@@ -11,7 +11,7 @@ val a = [
 ];
 
 for i in a {
-    <tag:blocks:endergetic:ender_fire_base_blocks>.addId(<resource:${i}>);
+    <tag:block:endergetic:ender_fire_base_blocks>.addId(<resource:${i}>);
 }
 
 TLUtil.endScript("tag/endergetic/ender_fire"); 

@@ -2,7 +2,7 @@ DebugUtil.startScript("/Recipes/suppies/welcome_mat.zs/");
     
 
 craftingTable.addShaped("welcome_mat_based", <item:supplementaries:doormat>, [
-    [<item:farmersdelight:straw>, <tag:items:minecraft:wool>, <item:farmersdelight:straw>]
+    [<item:farmersdelight:straw>, <tag:item:minecraft:wool>, <item:farmersdelight:straw>]
 ]);
 
 

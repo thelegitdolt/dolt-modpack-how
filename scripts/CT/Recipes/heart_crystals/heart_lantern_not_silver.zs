@@ -1,5 +1,5 @@
 DebugUtil.startScript("recipes/heart_crystals/heart_lantern_not_silver"); 
-craftingTable.removeByName("heart_crystals:heart_lantern_from_silver");
+craftingTable.removeByName("heart_crystals:recipes/decorations/heart_lantern_from_silver");
 
 val iron = <item:minecraft:iron_ingot>;
 

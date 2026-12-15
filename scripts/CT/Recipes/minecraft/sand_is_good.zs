@@ -4,8 +4,8 @@ DebugUtil.startScript("recipes/minecraft/sand_is_good");
 import crafttweaker.api.ingredient.IIngredient;
 import crafttweaker.api.item.IItemStack;
 
-val sand = <tag:items:forge:sand>;
-val gravel = <tag:items:forge:gravel>;
+val sand = <tag:item:c:sands>;
+val gravel = <tag:item:c:gravels>;
 
 for color in RUtil.colors {
     craftingTable.removeByName("minecraft:"  + color + "_concrete_powder");

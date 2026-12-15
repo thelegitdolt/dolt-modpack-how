@@ -5,9 +5,8 @@ craftingTable.removeByName("quark:building/crafting/midori_pillar");
 
 
 craftingTable.addShaped("midori_block", <item:quark:midori_pillar> * 2, 
-[[<item:quark:midori_block>],
-[<item:quark:midori_block>]]
-
+    [[<item:quark:midori_block>],
+    [<item:quark:midori_block>]]
 );
 
 

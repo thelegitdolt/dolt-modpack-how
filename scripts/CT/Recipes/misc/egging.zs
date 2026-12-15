@@ -10,7 +10,7 @@ import crafttweaker.api.recipe.replacement.type.NotFilteringRule;
 DebugUtil.startScript("recipes/misc/egging"); 
 
 val egg = <item:minecraft:egg>;
-val eggTag = <tag:items:forge:eggs>;
+val eggTag = <tag:item:c:eggs>;
 
 var include = [
     "brewinandchewin:quiche_from_mushroom",

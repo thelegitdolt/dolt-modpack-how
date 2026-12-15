@@ -1,4 +1,3 @@
-
 [blocks]
 	Sawmill = true
 	"Wooden boards" = true
@@ -6,6 +5,8 @@
 	"Wooden ladders" = true
 	"Wooden beehives" = true
 	"Wooden chests" = true
+	#If the vanilla Chest can be crafted from mixing woods or woods without a chest variant
+	"Mixed chest crafting" = true
 	"Leaf piles" = true
 
 [generation]
@@ -15,4 +16,3 @@
 	"Wooden ladders in Villages" = true
 	#If variant chests replace chests in Villages
 	"Wooden chests in Villages" = true
-

@@ -4,7 +4,10 @@ import crafttweaker.api.ingredient.IIngredient;
 import crafttweaker.api.item.IItemStack;
 import crafttweaker.api.ingredient.type.TagIngredient;
 import crafttweaker.api.tag.type.KnownTag;
+import crafttweaker.api.recipe.type.SmeltingRecipe;
 import crafttweaker.api.item.ItemDefinition;
+import crafttweaker.api.recipe.type.Recipe;
+import crafttweaker.api.recipe.input.type.SingleRecipeInput;
 import crafttweaker.api.item.type.block.BlockItem;
 
 
@@ -18,9 +21,17 @@ public class Kiln {
     }
 
     public static fromFurnaceRecipe(recipe_name as string) as void {
-        val recipe = furnace.getRecipeByName(recipe_name);
-        Kiln.newRecipe(recipe.id.toString() + "_baking_ct", 
+        val recipeHolder = furnace.getRecipeByName(recipe_name);
+        val recipe = ((recipeHolder.value as Recipe<SingleRecipeInput>) as SmeltingRecipe);
+
+        Kiln.newRecipe(recipeHolder.id.toString() + "_baking_ct", 
             recipe.ingredients[0], recipe.resultItem, recipe.experience, recipe.group, recipe.cookingTime / 2);
+    }
+
+    public static convert(name as string, isBlocks as bool = true) as void {
+        val rec = (furnace.getRecipeByName(name).value as Recipe<SingleRecipeInput>) as SmeltingRecipe;
+        var category = isBlocks ? "blocks" : "misc"; 
+        Kiln.newRecipe(RUtil.getRecipeString(name) + "_but_baking_instead", rec.ingredients[0], rec.resultItem, rec.experience, category, rec.cookingTime / 2);
     }
 
     public static newRecipe(name as string, input as IItemStack, output as IItemStack, xp as float = 0.1, category as string = "misc", duration as int = 100) as void {
@@ -33,14 +44,10 @@ public class Kiln {
             "ingredient": {
                 "item": input.registryName.toString()
             },
-            "result": output.registryName.toString()
+            "result": {
+                "id": output.registryName.toString()
+            }
         }); 
-    }
-
-    public static convert(name as string, isBlocks as bool = true) as void {
-        val rec = furnace.getRecipeByName(name);
-        var category = isBlocks ? "blocks" : "misc"; 
-        Kiln.newRecipe(RUtil.getRecipeString(name) + "_but_baking_instead", rec.ingredients[0], rec.resultItem, rec.experience, category, rec.cookingTime / 2);
     }
 
     public static newRecipeTag(name as string, input as KnownTag<ItemDefinition>, output as IItemStack, xp as float, category as string, duration as int = 100) as void {
@@ -53,7 +60,9 @@ public class Kiln {
             "ingredient": {
                 "tag": input.id
             },
-            "result": output.registryName.toString()
+            "result": {
+                "id": output.registryName.toString()
+            }
         }); 
     }
 

@@ -6,24 +6,12 @@
 	"filter": {
     "block": [
       {
-        "namespace": "sullysmod",
-        "path": "forge/biome_modifier/jade_ore"            
-      },
-      {
-        "namespace": "sob",
-        "path": "forge/biome_modifier/nopal_crop"            
-      },
-      {
-        "namespace": "sob",
-        "path": "forge/biome_modifier/wild_asparagus"            
-      }, 
-      {
-        "namespace": "sob",
-        "path": "forge/biome_modifier/wild_peanuts"            
-      },
-      {
         "namespace": "immersiveenchanting",
         "path": "worldgen/structure"            
+      },
+      {
+        "namespace": "oreganized",
+        "path": "neoforge/biome_modifier/add_silver_ores"            
       } 
     ]    
   }         

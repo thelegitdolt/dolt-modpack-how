@@ -1,11 +1,8 @@
-
-[changes]
-
 	[changes.experimental]
 		#Egg layers no longer drop egg item entities periodically
-		"No more egg spam" = true
+		"No more egg spam" = false
 		#Egg layers that enter love mode try to lay eggs or incubate instead of producing live young
-		"Breeding for eggs" = true
+		"Breeding for eggs" = false
 		#Crows from Alex's Mobs occasionally watch bird nests for stray egg item entities
 		"Crow side eye" = false
 
@@ -15,7 +12,8 @@
 		#Birds don't hatch eggs, only sitting on them ambiently
 		"Ambient incubator" = false
 		#Time spent incubating a nest
-		#Range: 150 ~ 1000
+		# Default: 200
+		# Range: 150 ~ 1000
 		"Incubation timer" = 200
 		#Cooldown between successful hatchings
 		"Incubation cooldown" = 12000
@@ -47,4 +45,3 @@
 		"Thievery timer" = 1200
 		#Extra maximum ticks to add for variation
 		"Thievery timer addition" = 1200
-

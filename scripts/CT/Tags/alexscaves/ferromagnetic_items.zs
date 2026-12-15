@@ -27,20 +27,18 @@ var magnetic_items = [
 	"caverns_and_chasms:necromium_chestplate",
 	"caverns_and_chasms:necromium_leggings",
 	"caverns_and_chasms:necromium_boots",
-	"savage_and_ravage:cleaver_of_beheading",
 	"caverns_and_chasms:necromium_shovel",
 	"caverns_and_chasms:necromium_pickaxe",
 	"caverns_and_chasms:necromium_axe",
 	"caverns_and_chasms:necromium_hoe",
 	"caverns_and_chasms:necromium_sword",
-	"supplementaries:wind_vane",
-	"woodworks:sawmill"
+	"supplementaries:wind_vane"
 ] as string[];
 
-<tag:items:alexscaves:ferromagnetic_items>.add(<tag:items:supplementaries:candle_holders>); 
+<tag:item:alexscaves:ferromagnetic_items>.add(<tag:item:supplementaries:candle_holders>);
 
 for item in magnetic_items{
-    <tag:items:alexscaves:ferromagnetic_items>.addId(<resource:${item}>);
+    <tag:item:alexscaves:ferromagnetic_items>.addId(<resource:${item}>);
 }
 
 

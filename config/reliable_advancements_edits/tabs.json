@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "tabs": {
+    "minecraft:adventure/trim_with_all_exclusive_armor_patterns": {
+      "positions": {
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
+          -2,
+          7
+        ]
+      }
+    }
+  },
+  "deleted_advancements": {},
+  "derived_presentation": {
+    "architects_palette:main/root": {
+      "title": "Architect\u0027s Palette",
+      "icon": "architects_palette:chiseled_abyssaline_bricks",
+      "background": "architects_palette:textures/block/myonite_bricks.png"
+    },
+    "brewinandchewin:main/root": {
+      "title": "Brewin\u0027 and Chewin\u0027",
+      "icon": "brewinandchewin:beer",
+      "background": "minecraft:textures/block/spruce_planks.png"
+    },
+    "create:root": {
+      "title": "Welcome to Create",
+      "icon": "create:brass_hand",
+      "background": "create:textures/gui/advancements.png"
+    },
+    "darkerdepths:story/root": {
+      "title": "Darker Depths",
+      "icon": "darkerdepths:glowshroom",
+      "background": "darkerdepths:textures/block/duskrock.png"
+    },
+    "delighto_flight:main/root": {
+      "title": "Delight o\u0027 Flight",
+      "icon": "delighto_flight:phantom_wing",
+      "background": "delighto_flight:textures/block/cloud.png"
+    },
+    "dungeonsdelight:main/root": {
+      "title": "Dungeon\u0027s Delight",
+      "icon": "dungeonsdelight:monster_pot",
+      "background": "dungeonsdelight:textures/block/wormwood_planks.png"
+    },
+    "farmersdelight:main/root": {
+      "title": "Farmer\u0027s Delight",
+      "icon": "farmersdelight:cooking_pot",
+      "background": "minecraft:textures/block/bricks.png"
+    },
+    "fieldguide:root": {
+      "title": "Field Guide",
+      "icon": "minecraft:spyglass",
+      "background": "minecraft:textures/block/oak_log.png"
+    },
+    "mowziesmobs:root": {
+      "title": "Mowzie\u0027s Mobs",
+      "icon": "mowziesmobs:logo",
+      "background": "minecraft:textures/block/stone.png"
+    },
+    "species:species/root": {
+      "title": "Species",
+      "icon": "species:tab",
+      "background": "species:textures/gui/advancements/backgrounds/species.png"
+    },
+    "minecraft:story/root": {
+      "title": "Minecraft",
+      "icon": "minecraft:grass_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "alexscaves:alexscaves/root": {
+      "title": "Alex\u0027s Caves",
+      "icon": "alexscaves:advancement_tab_icon",
+      "background": "minecraft:textures/block/stone.png"
+    },
+    "caverns_and_chasms:adventure/dismantle_item": {
+      "title": "Not An Uncrafting Table",
+      "icon": "caverns_and_chasms:dismantling_table"
+    },
+    "hominid:adventure/fossilised": {
+      "title": "Return the Slab",
+      "icon": "hominid:remains_armor_trim_smithing_template"
+    },
+    "hominid:adventure/hematoma": {
+      "title": "Dracula Flow",
+      "icon": "hominid:music_disc_hematoma"
+    },
+    "lowdoltenuine:husbandry/what_a_hullabaloo": {
+      "title": "What a Hullabaloo",
+      "icon": "neapolitan:bananarrow"
+    },
+    "minecraft:adventure/trim_with_all_exclusive_armor_patterns": {
+      "title": "Smithing with Style",
+      "icon": "minecraft:silence_armor_trim_smithing_template"
+    },
+    "netherexp:nether/soul_sand_valley/big_brain_time": {
+      "title": "Yeah, This is Big Brain Time",
+      "icon": "netherexp:cerebrage_claret_stem"
+    },
+    "aeronautics:root": {
+      "title": "Create Aeronautics",
+      "icon": "aeronautics:white_envelope",
+      "background": "aeronautics:textures/gui/advancement.png"
+    },
+    "simulated:root": {
+      "title": "Create Simulated",
+      "icon": "simulated:contraption_diagram",
+      "background": "simulated:textures/gui/advancement.png"
+    },
+    "doltagen:mining/root": {
+      "title": "Mining",
+      "icon": "minecraft:stone_pickaxe",
+      "background": "minecraft:textures/block/deepslate.png"
+    }
+  }
+}

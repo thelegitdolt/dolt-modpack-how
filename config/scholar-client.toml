@@ -1,6 +1,3 @@
-
-[ui]
-
 	[ui.colors]
 		#Color of the book text. Default: FF7B593D
 		text_color = "FF7B593D"
@@ -19,4 +16,3 @@
 [tutorial]
 	#Extra tools button is flashing red to grab attention until the player toggles it.
 	extra_tools = true
-

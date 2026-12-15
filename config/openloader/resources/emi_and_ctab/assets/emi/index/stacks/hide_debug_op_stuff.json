@@ -16,6 +16,14 @@
     "item:create:creative_fluid_tank",
     "item:create:creative_blaze_cake",
     "item:create:creative_motor",
-    "item:create:handheld_worldshaper"
+    "item:create:handheld_worldshaper",
+    
+    "item:elysium_api:glass_structure_void",
+    "item:moonlight:spawn_box",
+    "item:elysium_api:panorama_camera",
+    "item:elysium_api:structure_stamp_anchor",
+    "item:teallib:mannequin",
+    "item:elysium_api:mob_barrier",
+    "item:elysium_api:solid_structure_void"
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_right_z_layer1",
+  "textures": {
+    "ingot": "cc_compat:block/createdeco_industrial_iron_ingot"
+  }
+}

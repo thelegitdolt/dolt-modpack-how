@@ -1,0 +1,350 @@
+[compat]
+	#Hides the voice chat HUD while playing in a world that isn't open to LAN. Requires Simple Voice Chat.
+	voiceChatHideSingleplayerHud = false
+	#Adds an EMI category for tapping trees with a tap. Requires EMI and No Man's Land. Reload EMI or rejoin the world to apply.
+	emiTappingCategory = false
+	#Adds an EMI category for what sluices filter out of each fluid. Requires EMI and Spelunkery. Reload EMI or rejoin the world to apply.
+	emiSluicingCategory = false
+	#Adds an EMI category for what piglins give in exchange for gold. Requires EMI. Reload EMI or rejoin the world to apply.
+	emiBarteringCategory = false
+	#Adds an EMI category for what sniffers dig up. Requires EMI. Reload EMI or rejoin the world to apply.
+	emiSniffingCategory = false
+	#Adds an EMI category for what brushing suspicious blocks can uncover. Requires EMI. Reload EMI or rejoin the world to apply.
+	emiArchaeologyCategory = false
+	#Adds an EMI category for the loot found in each structure's chests. Requires EMI. Reload EMI or rejoin the world to apply.
+	emiStructureLootCategory = false
+	#Adds an EMI category for what cave urns can hold when broken. Requires EMI and Supplementaries. Reload EMI or rejoin the world to apply.
+	emiUrnLootCategory = false
+	#Adds an EMI category for what fished-up crates can hold. Requires EMI and Tide. Reload EMI or rejoin the world to apply.
+	emiFishingCrateCategory = false
+	#Replaces Clutter No More's scrolling shape switcher with a radial wheel, and makes the controller shape button hold-to-open. Requires Clutter No More.
+	clutterNoMoreShapeWheel = false
+	#When the creative tab panel is on the right side of the item list, its tabs are drawn on the right edge too. Requires REMI.
+	remiRightSideTabs = false
+	#EMI shows Spelunkery's rough diamonds and emeralds being polished on a regular grindstone instead of the Diamond Grindstone. Pair with grindstone_polishing loot tables for them.
+	roughGemsOnGrindstone = false
+	#Removes the smithing table category from EMI. Requires EMI.
+	emiHideSmithingCategory = false
+	#EMI shows haunting under a soul campfire instead of an encased fan, and hides the fan washing, smoking and blasting categories. Requires EMI and Create.
+	emiCreateFanRework = false
+	#Fluids in a Create Basin look full at one bucket instead of two, matching how high molten metal and glass sit while casting. Requires Create.
+	fullerBasinFluids = false
+	#Hides the hold-shift item descriptions Create adds to item tooltips. Requires Create.
+	createHideItemDescriptions = false
+	#Hides the item information pages Quark adds to the recipe viewer. Requires Quark.
+	quarkHideHints = false
+	#Your graves show on the locator bar as tombstone icons, even in singleplayer. Requires Vanilla Backport.
+	graveLocatorBar = false
+	#How other players show in the locator bar.
+	#Allowed Values: HEAD, DOT
+	locatorBarStyle = "DOT"
+	#Golden dandelions give off drifting golden specks. Requires Tiny Takeover Backport.
+	goldenDandelionParticles = true
+	#Replaces No Man's Land's carving menu with a radial wheel. Requires No Man's Land.
+	carvingWheel = false
+	#Jade tooltips only show while looking through a spyglass or wearing or looking through a Caverns & Chasms monocle. Requires Jade.
+	jadeNeedsSpyglassOrMonocle = false
+	#Run up full blocks without jumping.
+	stepUpEnabled = true
+	#The camera glides up and down steps instead of snapping, including while riding.
+	smoothStepUp = true
+	#Only step up full blocks while sprinting. When off, you step up them while walking too.
+	stepUpSprintOnly = true
+	#Pull yourself up ledges by jumping at them.
+	ledgeClimbing = true
+
+[naming]
+	#Auto-generates a random world name on the world creation screen, with a reroll button if Modern World Creation is present.
+	randomWorldNaming = true
+
+[misc]
+	#Spawns sparks, plays hit sounds, and displays a warning message when attempting to mine a block that requires a stronger tool.
+	unmineableBlockSparks = true
+	#Explorer's Tents can be targeted anywhere on their canvas, and their outline follows the sloped shape of the tent instead of a single block.
+	tentHitbox = false
+	#Plays C418 - Death when you die.
+	customDeathSound = false
+	#Customize the OS window title bar text.
+	customWindowTitle = false
+	#Format string for the OS window title. %v will be replaced with the current Minecraft version.
+	windowTitleFormat = "Minecraft - Spiced Cider %v"
+	#Restore classic style loading/progress screen when loading worlds, saving worlds, or changing dimensions.
+	oldProgressScreen = false
+	#Replace the vanilla Options screen with Spiced Cider's single settings screen (sidebar pages, curated options). Keybinds the screen hides are unbound.
+	customOptionsScreen = false
+	#The first time the game starts, a welcome screen offers a Quality or Fast graphics preset before the title screen.
+	firstLaunchScreen = false
+	#Removes the rename text field from the anvil screen.
+	anvilHideNameField = false
+	#While sleeping, the chat box is replaced by gameplay tips.
+	bedScreenTips = false
+	#Moves the recipe book button in the inventory screen to the right, beside the crafting grid.
+	moveRecipeBookButton = false
+	#Click and drag your player model in the inventory to turn it around.
+	inventoryModelRotation = false
+	#Dragging your player model in the inventory turns it the other way.
+	invertInventoryModelRotation = false
+	#The name of the playing song only shows in the pause and options menus, not when a new song starts.
+	musicToastPauseOnly = false
+	#A message and a chime when a tool or piece of armour is about to break.
+	lowDurabilityWarning = true
+	#Immersive Overlays panels on the right move down for a bigger Map Atlases minimap and up when no minimap is on the right. Assumes their positions are set for a minimap at 100%.
+	minimapMovesOverlays = false
+	#With Overflowing Bars, the second layer of stamina icons is teal instead of tinted orange.
+	tealStaminaOverflow = false
+	#Removes the armor bar from the HUD.
+	hideArmorBar = false
+	#Held and dropped light-giving blocks glow the same colour as when they're placed. Requires Polytone.
+	matchHeldLightColors = false
+	#Lanterns and other lights hung from chains and ropes glow the same colour as when they're placed. Requires Polytone.
+	matchChainLightColors = false
+	#Blindness fog reaches farther and the Darkness pulse is weaker, so both stay playable at night and underground.
+	softerBlindnessAndDarkness = false
+	#Removes the "Applies to" and "Ingredients" lines from smithing template tooltips.
+	hideSmithingTemplateTooltips = false
+	#Sack tooltips no longer list their contents as text. The contents preview still shows.
+	hideSackContentsTooltip = false
+	#While Picture Mode is open, everything past the loaded chunks fades into the distance fog colour instead of showing see-through distant terrain. Requires Picture Mode.
+	pictureModeClouds = true
+	#Looking into water from above, deep water fades into a dark murk while the shallows stay clear enough to see the bottom. Requires Sodium.
+	waterDepthFog = false
+	#Sunlight shining into water casts shifting ripples of light across the bottom. Brightest at midday in shallow water, faint by moonlight, and absent where the sky can't reach.
+	waterCaustics = true
+
+[vista]
+	#Applies performance fixes to Vista's mirror/TV reflection rendering (better culling, better shared-states, re-render throttling). Requires Vista (obviously).
+	vistaMirrorPerfFixes = true
+	#How far terrain and mobs render inside mirror reflections, in blocks. Doesn't affect TV feeds.
+	# Default: 64
+	# Range: 16 ~ 2048
+	vistaMirrorReflectionDistance = 64
+	#Fades mirror reflections and TV feeds into fog at their render distance instead of a hard edge. Requires Mirror Performance Fixes.
+	vistaMirrorFog = true
+	#Distance where mirror fog begins, as a percentage of the mirror reflection distance.
+	# Default: 20
+	# Range: 0 ~ 100
+	vistaMirrorFogStart = 20
+	#Distance where mirror fog becomes fully opaque, as a percentage of the mirror reflection distance.
+	# Default: 90
+	# Range: 10 ~ 100
+	vistaMirrorFogEnd = 90
+
+[weather]
+	#How many seconds clouds take to fade between cloud cover states when the weather changes naturally.
+	# Default: 40
+	# Range: 1 ~ 300
+	cloudCoverFadeSeconds = 40
+	#How many seconds clouds take to fade when the weather is changed with /weather. 0 switches instantly.
+	# Default: 5
+	# Range: 0 ~ 60
+	cloudCoverCommandFadeSeconds = 5
+	#Show the rare halos of light that sometimes form on either side of the sun.
+	sunDogs = true
+	#Leaves slowly turn white while snow falls on them and green again once it stops. Takes effect after rejoining the world.
+	snowfallLeafWhitening = false
+	#How far around you, in chunks, leaves frost over. Larger values cost more performance.
+	# Default: 8
+	# Range: 2 ~ 32
+	snowfallLeafWhiteningRadius = 8
+	#Smoke, leaves, snow and other particles drift with the wind when outdoors.
+	windParticles = true
+	#How strongly particles are pushed by the wind, as a percentage.
+	# Default: 100
+	# Range: 0 ~ 300
+	windParticleStrength = 100
+	#Tiny specks of grass, dust, sand and snow blow off exposed ground when it is windy.
+	windMotes = true
+	#Fruit hanging from tree leaves swings in the wind. Requires the Wind option.
+	hangingFruitSway = true
+	#Lanterns, banners and buntings hung from chains and ropes sway in the wind. Requires the Wind option.
+	chainDecorationSway = true
+
+[windfx]
+	#Plants and leaves are animated by the wind on the graphics card. Needed for foliage motion, shimmer, tint and pushing.
+	foliageWind = false
+	#Adds foliage wind animation to the optimised terrain renderer.
+	foliageWindOnSodium = true
+	#Grass, plants and leaves sway in the wind.
+	foliageMotion = true
+	#Grass, flowers, crops and other plants sway.
+	foliagePlantMotion = true
+	#Leaves flutter in the wind.
+	foliageLeafMotion = true
+	#How far foliage moves in calm weather.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	foliageMotionScale = 1.0
+	#Least foliage sway in clear weather.
+	# Default: 0.0
+	# Range: 0.0 ~ 5.0
+	foliageCalmMotion = 0.0
+	#Least foliage sway while it rains.
+	# Default: 1.5
+	# Range: 0.0 ~ 5.0
+	foliageRainMotion = 1.5
+	#Least foliage sway during thunderstorms.
+	# Default: 2.0
+	# Range: 0.0 ~ 5.0
+	foliageStormMotion = 2.0
+	#Plants stay rigid below this share of their height.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	foliageBendStart = 0.6
+	#Foliage moves in small steps a few times per second instead of smoothly.
+	foliageSteppedAnimation = false
+	#Steps per second for stop-motion foliage.
+	# Default: 10.0
+	# Range: 2.0 ~ 30.0
+	foliageStepsPerSecond = 10.0
+	#Light catches grass tips as gusts roll across them.
+	foliageShimmer = true
+	#How bright the shimmer is in calm weather.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	foliageShimmerScale = 1.0
+	#Least shimmer in clear weather.
+	# Default: 0.0
+	# Range: 0.0 ~ 5.0
+	foliageCalmShimmer = 0.0
+	#Least shimmer while it rains.
+	# Default: 1.5
+	# Range: 0.0 ~ 5.0
+	foliageRainShimmer = 1.5
+	#Least shimmer during thunderstorms.
+	# Default: 2.0
+	# Range: 0.0 ~ 5.0
+	foliageStormShimmer = 2.0
+	#Grass and plants vary gently in shade from patch to patch.
+	foliageTint = true
+	#How much foliage shades vary.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	foliageTintScale = 0.25
+	#Players, mobs, explosions and sweeping attacks push plants aside.
+	foliagePush = false
+	#How far plants are pushed aside.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	foliagePushScale = 1.0
+	#Hanging lanterns and their chains swing in the wind.
+	lanternSwing = false
+	#How far hanging lanterns swing.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	lanternSwingScale = 1.0
+	#Banners wave and ripple in the wind.
+	bannerFlapping = false
+	#Banners further away than this many blocks hang still.
+	# Default: 64
+	# Range: 8 ~ 256
+	bannerFlapRange = 64
+	#How far the wind lifts banners.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	bannerFlapScale = 1.0
+	#How strongly banners answer gusts.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	bannerGustScale = 1.0
+	#How much banners ripple and flutter.
+	# Default: 0.75
+	# Range: 0.0 ~ 3.0
+	bannerRippleScale = 0.75
+	#How much banners hang down in light wind.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	bannerDroopScale = 1.0
+	#How strongly banners react to rough weather.
+	# Default: 0.65
+	# Range: 0.0 ~ 3.0
+	bannerChurnScale = 0.65
+	#Faint streaks of moving air drift by outdoors when it is windy.
+	airStreaks = false
+	#How many wind streaks appear.
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	airStreakAmount = 0.5
+	#Multiplies the number of wind streaks.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	airStreakDensity = 1.0
+	#How visible each wind streak is.
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	airStreakOpacity = 0.65
+	#How wide wind streaks are drawn.
+	# Default: 2.25
+	# Range: 1.0 ~ 4.0
+	airStreakWidth = 2.25
+	#Walls, hills, roofs and hedges upwind block the wind for what is behind them.
+	windShelter = true
+	#How many blocks upwind are checked for shelter.
+	# Default: 5
+	# Range: 2 ~ 8
+	windShelterRange = 5
+	#Mountains and coasts are breezier, forests and swamps calmer.
+	windBiomeVariation = true
+	#How much stronger the wind gets far above the ground.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	windHeightBoost = 0.5
+	#How irregular wind effects look, especially in rain and storms.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	windGustiness = 1.0
+	#Wind effects grow more turbulent in rain and thunderstorms.
+	windWeatherGustiness = true
+	#Wind strength for wind effects while the world's own wind is turned off.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	windFallbackStrength = 1.0
+	#Backup wind in clear weather, used while the world's own wind is turned off.
+	# Default: 0.25
+	# Range: 0.0 ~ 5.0
+	windFallbackCalm = 0.25
+	#Backup wind while it rains, used while the world's own wind is turned off.
+	# Default: 0.75
+	# Range: 0.0 ~ 5.0
+	windFallbackRain = 0.75
+	#Backup wind in thunderstorms, used while the world's own wind is turned off.
+	# Default: 2.0
+	# Range: 0.0 ~ 5.0
+	windFallbackStorm = 2.0
+
+[voxy]
+	#Replaces the terrain fog with configurable start and end distances that cover Voxy's LoD terrain, plus weather and cave fog. Disable to use Roxy's own fog.
+	voxyFogOverride = true
+	#Distance where the fog begins, as a percentage of the Voxy LoD render distance (or the normal render distance if Voxy is not rendering).
+	# Default: 0
+	# Range: -100 ~ 100
+	voxyFogStart = 0
+	#Distance where the fog becomes fully opaque, as a percentage of the Voxy LoD render distance (or the normal render distance if Voxy is not rendering).
+	# Default: 85
+	# Range: 1 ~ 100
+	voxyFogEnd = 85
+	#How much closer the fog gets during rain, snow and thunderstorms. Thunderstorms count for twice as much as rain. 0% disables weather fog.
+	# Default: 90
+	# Range: 0 ~ 100
+	voxyWeatherFogDensity = 90
+	#How much closer the fog gets when you are underground, away from the sky. 0% disables cave fog.
+	# Default: 50
+	# Range: 0 ~ 100
+	voxyCaveFogDensity = 50
+	#How much closer the fog gets in the Nether's hazy air. 0% matches the Overworld.
+	# Default: 50
+	# Range: 0 ~ 100
+	voxyNetherFogDensity = 50
+
+[nether]
+	#Distant terrain in the Nether shimmers in the heat, more strongly and closer up near lava. Also scaled by the Distortion Effects accessibility option.
+	netherHeatHaze = true
+	#Faint drifting mist in the Nether air, tinted by the biome. Follows the Particles setting.
+	netherMist = true
+	#How strongly dark areas of the Nether take on the colour of the biome's air. 0% keeps the vanilla shadows.
+	# Default: 60
+	# Range: 0 ~ 100
+	netherAmbientTint = 60
+	#Renders the world at a different resolution than the window. Above 100% smooths jagged edges at a large performance cost. Below 100% runs faster but looks blurrier.
+	# Default: 100
+	# Range: 50 ~ 200
+	renderScale = 100

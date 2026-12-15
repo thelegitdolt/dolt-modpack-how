@@ -1,6 +1,6 @@
 DebugUtil.startScript("recipes/caverns_and_chasms/you_are_so_cool_abnormals"); 
 
-RUtil.replaceAll(<item:minecraft:copper_ingot>, <tag:items:forge:ingots/copper>, 
+RUtil.replaceAll(<item:minecraft:copper_ingot>, <tag:item:c:ingots/copper>,
         "delighto_flight:mushroom_hotpot_block",
       "crafttweaker:turn_table",
       "species:harpoon",

@@ -9,7 +9,7 @@
       "blocks": [
         "minecraft:fern",
         "minecraft:large_fern",
-        "minecraft:grass",
+        "minecraft:short_grass",
         "minecraft:tall_grass",
         "environmental:giant_tall_grass",
         "wilderflowers:clovers"

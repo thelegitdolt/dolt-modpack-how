@@ -19,5 +19,21 @@
     "id": [
       "examplemod:inedible_food"
     ]
+  },
+  {
+    "action": "add_recipe",
+    "id": "reliable_recipes:example_stick",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "minecraft:dirt"
+        }
+      ],
+      "result": {
+        "id": "minecraft:stick",
+        "count": 4
+      }
+    }
   }
 ]

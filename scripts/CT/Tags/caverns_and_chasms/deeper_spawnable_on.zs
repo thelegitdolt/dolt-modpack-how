@@ -13,7 +13,7 @@ val alexscaves_stones = [
 ]; 
 
 for i in alexscaves_stones {
-    <tag:blocks:caverns_and_chasms:deeper_spawnable_on>.addId(<resource:${i}>);
+    <tag:block:caverns_and_chasms:deeper_spawnable_on>.addId(<resource:${i}>);
 }
 
 

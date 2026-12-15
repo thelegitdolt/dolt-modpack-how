@@ -1,6 +1,6 @@
 #Client configs
 #Enable number shortening. E.g. 1000000 becomes 1M.
-"Enable number shortening" = false
+"Enable number shortening" = true
 #The colour of the exact count tooltip shown on items.
 #Available colours (case insensitive):
 #aqua,
@@ -20,4 +20,3 @@
 #white,
 #yellow
 "Exact count number colour" = "dark_aqua"
-

@@ -1,0 +1,26 @@
+#The max stack size for your modpack. Should be 64. For me it's 100 cuz i'm cool like that.
+"Max stack size" = 64
+
+	["Alexander Caverns".Acid]
+		#If acid should not corrode copper
+		"Good Acid" = true
+
+	["Alexander Caverns"."Cave Maps"]
+		#If pathfinder quills should make a based sigma cave map instead of a cringe beta vanilla map
+		"I'm sorry I said all that" = true
+
+	["Alexander Caverns"."Biome Treats"]
+		#If biome treats should work regardless of hunger
+		"Okay Treats" = true
+
+	["Alexander Caverns"."Gingerbread Men"]
+		#If gingerbread men should drop windswept gingerbread cookies instead of gingerbread crumps
+		"This Only Makes Sense In Dolt Modpack" = true
+
+	["Alexander Caverns"."Sack of Sating"]
+		#If sacks of sating no longer restore saturation
+		"Mid sack of sating" = true
+
+	["Alexander Caverns".Tremorzilla]
+		#If tremorzillas should no longer passively break all blocks in its hitbox. Blocks are still broken when the tremorzilla attacks, or with its beam attack.
+		"Marginally Less Griefy Tremorzillas" = true

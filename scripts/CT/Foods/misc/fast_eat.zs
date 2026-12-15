@@ -1,4 +1,4 @@
-DebugUtil.startScript("/Foods/misc/fast_eat.zs/"); 
+DebugUtil.startScript("foods/misc/fast_eat"); 
     
 import crafttweaker.api.food.FoodProperties;
 import crafttweaker.api.entity.effect.MobEffectInstance;
@@ -40,12 +40,10 @@ var fastEats = [
     "atmospheric:currant"
  ] as string[];
 
-
-
 for fastEat in fastEats {
     var itemed = <item:${fastEat}>;
-    itemed.food = itemed.food.setIsFastFood(true);
+    itemed.definition.food = itemed.food.withEatSeconds(1);
 }
 
 
-DebugUtil.endScript("/Foods/misc/fast_eat.zs"); 
+DebugUtil.endScript("foods/misc/fast_eat"); 

@@ -1,0 +1,27 @@
+	[farmersdelight.Ballistic]
+		#If knives can receive the Ballistic enchantment, which gives them the effect of Dungeon's Delight cleavers to be thrown. REQUIRES DUNGEON's DELIGHT.
+		"Cleaverfication Enchantment" = false
+
+	[nethersdelight.fungus_colonies]
+		#If fungus colonies should grow on normal rich soil instead of soul rich soil
+		"Rich Fungus" = true
+
+	[nethersdelight.bullet_peppers]
+		#If bullet peppers should become unplaceable, thus killing letios plants forever
+		"Kill letios plants" = true
+
+	[nethersdelight.magma_cakes]
+		#If frogs should become unable to consume magma cakes
+		"Magma Cakes Good" = false
+
+	[nethersdelight.ghasta]
+		#If the ghasta with cream should be stopped from regenerating itself
+		"Be normal ghasta" = false
+
+	[nethersdelight."hoglin mounts"]
+		#If hoglin mounts should never zombify and whatever
+		"Abnormal Hoglins" = false
+
+	["Dungeon's Delight"."Brewing and Chewing Wardenzola"]
+		#If Wardenzola Dungeons Delight Should be Brewing and Chewingified; this means that they are placeable and have a keg recipe, as well as wedges.
+		"Wardenzola Wheel" = true

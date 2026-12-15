@@ -14,8 +14,8 @@ var tins = [
  as string[];
 
 for tin in tins {
-    <tag:blocks:minecraft:needs_diamond_tool>.removeId(<resource:${tin}>);
-    <tag:blocks:minecraft:needs_stone_tool>.addId(<resource:${tin}>);
+    <tag:block:minecraft:needs_diamond_tool>.removeId(<resource:${tin}>);
+    <tag:block:minecraft:needs_stone_tool>.addId(<resource:${tin}>);
 }
 
 TLUtil.endScript("/Tags/minecraft/blocks/tin_stuff"); 

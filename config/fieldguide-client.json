@@ -10,6 +10,8 @@
   "scanIconXOffset": 30,
   "showScanIcon": true,
   "playScanningSound": true,
+  "playUnlockSound": true,
+  "showOutOfRangeOverlay": true,
   "scanOverlayColor": "#F9EED0",
   "scanOverlayAlpha": 0.5,
   "textColor": "#8A5E3B",

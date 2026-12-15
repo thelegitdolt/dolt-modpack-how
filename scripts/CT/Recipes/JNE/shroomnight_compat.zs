@@ -7,6 +7,6 @@ val recipes = [
     "supplementaries:end_stone_lamp"
 ];
 
-RUtil.replaceAll(<item:minecraft:shroomlight>, <tag:items:netherexp:shroomlights>, recipes);
+RUtil.replaceAll(<item:minecraft:shroomlight>, <tag:item:netherexp:shroomlights>, recipes);
 
 DebugUtil.endScript("recipes/JNE/shroomnight_compat"); 

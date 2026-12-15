@@ -1,88 +1,72 @@
 DebugUtil.startScript("properties/stack_size"); 
     
 
-<item:minecraft:potion>.setMaxStackSize(16);
-<item:alexscaves:quarry_smasher>.setMaxStackSize(100);
+<item:minecraft:potion>.definition.maxStackSize = 16;
+<item:alexscaves:quarry_smasher>.definition.maxStackSize = 100;
 
-<item:spawn:fly_bottle>.setMaxStackSize(100);
+<item:spawn:fly_bottle>.definition.maxStackSize = 100;
 
 
 # MINECARTS
-<item:supplementaries:dispenser_minecart>.setMaxStackSize(100);
-<item:minecraft:hopper_minecart>.setMaxStackSize(100);
-<item:etched:jukebox_minecart>.setMaxStackSize(100);
-<item:minecraft:tnt_minecart>.setMaxStackSize(100);
-<item:caverns_and_chasms:tmt_minecart>.setMaxStackSize(100);
-<item:minecraft:command_block_minecart>.setMaxStackSize(100);
-<item:minecraft:chest_minecart>.setMaxStackSize(100);
-<item:oreganized:shrapnel_bomb_minecart>.setMaxStackSize(100);
-<item:nirvana:thc_minecart>.setMaxStackSize(100);
-<item:minecraft:furnace_minecart>.setMaxStackSize(100);
-<item:minecraft:minecart>.setMaxStackSize(100);
+<item:supplementaries:dispenser_minecart>.definition.maxStackSize = 100;
+<item:minecraft:hopper_minecart>.definition.maxStackSize = 100;
+<item:etched:jukebox_minecart>.definition.maxStackSize = 100;
+<item:minecraft:tnt_minecart>.definition.maxStackSize = 100;
+<item:caverns_and_chasms:tmt_minecart>.definition.maxStackSize = 100;
+<item:minecraft:command_block_minecart>.definition.maxStackSize = 100;
+<item:minecraft:chest_minecart>.definition.maxStackSize = 100;
+<item:oreganized:shrapnel_bomb_minecart>.definition.maxStackSize = 100;
+<item:nirvana:thc_minecart>.definition.maxStackSize = 100;
+<item:minecraft:furnace_minecart>.definition.maxStackSize = 100;
+<item:minecraft:minecart>.definition.maxStackSize = 100;
 
 
 
-<item:caverns_and_chasms:impact_potion>.setMaxStackSize(100);
-<item:caverns_and_chasms:tether_potion>.setMaxStackSize(100);
-<item:caverns_and_chasms:trail_potion>.setMaxStackSize(100);
+<item:caverns_and_chasms:impact_potion>.definition.maxStackSize = 100;
+<item:caverns_and_chasms:tether_potion>.definition.maxStackSize = 100;
+<item:caverns_and_chasms:trail_potion>.definition.maxStackSize = 100;
 
 # BEDS
 for col in RUtil.colors {
-    <item:minecraft:${col}_bed>.setMaxStackSize(100);
+    <item:minecraft:${col}_bed>.definition.maxStackSize = 100;
 }
 
 for col in RUtil.dyeDepotColors {
-    <item:dye_depot:${col}_bed>.setMaxStackSize(100);
+    <item:dye_depot:${col}_bed>.definition.maxStackSize = 100;
 }
 
 # CAKES
-<item:minecraft:cake>.setMaxStackSize(100);
-<item:species:birtday_cake>.setMaxStackSize(100);
-<item:neapolitan:chocolate_cake>.setMaxStackSize(100);
-<item:neapolitan:strawberry_cake>.setMaxStackSize(100);
-<item:neapolitan:vanilla_cake>.setMaxStackSize(100);
-<item:neapolitan:banana_cake>.setMaxStackSize(100);
-<item:neapolitan:adzuki_cake>.setMaxStackSize(100);
-<item:neapolitan:mint_cake>.setMaxStackSize(100);
-<item:farmersrespite:coffee_cake>.setMaxStackSize(100);
-<item:mynethersdelight:magma_cake_block>.setMaxStackSize(100);
 
-<item:brewinandchewin:scarlet_cheese_wheel>.setMaxStackSize(100);
-<item:brewinandchewin:unripe_scarlet_cheese_wheel>.setMaxStackSize(100);
-<item:brewinandchewin:flaxen_cheese_wheel>.setMaxStackSize(100);
-<item:dungeonsdelight:monster_cake>.setMaxStackSize(100);
+for i in game.items {
+    if "cake" in i.registryName.getPath() {
+        i.definition.maxStackSize = 100;
+    }
 
-for i in <tag:items:farmersdelight:feasts> {
-    i.defaultInstance.setMaxStackSize(100);
+    if "cheese_wheel" in i.registryName.getPath() {
+        i.definition.maxStackSize = 100;
+    }
 }
 
-<item:mynethersdelight:roast_stuffed_hoglin>.setMaxStackSize(100);
-<item:mynethersdelight:striderloaf>.setMaxStackSize(100);
-<item:mynethersdelight:cold_striderloaf>.setMaxStackSize(100);
-<item:mynethersdelight:ghasta_with_cream>.setMaxStackSize(100);
-<item:brewinandchewin:fiery_fondue_pot>.setMaxStackSize(100);
-<item:spawn:crab_boil_block>.setMaxStackSize(100);
-<item:brewinandchewin:pizza>.setMaxStackSize(100);
+for i in <tag:item:farmersdelight:feasts> {
+    i.defaultInstance.definition.maxStackSize = 100;
+}
 
-<item:sob:big_soup_block>.setMaxStackSize(100);
-<item:sob:roast_turkey_block>.setMaxStackSize(100);
-<item:windswept:christmas_pudding>.setMaxStackSize(100);
 
-# for col in RUtil.colors {
-#    <item:endergetic:${col}_bolloom_balloon>.setMaxStackSize(100);
-# }
+<item:brewinandchewin:pizza>.definition.maxStackSize = 100;
+
+<item:windswept:christmas_pudding>.definition.maxStackSize = 100;
 
 #ATLAS
-<item:map_atlases:atlas>.setMaxStackSize(1);
+<item:map_atlases:atlas>.definition.maxStackSize = 1;
 
 #PROJECTILES
-<item:mynethersdelight:strider_rock>.setMaxStackSize(100);
-<item:mynethersdelight:strider_egg>.setMaxStackSize(100);
+<item:mynethersdelight:strider_rock>.definition.maxStackSize = 100;
+<item:mynethersdelight:strider_egg>.definition.maxStackSize = 100;
 
 # MISC
-<item:mynethersdelight:zoglin_trophy>.setMaxStackSize(100);
-<item:mynethersdelight:waxed_hoglin_trophy>.setMaxStackSize(100);
-<item:mynethersdelight:hoglin_trophy>.setMaxStackSize(100);
+<item:mynethersdelight:zoglin_trophy>.definition.maxStackSize = 100;
+<item:mynethersdelight:waxed_hoglin_trophy>.definition.maxStackSize = 100;
+<item:mynethersdelight:hoglin_trophy>.definition.maxStackSize = 100;
 
 
 

@@ -1,0 +1,24 @@
+#Skeletons and strays get 10 max health. Requires a restart to take effect.
+skeletonHealthNerf = false
+#Horse armor takes hits and loses durability like wolf armor, and is repaired with its material. Requires a restart.
+unifiedPetArmor = false
+#Turtle shells give 30 extra air bubbles instead of 10 seconds of Water Breathing. Requires a restart.
+turtleHelmetAir = false
+#Torchflowers and potted torchflowers give off light. Requires a restart to take effect.
+torchflowerLight = true
+#Plum and hoary ciders, wines and meads make you Intoxicated, and Cultural Delights apple cider no longer does. Requires Cultural Delights. Requires a restart to take effect.
+drinkIntoxication = false
+#Foods with Farmer's Delight's old Comfort effect give Spiced Cider's Comfort instead. Requires a restart.
+replaceFarmersDelightComfort = false
+#Gives Tide's fish spawn eggs classic two-tone spawn egg icons colored after each fish. Requires Tide. Requires a restart to take effect.
+tideSpawnEggs = false
+#Sulfur Caves are lined with sulfur and tuff instead of cinnabar bands. Requires Vanilla Backport. New terrain only. Requires a restart.
+sulfurCavesRework = false
+#Some No Man's Land biomes only grow in their own patches instead of thin strips along other biomes' borders. New terrain only. Requires a restart.
+noBorderStripBiomes = false
+#Lit cage lanterns give off full light. Requires Architect's Palette. Requires a restart to take effect.
+brightCageLanterns = false
+#Uses the pack's own window and taskbar icon on Windows, including during loading. Requires a restart to take effect.
+customWindowIcon = false
+#Item ids that lose their durability entirely and never wear out. Requires a restart.
+unbreakableItems = []

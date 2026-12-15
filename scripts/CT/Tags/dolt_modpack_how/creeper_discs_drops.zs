@@ -1,84 +1,91 @@
-DebugUtil.startScript("tags/dolt_modpack_how/creeper_discs_drops");
-
 import crafttweaker.api.loot.LootContext;
 import crafttweaker.api.loot.condition.LootConditions;
+import crafttweaker.api.loot.condition.LootTableIdLootCondition;
+import crafttweaker.api.loot.condition.LootConditions;
 
-val a = ["minecraft:music_disc_cat", "resonance:music_disc_chronology", "resonance:music_disc_edenic_green_plus", "resonance:music_disc_hello_earth", "resonance:music_disc_tranquility_path", "resonance:music_disc_a_new_day"];
+
+loot.modifiers.register("add_extra_disc_to_dungeon", 
+    LootConditions.allOf(LootTableIdLootCondition.create(<resource:minecraft:chests/simple_dungeon>)), 
+    (stacks, ctx) => {
+        if (ctx.random.nextInt(8) == 0) {
+            stacks.add(<item:nirvana:music_disc_jam>);
+        }
+    return stacks;
+});
+
+
+
+val a = ["minecraft:music_disc_blocks", "resonance:music_disc_pinwheel", "resonance:music_disc_ther", "resonance:music_disc_lost_and_lost", "resonance:music_disc_tmiasfor_creep", "resonance:music_disc_farvel"];
 for i in a {
-    <tag:items:dolt_modpack_how:creeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:creeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val b = ["minecraft:music_disc_chirp", "resonance:music_disc_skunk", "resonance:music_disc_roulette", "resonance:music_disc_hypnosis", "resonance:music_disc_dream_port", "resonance:music_disc_another_day"];
+val b = ["minecraft:music_disc_far", "resonance:music_disc_nome_da_musica", "resonance:music_disc_heals", "resonance:music_disc_a_cry_in_the_distance", "resonance:music_disc_drive_slow", "resonance:music_disc_pnemia"];
 for i in b {
-    <tag:items:dolt_modpack_how:charged_creeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:charged_creeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val c = ["minecraft:music_disc_mall", "ftgu:music_disc_terra", "resonance:music_disc_looking_forward", "resonance:music_disc_caligula", "resonance:music_disc_chic_solitude", "resonance:music_disc_all_i_want"];
+val c = ["minecraft:music_disc_mellohi", "resonance:music_disc_how_he_found_the_world_all_strange_and_the_world_found_him_strange_likewise", "resonance:music_disc_star_level", "resonance:music_disc_transient_feeling", "resonance:music_disc_are_you_sad_enough", "resonance:music_disc_unison"];
 for i in c {
-    <tag:items:dolt_modpack_how:deeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:deeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val d = ["minecraft:music_disc_stal", "ftgu:music_disc_acqua", "resonance:music_disc_discovery", "resonance:music_disc_mind_mirage", "resonance:music_disc_seeking_truth", "resonance:music_disc_07_101fitness"];
+val d = ["minecraft:music_disc_strad", "resonance:music_disc_way_way", "resonance:music_disc_glass_prism", "resonance:music_disc_chrome", "resonance:music_disc_aqua_pura", "resonance:music_disc_little_to_no_meaning"];
 for i in d {
-    <tag:items:dolt_modpack_how:charged_deeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:charged_deeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val e = ["minecraft:music_disc_ward", "ftgu:music_disc_sprinkle", "resonance:music_disc_in_between_years", "resonance:music_disc_fine_you", "resonance:music_disc_aerodynamic_dissemination", "resonance:disc_fragment_lynx"];
+val e = ["minecraft:music_disc_11", "resonance:music_disc_i_think_its_over", "resonance:music_disc_i_swear", "resonance:music_disc_mizumi", "resonance:music_disc_sega", "resonance:music_disc_reaching_out"];
 for i in e {
-    <tag:items:dolt_modpack_how:evendeeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:evendeeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val f = ["minecraft:music_disc_wait", "ftgu:music_disc_ripple", "resonance:music_disc_ther", "resonance:music_disc_lost_and_lost", "resonance:music_disc_tmiasfor_creep", "resonance:music_disc_farvel"];
+val f = ["resonance:music_disc_irreal", "resonance:music_disc_edenic_green_plus", "resonance:music_disc_hello_earth", "resonance:music_disc_tranquility_path", "resonance:music_disc_a_new_day"];
 for i in f {
-    <tag:items:dolt_modpack_how:charged_evendeeper_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:charged_evendeeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val g = ["resonance:music_disc_space_pinball", "ftgu:music_disc_droop", "resonance:music_disc_heals", "resonance:music_disc_a_cry_in_the_distance", "resonance:music_disc_drive_slow", "resonance:music_disc_pnemia"];
+val g = ["resonance:music_disc_underwater_were_okay", "resonance:music_disc_roulette", "resonance:music_disc_hypnosis", "resonance:music_disc_dream_port", "resonance:music_disc_another_day"];
 for i in g {
-    <tag:items:dolt_modpack_how:reefer_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:reefer_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val h = ["resonance:music_disc_its_changed", "resonance:music_disc_how_he_found_the_world_all_strange_and_the_world_found_him_strange_likewise", "resonance:music_disc_star_level", "resonance:music_disc_transient_feeling", "resonance:music_disc_are_you_sad_enough", "resonance:music_disc_unison"];
+val h = ["resonance:music_disc_new_realization", "resonance:music_disc_looking_forward", "resonance:music_disc_caligula", "resonance:music_disc_chic_solitude", "resonance:music_disc_all_i_want"];
 for i in h {
-    <tag:items:dolt_modpack_how:charged_reefer_drop_music_discs>.addId(<resource:${i}>);
+    <tag:item:dolt_modpack_how:charged_reefer_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val k = ["resonance:music_disc_nevermind", "resonance:music_disc_way_way", "resonance:music_disc_glass_prism", "resonance:music_disc_chrome", "resonance:music_disc_aqua_pura", "resonance:music_disc_little_to_no_meaning"];
-for i in k {
-    <tag:items:dolt_modpack_how:peeper_drop_music_discs>.addId(<resource:${i}>);
+val m = ["resonance:music_disc_synthline", "resonance:music_disc_discovery", "resonance:music_disc_mind_mirage", "resonance:music_disc_seeking_truth", "resonance:music_disc_07_101fitness"];
+for i in m {
+    <tag:item:dolt_modpack_how:peeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
 
-val j = ["resonance:music_disc_dream_place_ii", "resonance:music_disc_i_think_its_over", "resonance:music_disc_i_swear", "resonance:music_disc_mizumi", "resonance:music_disc_sega", "resonance:music_disc_reaching_out"];
-for i in j {
-    <tag:items:dolt_modpack_how:charged_peeper_drop_music_discs>.addId(<resource:${i}>);
+val n = ["resonance:music_disc_xasd", "resonance:music_disc_in_between_years", "resonance:music_disc_fine_you", "resonance:music_disc_aerodynamic_dissemination", "resonance:music_disc_lynx"];
+for i in n {
+    <tag:item:dolt_modpack_how:charged_peeper_drop_music_discs>.addId(<resource:${i}>);
 }
 
-Warping.newRecipe("music_disc_blocks_flipping", <item:minecraft:music_disc_cat>, <item:minecraft:music_disc_blocks>);
-Warping.newRecipe("music_disc_far_flipping", <item:minecraft:music_disc_chirp>, <item:minecraft:music_disc_far>);
-Warping.newRecipe("music_disc_mellohi_flipping", <item:minecraft:music_disc_mall>, <item:minecraft:music_disc_mellohi>);
-Warping.newRecipe("music_disc_strad_flipping", <item:minecraft:music_disc_stal>, <item:minecraft:music_disc_strad>);
-Warping.newRecipe("music_disc_11_flipping", <item:minecraft:music_disc_ward>, <item:minecraft:music_disc_11>);
-Warping.newRecipe("music_disc_irreal_flipping", <item:minecraft:music_disc_wait>, <item:resonance:music_disc_irreal>);
-Warping.newRecipe("music_disc_underwater_were_okay_flipping", <item:resonance:music_disc_space_pinball>, <item:resonance:music_disc_underwater_were_okay>);
-Warping.newRecipe("music_disc_new_realization_flipping", <item:resonance:music_disc_its_changed>, <item:resonance:music_disc_new_realization>);
-Warping.newRecipe("music_disc_synthline_flipping", <item:resonance:music_disc_nevermind>, <item:resonance:music_disc_synthline>);
-Warping.newRecipe("music_disc_xasd_flipping", <item:resonance:music_disc_dream_place_ii>, <item:resonance:music_disc_xasd>);
-Warping.newRecipe("music_disc_pinwheel_flipping", <item:resonance:music_disc_chronology>, <item:resonance:music_disc_pinwheel>);
-Warping.newRecipe("music_disc_nome_da_musica_flipping", <item:resonance:music_disc_skunk>, <item:resonance:music_disc_nome_da_musica>);
-Warping.newRecipe("music_disc_aria_flipping", <item:ftgu:music_disc_terra>, <item:ftgu:music_disc_aria>);
-Warping.newRecipe("music_disc_magma_flipping", <item:ftgu:music_disc_acqua>, <item:ftgu:music_disc_magma>);
-Warping.newRecipe("music_disc_gamble_flipping", <item:ftgu:music_disc_sprinkle>, <item:ftgu:music_disc_gamble>);
-Warping.newRecipe("music_disc_lobby_flipping", <item:ftgu:music_disc_ripple>, <item:ftgu:music_disc_lobby>);
-Warping.newRecipe("music_disc_takeaguess_flipping", <item:ftgu:music_disc_droop>, <item:resonance:music_disc_takeaguess>);
+Warping.newRecipe("music_disc_chirp_flipping", <item:minecraft:music_disc_blocks>, <item:minecraft:music_disc_chirp>);
+Warping.newRecipe("music_disc_mall_flipping", <item:minecraft:music_disc_far>, <item:minecraft:music_disc_mall>);
+Warping.newRecipe("music_disc_stal_flipping", <item:minecraft:music_disc_mellohi>, <item:minecraft:music_disc_stal>);
+Warping.newRecipe("music_disc_ward_flipping", <item:minecraft:music_disc_strad>, <item:minecraft:music_disc_ward>);
+Warping.newRecipe("music_disc_wait_flipping", <item:minecraft:music_disc_11>, <item:minecraft:music_disc_wait>);
+Warping.newRecipe("music_disc_space_pinball_flipping", <item:resonance:music_disc_irreal>, <item:resonance:music_disc_space_pinball>);
+Warping.newRecipe("music_disc_its_changed_flipping", <item:resonance:music_disc_underwater_were_okay>, <item:resonance:music_disc_its_changed>);
+Warping.newRecipe("music_disc_nevermind_flipping", <item:resonance:music_disc_new_realization>, <item:resonance:music_disc_nevermind>);
+Warping.newRecipe("music_disc_dream_place_ii_flipping", <item:resonance:music_disc_synthline>, <item:resonance:music_disc_dream_place_ii>);
+Warping.newRecipe("music_disc_chronology_flipping", <item:resonance:music_disc_xasd>, <item:resonance:music_disc_chronology>);
+Warping.newRecipe("music_disc_skunk_flipping", <item:resonance:music_disc_pinwheel>, <item:resonance:music_disc_skunk>);
+Warping.newRecipe("music_disc_takeaguess_flipping", <item:resonance:music_disc_nome_da_musica>, <item:resonance:music_disc_takeaguess>);
 Warping.newRecipe("music_disc_nocturne_button_presses_flipping", <item:resonance:music_disc_how_he_found_the_world_all_strange_and_the_world_found_him_strange_likewise>, <item:resonance:music_disc_nocturne_button_presses>);
 Warping.newRecipe("music_disc_whos_counting_the_days_flipping", <item:resonance:music_disc_way_way>, <item:resonance:music_disc_whos_counting_the_days>);
 Warping.newRecipe("music_disc_new_midsts_acid_flipping", <item:resonance:music_disc_i_think_its_over>, <item:resonance:music_disc_new_midsts_acid>);
@@ -115,13 +122,10 @@ Warping.newRecipe("music_disc_whitenoisetruthfull_flipping", <item:resonance:mus
 Warping.newRecipe("music_disc_red_skies_flipping", <item:resonance:music_disc_a_new_day>, <item:resonance:music_disc_red_skies>);
 Warping.newRecipe("music_disc_after_flipping", <item:resonance:music_disc_another_day>, <item:resonance:music_disc_after>);
 Warping.newRecipe("music_disc_refresh_squeezed_flipping", <item:resonance:music_disc_all_i_want>, <item:resonance:music_disc_refresh_squeezed>);
-Warping.newRecipe("disc_fragment_finite_time_flipping", <item:resonance:music_disc_07_101fitness>, <item:resonance:disc_fragment_finite_time>);
-Warping.newRecipe("disc_fragment_achievement_flipping", <item:resonance:disc_fragment_lynx>, <item:resonance:disc_fragment_achievement>);
-Warping.newRecipe("disc_fragment_history_magic_flipping", <item:resonance:music_disc_farvel>, <item:resonance:disc_fragment_history_magic>);
+Warping.newRecipe("music_disc_finite_time_flipping", <item:resonance:music_disc_07_101fitness>, <item:resonance:music_disc_finite_time>);
+Warping.newRecipe("music_disc_achievement_flipping", <item:resonance:music_disc_lynx>, <item:resonance:music_disc_achievement>);
+Warping.newRecipe("music_disc_history_magic_flipping", <item:resonance:music_disc_farvel>, <item:resonance:music_disc_history_magic>);
 Warping.newRecipe("music_disc_xorri_flipping", <item:resonance:music_disc_pnemia>, <item:resonance:music_disc_xorri>);
 Warping.newRecipe("music_disc_conflicting_ideas_flipping", <item:resonance:music_disc_unison>, <item:resonance:music_disc_conflicting_ideas>);
 Warping.newRecipe("music_disc_bestill_flipping", <item:resonance:music_disc_little_to_no_meaning>, <item:resonance:music_disc_bestill>);
 Warping.newRecipe("music_disc_clairvoyance_flipping", <item:resonance:music_disc_reaching_out>, <item:resonance:music_disc_clairvoyance>);
-
-
-DebugUtil.endScript("tags/dolt_modpack_how/creeper_discs_drops");

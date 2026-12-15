@@ -1,9 +1,9 @@
 DebugUtil.startScript("recipes/oreganized/lead_make_good"); 
     
 craftingTable.removeByName("oreganized:cut_lead");
-stoneCutter.removeByName("oreganized:stonecutting/cut_lead");
-stoneCutter.removeByName("oreganized:stonecutting/lead_bricks");
-stoneCutter.removeByName("oreganized:stonecutting/lead_pillar");
+stoneCutter.removeByName("oreganized:stonecutting/cut_lead_from_lead_block");
+stoneCutter.removeByName("oreganized:stonecutting/lead_bricks_from_cut_lead");
+stoneCutter.removeByName("oreganized:stonecutting/lead_pillar_from_cut_lead");
 RUtil.twoByTwo("lead_plating_real", <item:oreganized:lead_ingot>, <item:oreganized:cut_lead>, 4);
  
 craftingTable.removeByName("oreganized:lead_trapdoor");

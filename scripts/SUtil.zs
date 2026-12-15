@@ -41,7 +41,7 @@ public class SUtil {
     }
 
     public static tryParseRL(toParse as string) as ResourceLocation {
-        if !(":" in toParse) return new ResourceLocation("minecraft", toParse);
-        else return new ResourceLocation(charsBeforeFirst(toParse, ":"), charsAfterLast(toParse, ":"));
+        if !(":" in toParse) return ResourceLocation.fromNamespaceAndPath("minecraft", toParse);
+        else return ResourceLocation.fromNamespaceAndPath(charsBeforeFirst(toParse, ":"), charsAfterLast(toParse, ":"));
     }
 }

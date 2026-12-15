@@ -1,0 +1,7 @@
+	[client.nomansland]
+		#If the very foggy biome fog modifier is enabled for Blasted Barrens
+		veryFoggyBiomeFogModifier = true
+		#Very foggy biome fog modifier intensity
+		# Default: 0.85
+		# Range: 0.0 ~ 1.0
+		fogIntensity = 0.85

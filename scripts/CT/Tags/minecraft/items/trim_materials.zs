@@ -8,7 +8,7 @@ val trim_materials = [
 
 ];
 for i in trim_materials {
-    <tag:items:minecraft:trim_materials>.removeId(<resource:${i}>);
+    <tag:item:minecraft:trim_materials>.removeId(<resource:${i}>);
 }
 
 

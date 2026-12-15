@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_left_x_layer4",
+  "textures": {
+    "ingot": "cc_compat:block/botania_elementium_ingot"
+  }
+}

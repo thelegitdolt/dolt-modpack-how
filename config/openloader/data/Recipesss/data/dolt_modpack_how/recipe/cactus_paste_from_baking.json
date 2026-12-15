@@ -1,0 +1,13 @@
+{
+  "type": "clayworks:baking",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:cactus"
+  },
+  "result": {
+    "id": "quark:moss_paste",
+    "count": 1
+  }
+}

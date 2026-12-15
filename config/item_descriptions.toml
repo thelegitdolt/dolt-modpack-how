@@ -10,6 +10,9 @@ spawn_eggs_show_entity = true
 # When Item Descriptions are being displayed, also display the mod name.
 # default: false
 show_mod_name = false
+# Add Item Descriptions Info Recipes to Enchanted Books when using Reliable Recipe Viewer
+# default: false
+addToRecipeViewers = false
 
 [hint]
 	# When descriptions on an item are not visible, show a tooltip with the default text 'Show more' and the keybind.
@@ -18,9 +21,9 @@ show_mod_name = false
 	# Show keybinds in hint text.
 	# default: true
 	show_keybinds = true
-	# This setting changes what Minecraft colour is used for hint tooltips, either by colour code or name.
-	# default: Gray
-	color = "Gray"
+	# This setting changes what colour code is used for hint tooltips.
+	# default: 11184810
+	colour = 11184810
 	# Italicize Hints
 	# default: false
 	italics = false
@@ -29,9 +32,9 @@ show_mod_name = false
 	uppercase = true
 
 [style]
-	# This setting changes what Minecraft colour is used for block, item, and entity tooltips, either by colour code or name.
-	# default: Gray
-	color = "Gray"
+	# This setting changes what colour code is used for block, item, and entity tooltips.
+	# default: 11184810
+	colour = 11184810
 	# This setting changes whether block, item, and entity tooltips are italicized.
 	# default: false
 	italics = false
@@ -41,9 +44,9 @@ show_mod_name = false
 	# Changes the minimum width of multi-line tooltip. Expands for longer item names. Ignored when ToolTipFix is present.
 	# default: 160
 	length = 160
-	# Color of the mod name tooltip
-	# default: Blue
-	mod_name_color = "Blue"
+	# Colour of the mod name tooltip
+	# default: 5592575
+	mod_name_colour = 5592575
 	# Whether to italicize the mod name tooltip
 	# default: true
 	mod_name_italics = true
@@ -94,12 +97,15 @@ show_mod_name = false
 	# Show Enchantment Descriptions in the Enchanting Table
 	# default: true
 	show_in_table = true
-	# This setting changes what Minecraft colour is used for enchantment tooltips, either by colour code or name.
-	# default: Dark Gray
-	color = "Dark Gray"
+	# This setting changes what colour code is used for enchantment tooltips.
+	# default: 5592405
+	colour = 5592405
 	# Italicize Enchantment Descriptions
 	# default: false
 	italics = false
+	# Add Enchantment Descriptions Info Recipes to Enchanted Books when using Reliable Recipe Viewer
+	# default: true
+	addToRecipeViewers = true
 
 [effect_descriptions]
 	# Enable descriptions for Status Effects.
@@ -108,12 +114,15 @@ show_mod_name = false
 	# Always show Effect Descriptions, not just when a key is held.
 	# default: false
 	display_always = false
-	# This setting changes what Minecraft colour is used for effect tooltips, either by colour code or name.
-	# default: Dark Gray
-	color = "Dark Gray"
+	# This setting changes what colour code is used for effect tooltips.
+	# default: 5592405
+	colour = 5592405
 	# Replace Item Descriptions with Effect Descriptions when present.
 	# default: false
 	only_show_effect_descriptions = false
+	# Add Effect Descriptions Info Recipes to Potions when using Reliable Recipe Viewer
+	# default: true
+	addToRecipeViewers = true
 
 [developer_options]
 	# Replaces the description with a list of translation keys that can be used to match that item. Hold Alt to view their translations.

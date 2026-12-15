@@ -1,0 +1,9 @@
+{
+	"loader": "amendments:wall_lantern",
+	"support": {
+		"parent": "amendments:block/darkerdepths/wall_glowshroom_lantern_1_template",
+		"textures": {
+			"1": "amendments:block/wall_lanterns/darkerdepths/glowshroom_lantern"
+		}
+	}
+}

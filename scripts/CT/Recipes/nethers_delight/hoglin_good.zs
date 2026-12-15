@@ -1,6 +1,6 @@
 DebugUtil.startScript("recipes/nethers_delight/hoglin_good"); 
 
-RUtil.cook.removeByName("mynethersdelight:cooking/roast_stuffed_hoglin");
+<recipetype:farmersdelight:cooking>.removeByName("mynethersdelight:cooking/roast_stuffed_hoglin");
 
 craftingTable.addShaped("cooked_stuffed_hoglin_based", <item:mynethersdelight:roast_stuffed_hoglin>, [
     [<item:mynethersdelight:crimson_fungus_colony>, <item:mynethersdelight:hoglin_hide>, <item:mynethersdelight:warped_fungus_colony>],

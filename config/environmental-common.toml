@@ -1,21 +1,25 @@
-
 [mobs]
+	#If Pinecone Golems should be created when placing a Carved Pumpkin on top of a Pinecone
+	"Pinecone Golems" = true
 
 	[mobs.deer]
 		#If Deer can reproduce and spread flowers by feeding them an Apple followed by a flower
 		"Deer flower reproducing" = true
 		#The chance Deer have to spawn with Antlers; 0.0 for never, 1.0 for always
-		#Range: 0.0 ~ 1.0
-		"Deer Antler chance" = 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		"Deer antler chance" = 0.5
 
 	[mobs.koi]
 		#Make Koi only block natural spawns
 		"Block only natural spawns" = true
 		#Horizontal radius of Serenity effect in blocks
-		#Range: > 0
+		# Default: 32
+		# Range: > 0
 		"Horizontal serenity range (radius)" = 32
 		#Vertical radius of Serenity effect in blocks
-		#Range: > 0
+		# Default: 8
+		# Range: > 0
 		"Vertical serenity range (radius)" = 8
 		#If Koi exude Serenity as a potion effect
 		"Serenity potion effect" = true
@@ -30,24 +34,27 @@
 
 		[mobs.pig.larger_litters]
 			#The minimum amount of piglets that can spawn in addition to the original child
-			#Range: > 0
+			# Default: 1
+			# Range: > 0
 			"Minimum additional piglets" = 1
 			#The maximum amount of piglets that can spawn in addition to the original child
-			#Range: > 0
+			# Default: 3
+			# Range: > 0
 			"Maximum additional piglets" = 3
 
 		[mobs.pig.muddy_pigs]
 			#If Pigs naturally spawn muddy in swampy biomes
 			"Natural Muddy Pigs" = true
 			#The chance that a Muddy Pig has to spawn with a decoration, such as a flower
-			#Range: 0.0 ~ 1.0
+			# Default: 0.2
+			# Range: 0.0 ~ 1.0
 			"Muddy Pig decoration chance" = 0.2
 			#If Muddy Pigs can be decorated with various flowers, saplings, and plants
 			"Decoratable Muddy Pigs" = true
 			#If Muddy Pigs become dry naturally over time
 			"Muddy Pigs dry over time" = true
 			#If Muddy Pigs only naturally dry when in the Nether
-			"Muddy Pigs only dry in the Nether" = true
+			"Muddy Pigs only dry in the Nether" = false
 			#If dry Muddy Pigs should become wet again when in water
 			"Muddy Pigs get wet in water" = true
 			#If dry Muddy Pigs should become wet again when in rain
@@ -59,13 +66,14 @@
 
 		[mobs.hoglin.larger_litters]
 			#The minimum amount of baby hoglins that can spawn in addition to the original child
-			#Range: > 0
+			# Default: 1
+			# Range: > 0
 			"Minimum additional babies" = 1
 			#The maximum amount of baby hoglins that can spawn in addition to the original child
-			#Range: > 0
+			# Default: 2
+			# Range: > 0
 			"Maximum additional babies" = 2
 
 [blocks]
 	#Cacti generate with a Cactus Bobble on top to prevent natural growth
 	"Cactus bobble" = true
-

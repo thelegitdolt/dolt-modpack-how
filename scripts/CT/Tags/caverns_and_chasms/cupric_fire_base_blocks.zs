@@ -12,7 +12,7 @@ val coppers = [
 ];
 
 for i in coppers {
-    <tag:blocks:caverns_and_chasms:cupric_fire_base_blocks>.addId(<resource:${i}>);
+    <tag:block:caverns_and_chasms:cupric_fire_base_blocks>.addId(<resource:${i}>);
 }
     
 

@@ -9,12 +9,11 @@ import crafttweaker.api.util.Pair;
 
 
 for item in game.items {
-    var food = item.food;
-    
-    if food != null {
-        food = food.removeEffect(<mobeffect:mynethersdelight:b_pungent>);
-        food = food.removeEffect(<mobeffect:mynethersdelight:g_pungent>);
-        item.food = food;
+    if item.has(<componenttype:minecraft:food>) {
+        var food = item.food;
+        food = food.withoutEffect(<mobeffect:mynethersdelight:b_pungent>);
+        food = food.withoutEffect(<mobeffect:mynethersdelight:g_pungent>);
+        item.definition.food = food;
     }    
 }
 

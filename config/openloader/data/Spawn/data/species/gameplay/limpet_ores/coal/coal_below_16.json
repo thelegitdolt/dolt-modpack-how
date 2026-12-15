@@ -3,6 +3,6 @@
   "item": "minecraft:coal",
   "block": "minecraft:coal_ore",
   "maxCount": 1,
-  "spawnWeight": 1,
+  "spawnWeight": 0,
   "minSpawnHeight": 16
 }

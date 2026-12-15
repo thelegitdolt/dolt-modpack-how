@@ -1,22 +1,31 @@
 {
   "invulTime": {
-    "desc:": "Maximum time in ticks the logging player is invulnerable, 20 ticks is 1sec. Default is 50secs so 1000 ticks",
+    // Maximum time in ticks the logging player is invulnerable, 20 ticks is 1sec. 
+    // Default is 50secs so 1000 ticks
     "invulTime": 1000
   },
+
   "ignoreFallDamage": {
-    "desc:": "Allows fall-damage to bypass the protection, default: true",
+    // Allows fall-damage to bypass the protection, 
+    // Default: true
     "ignoreFallDamage": true
   },
+
   "debugOutput": {
-    "desc:": "Whether to enable debug log outputs, default: false",
+    // Whether to enable debug log outputs, 
+    // Default: false
     "debugOutput": false
   },
+
   "dimensionprotection": {
-    "desc:": "Enables the protection for dimension changes too, default: true",
+    // Enables the protection for dimension changes too, 
+    // Default: true
     "dimensionprotection": true
   },
+
   "respawnprotection": {
-    "desc:": "Enables the protection for respawning too, default: true",
+    // Enables the protection for respawning too, 
+    // Default: true
     "respawnprotection": true
   }
 }

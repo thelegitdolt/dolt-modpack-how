@@ -4,7 +4,7 @@ TLUtil.startScript("tags/supplementaries/bellows_tickable");
     
 
 
-<tag:blocks:supplementaries:bellows_tickable>.addId(<resource:clayworks:kiln>);
+<tag:block:supplementaries:bellows_tickable>.addId(<resource:clayworks:kiln>);
 
 
 

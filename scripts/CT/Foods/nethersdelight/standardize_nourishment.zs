@@ -29,38 +29,20 @@ fiveMinNourishment(<item:mynethersdelight:spicy_curry>);
 
 
 public function noNourishment(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:nourishment>);
+    a.definition.food = a.food.withoutEffect(<mobeffect:farmersdelight:nourishment>);
 }
 
 public function threeMinNourishment(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:nourishment>)
-    .addEffect(new MobEffectInstance(<mobeffect:farmersdelight:nourishment>, 3600), 1);
+    a.definition.food = a.food.withoutEffect(<mobeffect:farmersdelight:nourishment>)
+        .withEffect(MobEffectInstance.of(<mobeffect:farmersdelight:nourishment>, 3600), 1);
 }
 
 public function oneMinNourishment(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:nourishment>).addEffect(new MobEffectInstance(<mobeffect:farmersdelight:nourishment>, 1200), 1);
+    a.definition.food = a.food.withoutEffect(<mobeffect:farmersdelight:nourishment>).withEffect(MobEffectInstance.of(<mobeffect:farmersdelight:nourishment>, 1200), 1);
 }
 
 public public function fiveMinNourishment(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:nourishment>).addEffect(new MobEffectInstance(<mobeffect:farmersdelight:nourishment>, 6000), 1);
-}
-
-
-public function noComfort(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:comfort>);
-}
-
-public function threeMinComfort(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:comfort>)
-    .addEffect(new MobEffectInstance(<mobeffect:farmersdelight:comfort>, 3600), 1);
-}
-
-public function oneMinComfort(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:comfort>).addEffect(new MobEffectInstance(<mobeffect:farmersdelight:comfort>, 1200), 1);
-}
-
-public public function fiveMinComfort(a as IItemStack) as void {
-    a.food = a.food.removeEffect(<mobeffect:farmersdelight:comfort>).addEffect(new MobEffectInstance(<mobeffect:farmersdelight:comfort>, 6000), 1);
+    a.definition.food = a.food.withoutEffect(<mobeffect:farmersdelight:nourishment>).withEffect(MobEffectInstance.of(<mobeffect:farmersdelight:nourishment>, 6000), 1);
 }
 
 DebugUtil.endScript("foods/nethersdelight/standardize_nourishment"); 

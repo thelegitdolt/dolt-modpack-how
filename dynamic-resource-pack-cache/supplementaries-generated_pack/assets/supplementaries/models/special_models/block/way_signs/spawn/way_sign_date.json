@@ -1,0 +1,8 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "supplementaries:block/way_signs/template",
+	"textures": {
+		"particle": "supplementaries:block/way_signs/spawn/way_sign_date",
+		"sign": "supplementaries:block/way_signs/spawn/way_sign_date"
+	}
+}

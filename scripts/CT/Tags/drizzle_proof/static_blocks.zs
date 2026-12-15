@@ -11,9 +11,9 @@ val eggs = [
     "atmospheric:snowy_bamboo" 
 ];
 for egg in eggs {
-    <tag:blocks:drizzleproof:static_blocks>.addId(<resource:${egg}>);
+    <tag:block:drizzleproof:static_blocks>.addId(<resource:${egg}>);
 }
 
-<tag:blocks:drizzleproof:static_blocks>.add(<tag:items:forge:ladders>); 
+<tag:block:drizzleproof:static_blocks>.add(<tag:item:c:ladders>);
 
 TLUtil.endScript("tags/drizzle_proof/static_blocks"); 

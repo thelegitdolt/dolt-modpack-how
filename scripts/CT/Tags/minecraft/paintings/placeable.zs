@@ -26,7 +26,7 @@ val a = [<resource:resonance:finite_time>,
 <resource:resonance:in_the_worlde>,
 <resource:resonance:how_to_see_through_walls>,
 <resource:resonance:new_twilight>,
-<resource:resonance:19999>,
+<resource:resonance:one_nine_nine_nine_nine>,
 <resource:resonance:yes_da_da_da>];
 
 for i in a {

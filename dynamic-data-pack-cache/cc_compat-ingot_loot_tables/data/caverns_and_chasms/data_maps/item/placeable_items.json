@@ -1,0 +1,52 @@
+{
+  "values": {
+    "create:brass_ingot": {
+      "placed_item": "cc_compat:create_brass_ingot"
+    },
+    "create:zinc_ingot": {
+      "placed_item": "cc_compat:create_zinc_ingot"
+    },
+    "galosphere:palladium_ingot": {
+      "placed_item": "cc_compat:galosphere_palladium_ingot"
+    },
+    "supplementaries:ash_brick": {
+      "placed_item": "cc_compat:supplementaries_ash_brick"
+    },
+    "oreganized:lead_ingot": {
+      "placed_item": "cc_compat:oreganized_lead_ingot"
+    },
+    "oreganized:silver_ingot": {
+      "placed_item": "cc_compat:oreganized_silver_ingot"
+    },
+    "oreganized:electrum_ingot": {
+      "placed_item": "cc_compat:oreganized_electrum_ingot"
+    },
+    "alexscaves:scarlet_neodymium_ingot": {
+      "placed_item": "cc_compat:alexscaves_scarlet_neodymium_ingot"
+    },
+    "alexscaves:azure_neodymium_ingot": {
+      "placed_item": "cc_compat:alexscaves_azure_neodymium_ingot"
+    },
+    "alexscaves:cinder_brick": {
+      "placed_item": "cc_compat:alexscaves_cinder_brick"
+    },
+    "darkerdepths:forsaken_bronze_ingot": {
+      "placed_item": "cc_compat:darkerdepths_forsaken_bronze_ingot"
+    },
+    "etcetera:bismuth_ingot": {
+      "placed_item": "cc_compat:etcetera_bismuth_ingot"
+    },
+    "architects_palette:nether_brass_ingot": {
+      "placed_item": "cc_compat:architects_palette_nether_brass_ingot"
+    },
+    "architects_palette:algal_brick": {
+      "placed_item": "cc_compat:architects_palette_algal_brick"
+    },
+    "architects_palette:sunmetal_brick": {
+      "placed_item": "cc_compat:architects_palette_sunmetal_brick"
+    },
+    "architects_palette:wardstone_brick": {
+      "placed_item": "cc_compat:architects_palette_wardstone_brick"
+    }
+  }
+}

@@ -1,14 +1,16 @@
-
-["Dungeon's Delight Config"]
-
-	["Dungeon's Delight Config"."Balance Configuration"]
+	["Dungeon's Delight Config"."Gameplay Configurations"]
 		#Configuration for features that may impact gameplay in a large way
-		#Should Farmer's Delight stick foods grant strength? (default: true)
-		fdStickFoodsGrantStrength = true
-		#Should Farmer's Delight glowing foods grant perception? (default: true)
-		fdGlowingFoodsGrantPerception = true
 		#Force enable all mod integration? (even if the corresponding mods are not installed), mostly useful for modpacks wanting to repurpose the items (default: false)
-		forceEnableCompatItems = false
-		#Disable all mod integration? (if this is set to false then some mods that are supported will feature new items to collaborate the features of both mods) (default: false)
-		disableContentIntegration = false
-
+		forceEnableIntegrationFeatures = false
+		#Should trial spawner blocks emit green flame particles? (default: true)
+		trialSpawnersEmitGreenFlames = true
+		#Should vault blocks emit green flame particles? (default: true)
+		vaultsEmitGreenFlames = true
+		#Chance for Rotten Monster Rooms to fail generation in most biomes? (default: 70% fail chance)
+		# Default: 70
+		# Range: 0 ~ 100
+		rottenMonsterRoomChance = 70
+		#Chance for Rotten Monster Rooms to fail generation in Swamps? (default: 40% fail chance)
+		# Default: 40
+		# Range: 0 ~ 100
+		rottenMonsterRoomChanceSwamp = 40

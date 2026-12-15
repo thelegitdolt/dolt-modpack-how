@@ -1,0 +1,423 @@
+[compat]
+	#Use Environmental's old 1.19 wisteria tree leaf generation instead of the current sparse/patchy one. Requires Environmental (obviously).
+	oldWisteriaTrees = false
+	#Disables Slime Time's feature where clicking slimeballs together in inventory merges them. Requires Slime Time.
+	slimeTimeDisableItemMerging = false
+	#Anvil repairs and renames cost no experience. Requires Easy Anvils.
+	easyAnvilsFreeRepairs = false
+	#Fire rings no longer take potions to spread their effects. Requires Piglin Proliferation.
+	fireRingNoPotions = false
+	#Cleaning out an empty Pot of Witch Stew leaves a Create Basin instead of a Cauldron. Requires No Man's Land and Create.
+	witchStewBasin = false
+	#Stops copper golems from being built out of blocks. Requires Caverns & Chasms.
+	copperGolemBuildingDisabled = false
+	#A worn backpack adds its slots to your inventory and can't be taken off while it holds items. Requires Reliable Backpacks.
+	backpackInventoryRows = false
+	#Removes the backpack item filter, so backpacks can hold any item. Requires Reliable Backpacks.
+	backpackAcceptAnything = false
+	#Incremental Mining uses the normal block breaking time instead of its own. Requires Incremental Mining.
+	incrementalMiningVanillaSpeed = false
+	#Half of the cave spider spawners in mineshafts spawn dust bunnies instead. Only affects newly generated terrain.
+	dustBunnySpawners = false
+	#A change in redstone power opens or closes a tap. Requires No Man's Land.
+	tapRedstone = false
+	#Taps work on everything a faucet does, like jars, beehives and basins. Requires No Man's Land and Supplementaries.
+	tapFaucetFluids = false
+	#Trees with pinecone-growing logs generate with pinecones. Requires Environmental. Only affects newly generated terrain.
+	pineconesOnTrees = false
+	#Building a copper golem doesn't leave a copper chest behind. Requires Vanilla Backport.
+	copperGolemNoChest = false
+	#Jack-o'-Straws can be placed facing any of 16 directions, like heads. Requires Bountiful Fares.
+	jackOStrawRotation = false
+	#Each Treeliable chop costs half a bolt of Modest Meals stamina. Without stamina, logs break normally without counting as a chop. Requires Treeliable and Modest Meals.
+	treeChoppingStamina = false
+	#Get Over It only pulls you up ledges taller than a jump, and only while you hold or have just pressed jump at the ledge, so it never triggers by accident. Requires Get Over It.
+	ledgeClimbRework = false
+	#Pulling yourself up a ledge costs half a bolt of Modest Meals stamina, and you can't climb while exhausted. Requires Get Over It and Modest Meals.
+	ledgeClimbStamina = false
+	#Stamina recovers twice as fast while sitting on a seat, chair or cushion, or with Personality's sit key. Requires Modest Meals.
+	sittingStaminaRegen = false
+	#Eating never restores Modest Meals stamina directly, and food tooltips and the HUD preview stop showing it. Food can still give stamina effects. Requires Modest Meals.
+	noFoodStamina = false
+	#Turns off Modest Meals' build-your-own meals. Dishes that were made as meals go back to their own recipes. Requires Modest Meals and a world reload.
+	noDynamicMeals = false
+	#Foods sorted into tiers (Ingredient, Processed, Prepared, Meal) heal a set amount at a set speed and give one bonus effect, scaled by tier. Needs config/spicedcider/food_tiers.json and the tier item tags. Requires Modest Meals.
+	foodTiers = false
+	#Healing food can't be eaten while your health plus the healing still being digested would reach your max health. Requires Modest Meals.
+	foodOvereatingCap = false
+	#An ingredient never adds less health to a Modest Meals meal than it heals when eaten on its own. Requires Modest Meals.
+	mealIngredientsKeepHealth = false
+	#Percentage of Farmer's Delight Nourishment duration kept when Modest Meals turns it into stamina nourishment, in tooltips too. Requires Modest Meals and Farmer's Delight.
+	# Default: 100
+	# Range: 1 ~ 100
+	nourishmentDurationPercent = 100
+	#The shortest time in ticks a Modest Mining forge recipe can take. Faster recipes are slowed to this. 0 keeps every recipe at its own time.
+	# Default: 0
+	# Range: 0 ~ 2400
+	forgeMinimumCookTime = 0
+	#Mobs can sit on Quark stools like Create seats. Walk or lead them onto one. Requires Quark and Create.
+	quarkStoolSeats = false
+	#Mobs that walk onto a Block Box seat sit in it, and using a seat while holding a mob on a lead sits it down. Using the seat again stands it back up.
+	blockBoxSeatMobs = false
+	#Buckets, bottles and other fluid containers can fill and empty Create Fluid Tanks in Survival, like Basins.
+	createTankHandFluids = false
+	#Mechanical Saws no longer cut down trees or break blocks, on the ground or on contraptions. They still process items fed into them.
+	createSawsKeepBlocks = false
+	#Supplementaries jars use a jug's outline and collision: a shorter body with a narrow neck. Pair with a resource pack that gives them a jug model.
+	jugShapedJars = false
+	#Mash Jump to break free from a Thrasher's jaws and stun it. Requires Upgrade Aquatic.
+	thrasherStruggling = false
+	#Thrashers and Great Thrashers stop spawning naturally once this many are within 64 blocks. 0 means no limit. Requires Upgrade Aquatic.
+	# Default: 0
+	# Range: 0 ~ 16
+	thrasherSpawnLimit = 0
+	#Campfires, fire and magma under a Basin count as heat for heated recipes. Superheated recipes still need a Blaze Burner. Requires Create.
+	basinCampfireHeat = false
+	#Dyes added to a water Basin colour the water and blend together. Dip wool, glass, leather and other dyeable things in it to dye them, or fill bottles with it. Requires Create and Moonlight.
+	basinDyeing = false
+	#Animals that flee after seeing one of their herd hurt run at a normal panic speed instead of sprinting away, and calm down 10 seconds later. Requires Big Brain.
+	calmerHerdPanic = false
+	#Rabbits don't run from players who are sneaking.
+	sneakUpOnRabbits = false
+	#Leapers deal a third less explosion damage. Requires Adapted Mobs.
+	weakerLeapers = false
+	#Learning a new chalk symbol shows its message above the hotbar instead of in chat. Requires Chalk.
+	chalkSymbolsAboveHotbar = false
+	#Awake creaking hearts and resin clumps give off light, creaking eyes always glow, and eyeblossoms open in dim light at any time of day. Requires Vanilla Backport.
+	vanillaBackportLightTweaks = false
+	#The creaking moves a little faster and hits twice as hard. Requires Vanilla Backport.
+	creakingBuff = false
+	#Baby animals that are still growing follow players holding a golden dandelion. Requires Tiny Takeover Backport.
+	goldenDandelionTempting = false
+	#Ocean ruins generate prismarine chests instead of regular chests. Requires Quark. Only affects newly generated terrain.
+	oceanRuinPrismarineChests = false
+
+[features]
+	#Combine a named name tag with an item in the crafting grid to rename it. Takes effect after /reload.
+	renameRecipe = true
+	#Repeaters, comparators and other diodes can be placed in water.
+	waterloggableRedstone = true
+	#Skies cycle between clear and cloudy and cloud over before rain. Adds extra /weather states. Requires a restart.
+	cloudCover = true
+	#Newly generated ocean monuments hold chests of loot.
+	monumentChests = true
+	#Pages of the End Poem turn up in dungeon chests and archaeology loot. Takes effect after /reload.
+	ruinedPages = true
+	#Balloons can be crafted and dyed. Takes effect after /reload.
+	balloons = true
+	#The Pocket Jukebox can be crafted and dyed. Takes effect after /reload.
+	pocketJukebox = true
+	#Grappling Hooks can be crafted. Requires Tide. Takes effect after /reload.
+	grapplingHooks = true
+	#Straw Golems can be built from a hay bale and a carved pumpkin.
+	strawGolems = true
+	#Sputters can be built from a barrel and a carved pumpkin.
+	sputters = true
+	#Sporals spawn in lush caves, swamps and jungles, where they follow other monsters and give them speed and strength.
+	sporals = false
+	#Wraiths haunt Soul Sand Valleys, teleporting around and hurling soul fireballs.
+	wraiths = false
+	#Wildfires guard Nether fortresses: shielded blaze lords that shoot fireballs, slam the ground and summon blazes.
+	wildfires = false
+	#Breaking leaves sometimes drops a stick. Takes effect after /reload.
+	leafSticks = true
+	#Sneak and use a stick on the ground to lay it down. Sticks also lie scattered on forest floors in newly generated terrain.
+	placedSticks = true
+	#Mining an ore also drops the stone it sits in, such as deepslate or netherrack. Takes effect after /reload.
+	oreStoneDrops = false
+	#Netherite tools drop the smelted form of what they mine, except ores, logs and crops. Silk Touch turns it off. Needs /reload.
+	autoSmelting = false
+	#Two flint craft a single-use Fire Striker. Takes effect after /reload.
+	fireStriker = true
+	#Deposit ores generate underground, and geodes turn up in dungeon and Nether chests. Worldgen changes need a world restart and only affect new chunks.
+	deposits = true
+	#Wormy dirt generates underground. Needs a world restart and only affects new chunks.
+	wormyDirt = true
+	#Rich gravel, which drops several flint, generates in gravel patches. Needs a world restart and only affects new chunks.
+	richGravel = true
+	#Small, shallow pools of spring water form on mountainsides. Requires Spelunkery. Needs a world restart and only affects new chunks.
+	springPools = true
+	#Patches of smoldering basalt form on the Abyss floor and in basalt deltas, some erupting in plumes of smoke or fire. Needs a world restart and only affects new chunks.
+	smolderingBasalt = true
+	#With Upgrade Aquatic, a few bare dead trees with jutting branches stand in deserts. Needs a world restart and only affects new chunks.
+	deadTrees = true
+	#Gravestones can be crafted. Carry one and your items and experience go into a grave where you die. Takes effect after /reload.
+	gravestones = true
+	#Cacao trees generate in jungles. Needs a world restart and only affects new chunks.
+	cacaoTrees = true
+	#Pear trees generate in autumnal forests. Needs a world restart and only affects new chunks.
+	pearTrees = true
+	#With Neapolitan, banana trees generate in jungles and rarely on beaches. Needs a world restart and only affects new chunks.
+	bananaTrees = true
+	#Algae, chromarine and achromarine reefs and brambles, and hydrothermal vents generate in oceans. Needs a world restart and only affects new chunks.
+	oceanDepths = true
+	#Recipes for the extra stairs, slabs, walls and other building blocks. Takes effect after /reload.
+	buildingBlocks = true
+	#Pale pumpkins, pale roses and pale bushes grow in pale gardens. Requires Vanilla Backport. Only affects newly generated terrain.
+	paleGardenPlants = true
+	#Sniffers can dig up golden dandelions. Requires Tiny Takeover Backport. Takes effect after /reload.
+	snifferGoldenDandelions = true
+	#Arrows stuck in players and mobs can be pulled out, your own from the inventory player model and any mob's by right-clicking it.
+	stuckArrows = false
+	#Potions and water bottles used in a crafting or mixing recipe leave their empty Glass Bottle behind.
+	bottleCraftingRemainder = false
+	#Cats that spawn naturally stay in the world like other animals instead of despawning when nobody is near.
+	persistentWildCats = false
+
+	[features.gameplay]
+		#Using a damaged tool on a grindstone sharpens it back up to 70% durability. Broken tools have to be repaired at an anvil instead.
+		grindstoneSharpening = false
+		#Gem shards can't turn a grindstone into a diamond grindstone.
+		noDiamondGrindstones = false
+		#Valkyrium tools and weapons deal 2 extra damage when you hit while sprinting.
+		sprintStrikes = false
+		#Beds don't explode outside the Overworld. They show a message and wake nearby villagers instead.
+		bedExplosionPrevention = false
+		#Respawn anchors don't explode in dimensions where they don't work. They show a message instead.
+		respawnAnchorExplosionPrevention = false
+		#End crystals can be placed on any block, not just obsidian/bedrock.
+		endCrystalPlaceAnywhere = false
+		#End crystals with no beam target heal nearby damaged entities and render a beam to their heal target.
+		endCrystalHealing = false
+		#Tools, armor, and elytra become "Broken" instead of being destroyed when they run out of durability.
+		keepBrokenItems = false
+		#Broken tools can still be used to cut ingredients on cutting boards.
+		brokenToolsOnCuttingBoards = false
+		#Tamed wolves can be equipped with horse/animal armor as body armor.
+		wolvesWearAnyArmor = false
+		#Spiders shoot cobwebs at targets that are still free, then close in to bite once they are stuck.
+		spiderRangedWebAttacks = false
+		#Removes quasi-connectivity from pistons, dispensers, and droppers.
+		removeQuasiConnectivity = false
+		#Ghast fireballs no longer destroy blocks.
+		harmlessGhastFireballs = false
+		#Blocks tagged spicedcider:needs_axe_to_harvest (logs) only drop when broken with an axe.
+		logsNeedAxe = false
+		#Players can step up full blocks without jumping. Each player chooses whether this only happens while sprinting.
+		stepUp = false
+		#Hammers (c:tools/hammer) break blocks at hand speed and don't count as the right tool for drops.
+		hammersCannotMine = false
+		#Beams have collision like blocks: you can stand on them, mobs path around them, blocks can't be placed where a beam passes through, and beams can't be placed through blocks.
+		solidBeams = false
+		#Beam ends snap to the corners, edge middles and centre of a block face, and those nine spots are shown while holding a beam.
+		beamGridSnapping = false
+		#Stripping a log with an axe drops Tree Bark, which can be used on a stripped log to restore it.
+		treeBark = false
+		#Blocks tagged spicedcider:needs_hoe_to_harvest (moss) only drop when broken with a hoe, shears or a Silk Touch tool.
+		mossNeedsHoe = false
+		#Use a dye on a placed colored block to recolor it.
+		blockDyeing = true
+		#Emptying a composter sometimes pops out worms.
+		composterWorms = true
+		#Azaleas can no longer be bonemealed into trees.
+		azaleaTreePrevention = false
+		#Zombies sometimes spawn holding a torch.
+		zombieTorches = false
+		#Drowned throw the trident they hold and must swim over and pick it back up before throwing again. Their thrown tridents never fly back to them.
+		drownedRetrieveTridents = false
+		#Brown mushrooms and mushroom colonies no longer give off a faint light. Already placed mushrooms update when their chunk relights.
+		darkMushrooms = false
+		#Piglins spawn with Piglin Broadswords and Battleaxes instead of golden swords and axes.
+		piglinWeaponSwap = false
+		#Soul campfires haunt items using Create's haunting recipes. Requires Create.
+		soulCampfireHaunting = true
+		#Splash potions have a 10 second cooldown and lingering potions a 5 second cooldown.
+		throwablePotionCooldown = false
+		#Sign hitboxes follow the sign's model and rotation.
+		accurateSignHitboxes = true
+		#Tamed animals run from nearby creepers instead of standing next to them. Cats, sitting pets and ridden mounts stay put.
+		petsAvoidCreepers = false
+		#Slimes only spawn naturally where hostile mobs could, so lit areas stay slime-free.
+		slimesSpawnInDark = false
+		#Hostile mobs path around pale gardens, stop chasing players who shelter inside and walk back out if they end up in one. Creakings, bosses and mobs from spawners are unaffected.
+		paleGardenMonsterAvoidance = false
+		#How many items a bundle holds. 64 is the vanilla amount.
+		# Default: 64
+		# Range: 1 ~ 1024
+		bundleCapacity = 64
+		#Every fall deals this much less damage to players, in half hearts. 0 is the vanilla amount.
+		# Default: 0
+		# Range: 0 ~ 20
+		fallDamageReduction = 0
+		#Players slowly heal on their own, one half heart every 20 seconds, up to this many half hearts. 0 turns it off.
+		# Default: 0
+		# Range: 0 ~ 40
+		naturalRegenerationLimit = 0
+		#Bundles can't be put inside other bundles.
+		noNestedBundles = false
+		#Bow-wielding skeletons stand still while they shoot instead of strafing and switch to a flint knife when you get within 3 blocks.
+		rangedSkeletons = false
+		#Blazes shoot one aimed fireball every 3.5 seconds instead of a spread of three.
+		singleBlazeFireball = false
+		#Lightning no longer spawns skeleton horse traps during thunderstorms.
+		noSkeletonTrapHorses = false
+		#Arrows fly straight when loosed quickly, then lose accuracy and stop critting the longer the bow stays drawn.
+		bowFatigue = false
+		#Skeletons spawn holding a Crude Bow instead of a Bow. Their arrows still fly as far as before.
+		skeletonCrudeBows = false
+		#Arrows shot by skeletons deal 70% damage.
+		skeletonArrowNerf = false
+		#Skeleton horses catch fire in sunlight unless they wear horse armor. Horse armor with durability wears down in the sun instead.
+		skeletonHorsesBurn = false
+		#At night, Evokers come for players on the surface of Dark Forests every few minutes, outside the normal monster cap.
+		darkForestEvokers = false
+		#Tents and sleeping bags save a camp without replacing your bed spawn. The death screen lets you pick which to respawn at.
+		tentRespawnChoice = false
+		#Carpets and rugs can be laid inside a tent as its floor and stay behind when it's broken. Requires Offgrid.
+		tentRugs = false
+		#Right-clicking a Create Item Vault opens its inventory. Sneak or hold a block to place against it as usual.
+		itemVaultInterface = false
+		#Crushing Wheels only run crushing recipes and no longer fall back to millstone recipes.
+		crushingWheelsSkipMilling = false
+		#Igloos generate without their basement.
+		iglooBasementRemoval = false
+		#Mineshafts get a ladder shaft up to the surface, opening onto a hillside tunnel or under a wooden headframe. Only affects newly generated terrain.
+		mineshaftEntrances = false
+		#Cave biomes stay underground. Ground open to the sky takes the biome of the land around it. New terrain only.
+		noOpenSkyCaveBiomes = false
+		#Cocoa pods can't be placed and break off logs. Cacao trees grow their own pods.
+		noVanillaCocoaPods = false
+		#Pale oak saplings grow into thin gloomwood trees, and don't grow as 2x2 trees.
+		paleOakGrowsGloomwood = false
+		#Skeleton horses can be fed and tamed by riding them, like horses.
+		tameableSkeletonHorses = false
+		#Entries like 'mod:used_item=mod:leftover': when the first item breaks in a hand or armor slot, the second takes its place.
+		breakRemainders = []
+
+	[features.voidWater]
+		#Fluids at the bottom of the world spill into the void as fading trails you can swim in. Takes effect when a world is next loaded.
+		voidWater = true
+		#How many blocks fluid trails extend below the bottom of the world.
+		# Default: 16
+		# Range: 0 ~ 255
+		voidWaterTrailLength = 16
+		#How quickly void fluid trails fade out. Higher values fade faster.
+		# Default: 2.0
+		# Range: 0.05 ~ 16.0
+		voidWaterTrailDecay = 2.0
+		#Dimension ids where fluids never spill into the void. The End is excluded by default because its floor is a sea of Dimensional Tears.
+		voidWaterExcludedDimensions = ["minecraft:the_end"]
+
+	[features.caveMaps]
+		#Maps in the Nether and other dimensions with a ceiling show the terrain at a usable height instead of the bedrock roof.
+		caveMaps = true
+		#In dimensions with a ceiling, maps show the terrain at the height where they were created. When off, the fixed height is used.
+		caveMapsUseCreationHeight = true
+		#Height maps show in dimensions with a ceiling when Use Map Creation Height is off.
+		# Default: 100
+		# Range: -64 ~ 320
+		caveMapsFixedHeight = 100
+		#Entries like minecraft:the_nether=40. Maps in these dimensions always show this height, overriding the other settings.
+		caveMapsFixedHeights = ["minecraft:the_nether=40"]
+		#Dimension ids where maps always show the height they were created at, even without a ceiling.
+		caveMapsCreationHeightDimensions = []
+
+	[features.graves]
+		#Graves wear down as time passes in the world and eventually break open, spilling their contents. Spilled items never despawn.
+		gravestoneDecayWithTime = true
+		#Each later death of a grave's owner wears down their older graves.
+		gravestoneDecayWithDeaths = true
+		#Hours of world time between each stage of a grave crumbling. Only counts while the world is running.
+		# Default: 8
+		# Range: 1 ~ 168
+		gravestoneDecayHours = 8
+		#How many times a grave can wear down before it breaks open.
+		# Default: 3
+		# Range: 1 ~ 20
+		gravestoneDamageToBreak = 3
+		#Graves hold the experience you would have dropped on death.
+		gravestoneStoreExperience = true
+		#Graves hold all of your experience instead of only what you would have dropped.
+		gravestoneKeepAllExperience = false
+		#A worn grave gives back less experience: half at the second stage, a third at the last.
+		gravestoneExperienceDecay = false
+
+	[features.comfort]
+		#Ticks between each health point Comfort restores. 80 ticks (4 seconds) matches the old Farmer's Delight Comfort.
+		# Default: 80
+		# Range: 1 ~ 1200
+		comfortHealInterval = 80
+		#Ticks between each health point Comfort restores while sitting, on a seat or lying in bed.
+		# Default: 40
+		# Range: 1 ~ 1200
+		comfortRestingHealInterval = 40
+		#Seconds of Comfort granted per nutrition point when eating a soup or stew (the spicedcider:comfort_foods tag). 0 disables it.
+		# Default: 0
+		# Range: 0 ~ 600
+		comfortSoupSecondsPerNutrition = 0
+		#The most seconds of Comfort a single soup or stew can grant.
+		# Default: 180
+		# Range: 0 ~ 3600
+		comfortSoupMaxSeconds = 180
+		#Seconds of Comfort granted when waking up after sleeping through the night. Players lying in bed also have Comfort. 0 disables both.
+		# Default: 0
+		# Range: 0 ~ 3600
+		comfortSleepSeconds = 0
+		#Bathing in spring water gives Comfort instead of Regeneration. Requires Spelunkery.
+		springWaterComfort = false
+		#Spring water waterlogs blocks, hardens lava like water, and turns into regular water where it meets it.
+		springWaterActsLikeWater = false
+		#Ghasts spawn more often in Soul Sand Valleys.
+		frequentValleyGhasts = false
+
+	[features.horses]
+		#Every horse, donkey and mule gets the same speed and jump strength for its kind instead of random ones. Applies to entities in the spicedcider:static_horse_stats tag.
+		staticHorseStats = false
+		#Movement speed given to every horse when Fixed Horse Stats is on. 0.3375 is the fastest a vanilla horse can be.
+		# Default: 0.3375
+		# Range: 0.05 ~ 1.0
+		staticHorseSpeed = 0.3375
+		#Jump strength given to every horse when Fixed Horse Stats is on. 1.0 is the highest a vanilla horse can jump, about 5 blocks.
+		# Default: 1.0
+		# Range: 0.1 ~ 2.0
+		staticHorseJump = 1.0
+		#Movement speed given to every donkey when Fixed Horse Stats is on. 0.175 is what a vanilla donkey gets.
+		# Default: 0.175
+		# Range: 0.05 ~ 1.0
+		staticDonkeySpeed = 0.175
+		#Jump strength given to every donkey when Fixed Horse Stats is on. 0.5 is what a vanilla donkey gets.
+		# Default: 0.5
+		# Range: 0.1 ~ 2.0
+		staticDonkeyJump = 0.5
+		#Movement speed given to every mule when Fixed Horse Stats is on. 0.175 is what a vanilla mule gets.
+		# Default: 0.175
+		# Range: 0.05 ~ 1.0
+		staticMuleSpeed = 0.175
+		#Jump strength given to every mule when Fixed Horse Stats is on. 0.5 is what a vanilla mule gets.
+		# Default: 0.5
+		# Range: 0.1 ~ 2.0
+		staticMuleJump = 0.5
+
+	[features.wind]
+		#Wind that shifts through the day, picks up in storms and moves particles, clouds and hanging blocks. Adds /wind. Requires a restart.
+		wind = false
+		#Windmill sails visibly turn slower in calm air and faster in strong wind. The speed they generate doesn't change. Requires Create and the Wind option.
+		windCreateWindmills = true
+		#Wind vanes give a redstone signal that follows wind strength, and give none under shelter. Requires Supplementaries and the Wind option.
+		windVaneSignal = true
+		#Wind carries you while gliding: tailwinds speed you up, headwinds slow you down. Requires Reliable Gliders and the Wind option.
+		windGliders = true
+
+	[features.performance]
+		#Disables recipe book unlock tracking/saving/syncing entirely and skips loading recipe unlock advancements. Saves memory and disk I/O.
+		disableRecipeBookTracking = true
+		#Runs /locate biome searches, structure locating and map biome previews across several threads.
+		parallelLocate = true
+		#Monsters that stop you from sleeping glow briefly so you can find them.
+		revealThreateningMonsters = false
+
+	[features.lod]
+		#Generates terrain past your render distance in the background for Distant Terrain.
+		lodGeneration = true
+		#Server-side cap, in chunks, on how far LoD terrain is generated around each player.
+		# Default: 128
+		# Range: 8 ~ 512
+		lodGenerationMaxRadius = 128
+		#Threads used to generate distant terrain. 0 picks automatically. More is faster but costs frame rate. Requires rejoining.
+		# Default: 0
+		# Range: 0 ~ 16
+		lodGenerationThreads = 0
+		#Chunks per second sent to each player on a server. Doesn't do anything in singleplayer.
+		# Default: 100
+		# Range: 10 ~ 2000
+		lodGenerationSendRate = 100

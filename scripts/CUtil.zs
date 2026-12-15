@@ -1,6 +1,5 @@
 #priority 100
 
-import crafttweaker.api.recipe.Brewing;
 import crafttweaker.api.ingredient.IIngredient;
 import crafttweaker.api.item.IItemStack;
 import crafttweaker.api.recipe.IRecipeManager;
@@ -104,7 +103,6 @@ public class CUtil {
                 }
             };
         }
-
 
         if (":" in name) {
             val rl = RUtil.split(name);

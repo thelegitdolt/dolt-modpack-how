@@ -9,7 +9,7 @@ import crafttweaker.api.recipe.replacement.type.NotFilteringRule;
 
 DebugUtil.startScript("recipes/minecraft/stone_is_stupid_in_crafting_recipes"); 
     
-var stone = <tag:items:minecraft:stone_crafting_materials>; 
+var stone = <tag:item:minecraft:stone_crafting_materials>;
 var cringeStone = <item:minecraft:stone>; 
 
 

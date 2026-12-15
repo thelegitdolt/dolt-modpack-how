@@ -4,7 +4,7 @@ TLUtil.startScript("tag/environmental/deer");
 
 val a = ["farmersdelight:tomato", "spawn:dates"];
 for i in a {
-    <tag:items:environmental:deer_food>.addId(<resource:${i}>);
+    <tag:item:environmental:deer_food>.addId(<resource:${i}>);
 }
 
 

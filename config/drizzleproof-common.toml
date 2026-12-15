@@ -1,4 +1,3 @@
-
 [changes]
 	#Should all blocks drop items without scattering
 	"Make all blocks static" = false
@@ -7,6 +6,6 @@
 	#If a player has Nausea, all of their block drops scatter
 	"Nauseous drizzle" = false
 	#Initial vertical velocity for dropped drizzleproof item entities
-	#Range: 0.0 ~ 0.2
+	# Default: 0.085
+	# Range: 0.0 ~ 0.2
 	"Item entity drop bounce multiplier" = 0.085
-

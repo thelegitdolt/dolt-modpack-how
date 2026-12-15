@@ -17,7 +17,7 @@ val book = <item:minecraft:book>;
 val allBookies = thing.build();
 val chiseledBookies = thing2.build();
 
-for i in 0 .. thing2.length() {
+for i in 0 .. (chiseledBookies["plank"].length) {
     val p = chiseledBookies["plank"][i];
     val c = chiseledBookies["chiseled"][i];
     val s = chiseledBookies["slab"][i];
@@ -32,7 +32,7 @@ for i in 0 .. thing2.length() {
     ]);
 }
 
-for i in 0 .. thing.length() {
+for i in 0 .. allBookies["plank"].length {
     val p = allBookies["plank"][i];
     val b = allBookies["book"][i];
 

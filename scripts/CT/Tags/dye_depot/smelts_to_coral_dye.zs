@@ -48,15 +48,15 @@ val coral = [
 "upgrade_aquatic:chrome_coral"];
 
 for c in coral {
-    <tag:items:dolt_modpack_how:corals>.addId(<resource:${c}>); 
+    <tag:item:dolt_modpack_how:corals>.addId(<resource:${c}>);
 }
 for c in coral_block {
-    <tag:items:dolt_modpack_how:coral_blocks>.addId(<resource:${c}>); 
+    <tag:item:dolt_modpack_how:coral_blocks>.addId(<resource:${c}>);
 
 }
 
-<tag:items:dye_depot:smelts_into_coral_dye>.add(<tag:items:dolt_modpack_how:corals>); 
-<tag:items:dye_depot:smelts_into_coral_dye>.add(<tag:items:dolt_modpack_how:coral_blocks>); 
+<tag:item:dye_depot:smelts_into_coral_dye>.add(<tag:item:dolt_modpack_how:corals>);
+<tag:item:dye_depot:smelts_into_coral_dye>.add(<tag:item:dolt_modpack_how:coral_blocks>);
 
 
 TLUtil.endScript("/Tags/auditory/clay_brick_sounds.zs"); 

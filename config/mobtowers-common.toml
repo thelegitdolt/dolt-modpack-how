@@ -1,0 +1,35 @@
+#§l§nON by default§r
+#
+#ON: You can enter a bed at any time for healing, but the night cannot be skipped.
+#
+#OFF: Default Minecraft bed behavior.
+#
+#
+#§7§o(§lPlease reload your world for full effect.)
+applybedchanges = true
+#§l§nON by default§r
+#
+#ON: The Spire Heart spawns phantoms around it when it's active.
+#
+#OFF: The Spire Heart does not spawn phantoms.
+spirespawnsphantoms = true
+#OFF: When you disable a Spire Heart, the phantoms around it will continue to live, but they will not keep spawning.
+#
+#ON: When you disable a Spire Heart, the phantoms around it will take damage until they die.
+phantomsdiewithoutheart = false
+#Controls the depth in which monsters will spawn regardless of the state of the region's Spire.
+#
+#Default is 0, which results in monsters spawning in the deepslate layer even if the Spire is inactive.
+#
+# Default: 0
+# Range: -64 ~ 64
+naturalmonsterspawningdepth = 0
+#§l§nDefault value: 256§r
+#
+#Measured in chunks. Determines the size of the voronoi cells that the Spire regions are created from.
+#
+#This value is applied when creating a new world or loading a world with this mod for the first time. A world's region size can be changed with /setregionsize
+#
+# Default: 128
+# Range: > 16
+regionsize = 128

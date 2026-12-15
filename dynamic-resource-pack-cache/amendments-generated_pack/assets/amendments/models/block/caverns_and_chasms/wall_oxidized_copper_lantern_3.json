@@ -1,0 +1,9 @@
+{
+	"loader": "amendments:wall_lantern",
+	"support": {
+		"parent": "amendments:block/caverns_and_chasms/wall_oxidized_copper_lantern_2_template",
+		"textures": {
+			"1": "amendments:block/wall_lanterns/caverns_and_chasms/oxidized_copper_lantern"
+		}
+	}
+}

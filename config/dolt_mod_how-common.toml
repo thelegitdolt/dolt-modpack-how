@@ -1,19 +1,53 @@
-
 [misc]
 	#If interacting with blocks like Flower Pots and Amendment Placeable Books should put the item they contain into your inventory, thus merging with existing stacks, instead of adding it to your hand, which is EXTREMELY ANNOYING
 	"Less Annoying Item Reclaim" = true
 	#Set this to true if you have, say, used Melancholic Hunger to remove hunger from your modpack and made food directly restore health
 	"You are literally dolt" = true
 
-[Vanilla]
-
 	[Vanilla.metal_ores]
 		#If mining ores that normally drop raw ores should grant XP
 		"Experienced metal" = true
 
+	[Vanilla.brewing]
+		#If brewing stands should no longer require fuel.
+		#If true, you need to retexture the brewing stand UI yourself to get rid of the fuel slot.
+		"Brewing Unbloating" = true
+		#If uses of awkward potions in brewing stands should be replaced with water.
+		# Also removes the water bottle + nether wart -> awkward potion recipe
+		"No More Awkward Potions" = true
+
+	[Vanilla."fall damage"]
+		#If all fall damage should be multiplied by 0.67 and then floored.
+		#1 damage -> 0, 2 -> 1, 3 -> 2, 4 -> 2, 5 -> 3, et cetera
+		"Make Fall Damage Less" = true
+
+	[Vanilla.music_discs]
+		#If music discs stack to 64
+		"Stacking Discs" = true
+
 	[Vanilla.bed]
 		#If having monsters next to you or being too far from bed should no longer prevent you from sleeping
 		"Good ahh sleep" = true
+
+	[Vanilla."Thunderstorm rates"]
+		#An inverse multiplier to how often thunderstorms should happen. If you put 1/3 here thunderstorms happen 3 times more often.
+		"Thunderstorm Multiplier" = 0.75
+
+	[Vanilla."End City"]
+		#Replaces the item found in the item frame in the end ship with this item.
+		"End City Frame Replace To" = "minecraft:elytra"
+
+	[Vanilla.bookshelves]
+		#If bookshelves and chiseled bookshelves should drop themselves without silk touch
+		"Bookshelves Drop Themselves" = true
+
+	[Vanilla.elytra]
+		#If elytras should still work when they have 0 durability. Don't turn this on unless you also use another mod to make elytras unbreakable
+		"Elytra infinite durability" = true
+
+	[Vanilla.end_poem]
+		#If the end poem should never show up.
+		"Opping End Poem" = true
 
 	[Vanilla.beacons]
 		#If status effects given you by beacons should NOT give off potion particles
@@ -26,10 +60,6 @@
 	[Vanilla."Moss carpet"]
 		#Whether Moss Carpets should become replaceable, like tall grass or something idk.
 		"Replaceable Moss Carpet" = true
-
-	[Vanilla.Stonecutter]
-		#If Woodworks is loaded, whether all sawmill recipes should becomes stonecutter recipes instead.
-		"Stonecutter more like woodcutter am I right" = true
 
 	[Vanilla.disc]
 		#The disc that should be spawned when a jukebox is struck with lightning. Disables if string is "no"
@@ -54,174 +84,3 @@
 	[Vanilla.enchantments]
 		#If enchantments other than protection should be buffed. Experimental!
 		"Erm what the sigma" = true
-
-	[Vanilla.bookshelves]
-		#If bookshelves and chiseled bookshelves should drop themselves without silk touch
-		"Bookshelves Drop Themselves" = true
-
-	[Vanilla.end_poem]
-		#If the end poem should never show up.
-		"Opping End Poem" = true
-
-	[Vanilla.elytra]
-		#If elytras should still work when they have 0 durability. Don't turn this on unless you also use another mod to make elytras unbreakable
-		"Elytra infinite durability" = true
-
-	[Vanilla."Thunderstorm rates"]
-		#An inverse multiplier to how often thunderstorms should happen. If you put 1/3 here thunderstorms happen 3 times more often.
-		"Thunderstorm Multiplier" = 0.75
-
-	[Vanilla.brewing]
-		#If brewing stands should no longer require fuel.
-		#If true, you need to retexture the brewing stand UI yourself to get rid of the fuel slot.
-		"Brewing Unbloating" = true
-		#If uses of awkward potions in brewing stands should be replaced with water.
-		# Also removes the water bottle + nether wart -> awkward potion recipe
-		"No More Awkward Potions" = true
-
-	[Vanilla.music_discs]
-		#If music discs stack to 64
-		"Stacking Discs" = true
-
-	[Vanilla."fall damage"]
-		#If all fall damage should be multiplied by 0.67 and then floored.
-		#1 damage -> 0, 2 -> 1, 3 -> 2, 4 -> 2, 5 -> 3, et cetera
-		"Make Fall Damage Less" = true
-
-	[Vanilla."End City"]
-		#Replaces the item found in the item frame in the end ship with this item.
-		"End City Frame Replace To" = "minecraft:shulker_box"
-
-["jaden nether expansion"]
-
-	["jaden nether expansion"."Bone Rods"]
-		#If bone rods should be placed by right clicking vanilla bones, instead of having a new bone rod item
-		#This will not change the loot table or recipe for bone rods. Modpack devs are expected to change those themselves
-		"Bone ahh bone" = true
-
-[atmospheric]
-
-	[atmospheric.Oranges]
-		#If oranges can no longer be jumped on to be broken and to create a vapor cloud
-		"Normal Oranges" = true
-
-[farmersdelight]
-
-	[farmersdelight."Knife Enchantments"]
-		#If knives should no longer receive the silk touch and efficiency from the enchanting table
-		"Unbloated Knife Enchantments" = true
-
-	[farmersdelight.Ballistic]
-		#If knives can receive the Ballistic enchantment, which gives them the effect of Dungeon's Delight cleavers to be thrown. REQUIRES DUNGEON's DELIGHT.
-		"Cleaverfication Enchantment" = true
-
-["Mowzies Mobs"]
-
-	["Mowzies Mobs".Rakes]
-		#If hoes should also be able to rake sand. Disabled by default option for my modpack
-		"Hoes Rake Sand" = true
-
-[nethersdelight]
-
-	[nethersdelight.fungus_colonies]
-		#If fungus colonies should grow on normal rich soil instead of soul rich soil
-		"Rich Fungus" = true
-
-	[nethersdelight.bullet_peppers]
-		#If bullet peppers should become unplaceable, thus killing letios plants forever
-		"Kill letios plants" = true
-
-	[nethersdelight.magma_cakes]
-		#If frogs should become unable to consume magma cakes
-		"Magma Cakes Good" = true
-
-	[nethersdelight.ghasta]
-		#If the ghasta with cream should be stopped from regenerating itself
-		"Be normal ghasta" = true
-
-	[nethersdelight."hoglin mounts"]
-		#If hoglin mounts should never zombify and whatever
-		"Abnormal Hoglins" = true
-
-[supplementaries]
-
-	[supplementaries.quivers]
-		#If processing a quiver in a cutting board will eject all the arrows in that quiver
-		"Realistic Quivers" = true
-
-["Alexander Caverns"]
-
-	["Alexander Caverns".Acid]
-		#If acid should not corrode copper
-		"Good Acid" = true
-
-	["Alexander Caverns"."Cave Maps"]
-		#If pathfinder quills should make a based sigma cave map instead of a cringe beta vanilla map
-		"I'm sorry I said all that" = true
-
-	["Alexander Caverns"."Biome Treats"]
-		#If biome treats should work regardless of hunger
-		"Okay Treats" = true
-
-	["Alexander Caverns"."Sack of Sating"]
-		#If sacks of sating no longer restore saturation
-		"Mid sack of sating" = true
-
-	["Alexander Caverns".Tremorzilla]
-		#If tremorzillas should no longer passively break all blocks in its hitbox. Blocks are still broken when the tremorzilla attacks, or with its beam attack.
-		"Marginally Less Griefy Tremorzillas" = true
-
-	["Alexander Caverns"."Gingerbread Men"]
-		#If gingerbread men should drop windswept gingerbread cookies instead of gingerbread crumps
-		"This Only Makes Sense In Dolt Modpack" = true
-
-["Dungeon's Delight"]
-
-	["Dungeon's Delight"."Brewing and Chewing Wardenzola"]
-		#If Wardenzola Dungeons Delight Should be Brewing and Chewingified; this means that they are placeable and have a keg recipe, as well as wedges.
-		"Wardenzola Wheel" = true
-
-["John Species"]
-
-	["John Species".Crankbow]
-		#The stack size crankbows should have. The formula for the capacity of crankbows is stack size * 2 + capacity enchantment level * stack size.
-		#This is for if you use a mod like Bigger Stacks to change the stack size
-		"Crankbow stack size " = 100
-
-	["John Species"."Combustion Effect"]
-		#If explosions caused by mobs that die with the Species Combustion effect should not any blocks
-		"Less combusty combustion" = true
-
-	["John Species".hopelight]
-		#If species hopelights should act like JNE frogmists (only interactable when holding another hopelight or a pickaxe)
-		"Frogmist Hopelights" = true
-
-["From the Ground Up / ftgu"]
-
-	["From the Ground Up / ftgu".Creepers]
-		#Removes the Doomed effect, creates preparations to allow charged creepers to naturally spawn during thunderstorms. Spawns must still be manually added by the modpack dev.
-		"Based Charged Creepers" = true
-		#If spore rockets explosions should create a Spore Cloud from Savage and Ravage
-		"Spore Bomb Two" = true
-		#The chance, out of 100, that a spore rocket will summon a spore cloud
-		#Range: 0 ~ 100
-		"Spore rocket possibilities" = 100
-
-["Darker Depths"]
-
-	["Darker Depths".Biomes]
-		#If Darker Depths Glowstone Forests should be STOPPED from spawning
-		"Glowstone Forest" = false
-
-[heart_crystals]
-
-	[heart_crystals.heart_crystal]
-		#If heart crystals from the heart crystals mod should give the Health Boost effect and regen for awhile instead of giving you permanent hearts
-		impermanentHearts = true
-
-[OpposingForces]
-
-	[OpposingForces.Sawblades]
-		#If the terror sawblades from the opposing forces modification should be banned from doing the tree chop thing, which is VANILLA MINUS and should not be encouraged.
-		"Vanilla Plus Modpack" = true
-

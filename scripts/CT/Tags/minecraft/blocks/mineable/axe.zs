@@ -9,7 +9,7 @@ var stuff = [
 
 
 for s in stuff {
-    <tag:blocks:minecraft:mineable/axe>.addId(<resource:${s}>);
+    <tag:block:minecraft:mineable/axe>.addId(<resource:${s}>);
 }
 
 

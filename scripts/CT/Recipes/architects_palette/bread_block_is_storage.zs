@@ -5,8 +5,8 @@ craftingTable.removeByName("architects_palette:bread_block");
 craftingTable.addShapeless("bread_block_uncompress", <item:minecraft:bread> * 9, [
     <item:architects_palette:bread_block> | <item:architects_palette:crustless_bread_block>
 ]); 
-RUtil.cut.addRecipe("strip_bread_block", 
-    <item:architects_palette:bread_block>, [<item:architects_palette:crustless_bread_block>], <toolaction:axe_strip>);
+<recipetype:farmersdelight:cutting>.addRecipe("strip_bread_block",
+    <item:architects_palette:bread_block>, [<item:architects_palette:crustless_bread_block>], <item_ability:axe_strip>);
 
 
 

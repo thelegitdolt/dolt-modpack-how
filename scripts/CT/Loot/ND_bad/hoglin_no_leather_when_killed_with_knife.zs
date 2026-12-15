@@ -10,10 +10,10 @@ import crafttweaker.api.loot.modifier.LootModifierManager;
 import crafttweaker.api.resource.ResourceLocation;
 
 <entitytype:minecraft:hoglin>.addLootModifier("hoglin_no_leather_when_killed_with_knife", (stacks, context) => {
-    if (context.directKillerEntity is LivingEntity) {
-        val killer = (context.directKillerEntity as Entity) as LivingEntity; 
+    if (context.attackingEntity is LivingEntity) {
+        val killer = (context.attackingEntity as Entity) as LivingEntity; 
 
-        if !(killer.getItemInHand(<constant:minecraft:interactionhand:main_hand>).asIItemStack().definition in <tag:items:farmersdelight:tools/knives>) {
+        if !(killer.getItemInHand(<constant:minecraft:interactionhand:main_hand>).asIItemStack() in <tag:item:farmersdelight:tools/knives>) {
             return stacks; 
         }
 

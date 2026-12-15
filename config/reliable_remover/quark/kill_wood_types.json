@@ -1,6 +1,12 @@
 [
     {
         "action": "remove",
+        "patterns": [
+            "quark:hollow_.*_log",
+            "quark:.*_leaf_carpet",
+            "everycomp:q/.*_leaf_carpet",
+            "everycomp:q/.*/hollow_.*_log"
+        ],
         "items": [
             "quark:blossom_sign",
             "quark:blossom_door",

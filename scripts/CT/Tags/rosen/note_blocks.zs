@@ -21,7 +21,7 @@ val vibe = [
 ];
 
 for i in vibe {
-    <tag:blocks:rosen:vibraphone_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:vibraphone_noteblocks>.addId(<resource:${i}>);
 }
 
 
@@ -45,7 +45,7 @@ val violin = [
 ];
 
 for i in violin {
-    <tag:blocks:rosen:violin_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:violin_noteblocks>.addId(<resource:${i}>);
 }
 
 
@@ -62,11 +62,10 @@ val timpani = [
 ];
 
 for i in timpani {
-    <tag:blocks:rosen:timpani_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:timpani_noteblocks>.addId(<resource:${i}>);
 }
 
 val synth = [
-    "endergetic:cracked_purpur_block",
     "minecraft:purpur_stairs",
     "minecraft:purpur_slab",
     "quark:duskbound_block",
@@ -76,7 +75,7 @@ val synth = [
 ];
 
 for i in synth {
-    <tag:blocks:rosen:synth_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:synth_noteblocks>.addId(<resource:${i}>);
 }
 
 val synth_bass = [
@@ -87,10 +86,10 @@ val synth_bass = [
 ];
 
 for i in synth_bass {
-    <tag:blocks:rosen:synth_bass_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:synth_bass_noteblocks>.addId(<resource:${i}>);
 }
 
-<tag:blocks:rosen:power_guitar_noteblocks>.addId(<resource:quark:charcoal_block>);
+<tag:block:rosen:power_guitar_noteblocks>.addId(<resource:quark:charcoal_block>);
 # add placeable C&C coal here
 
 val piano = [
@@ -99,7 +98,7 @@ val piano = [
 ];
 
 for i in piano {
-    <tag:blocks:rosen:piano_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:piano_noteblocks>.addId(<resource:${i}>);
 }
 
 val organ = [
@@ -131,7 +130,7 @@ val organ = [
 ];
 
 for i in organ {
-    <tag:blocks:rosen:organ_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:organ_noteblocks>.addId(<resource:${i}>);
 }
 
 val music_box = [
@@ -143,7 +142,7 @@ val music_box = [
 ];
 
 for i in music_box {
-    <tag:blocks:rosen:music_box_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:music_box_noteblocks>.addId(<resource:${i}>);
 }
 
 val log_drum = [
@@ -174,7 +173,7 @@ val log_drum = [
 ];
 
 for i in log_drum {
-    <tag:blocks:rosen:log_drum_noteblocks>.addId(<resource:${i}>);
+    <tag:block:rosen:log_drum_noteblocks>.addId(<resource:${i}>);
 }
 
 tag("kick", "architects_palette:chiseled_end_stone_bricks",
@@ -182,9 +181,7 @@ tag("kick", "architects_palette:chiseled_end_stone_bricks",
     "architects_palette:heavy_cracked_end_stone_bricks",
     "supplementaries:end_stone_lamp",
     "architects_palette:choral_end_stone_bricks",
-    "endergetic:chiseled_end_stone_bricks",
     "minecraft:end_stone_brick_wall",
-    "endergetic:cracked_end_stone_bricks",
     "minecraft:end_stone_brick_stairs",
     "minecraft:end_stone_brick_slab");
 
@@ -200,7 +197,7 @@ tag("choir", "minecraft:sculk_vein",
 "minecraft:sculk_sensor",
 "dungeonsdelight:heap_of_ancient_eggs",
 "dungeonsdelight:embedded_eggs",
-"dolt_mod_how:wardenzola");
+"dolts_metadelights:wardenzola");
 
 tag("chime", 
     "minecraft:large_amethyst_bud",
@@ -220,17 +217,17 @@ tag("carillon",
 "caverns_and_chasms:copper_bricks",
 "caverns_and_chasms:copper_brick_stairs",
 "caverns_and_chasms:copper_brick_slab",
-"caverns_and_chasms:copper_button",
+"caverns_and_chasms:lift_button",
 "caverns_and_chasms:weathered_copper_bricks",
 "caverns_and_chasms:weathered_copper_brick_stairs",
 "caverns_and_chasms:weathered_copper_brick_slab",
 "caverns_and_chasms:weathered_copper_brick_wall",
 "caverns_and_chasms:weathered_chiseled_copper_bricks",
 "caverns_and_chasms:weathered_copper_bars",
-"caverns_and_chasms:weathered_copper_button",
+"caverns_and_chasms:weathered_lift_button",
 "caverns_and_chasms:oxidized_chiseled_copper_bricks",
 "caverns_and_chasms:oxidized_copper_bars",
-"caverns_and_chasms:oxidized_copper_button",
+"caverns_and_chasms:oxidized_lift_button",
 "caverns_and_chasms:oxidized_copper_brick_stairs",
 "caverns_and_chasms:oxidized_copper_bricks",
 "caverns_and_chasms:oxidized_copper_brick_wall",
@@ -240,25 +237,25 @@ tag("carillon",
 "caverns_and_chasms:exposed_copper_brick_wall",
 "caverns_and_chasms:exposed_copper_brick_slab",
 "caverns_and_chasms:exposed_copper_brick_stairs",
-"caverns_and_chasms:exposed_copper_button",
+"caverns_and_chasms:exposed_lift_button",
 "caverns_and_chasms:waxed_copper_bricks",
 "caverns_and_chasms:waxed_copper_brick_stairs",
 "caverns_and_chasms:waxed_copper_brick_slab",
 "caverns_and_chasms:waxed_copper_brick_wall",
 "caverns_and_chasms:waxed_chiseled_copper_bricks",
 "caverns_and_chasms:waxed_copper_bars",
-"caverns_and_chasms:waxed_copper_button",
+"caverns_and_chasms:waxed_lift_button",
 "caverns_and_chasms:waxed_exposed_copper_bars",
 "caverns_and_chasms:waxed_exposed_chiseled_copper_bricks",
 "caverns_and_chasms:waxed_exposed_copper_brick_wall",
 "caverns_and_chasms:waxed_exposed_copper_bricks",
 "caverns_and_chasms:waxed_exposed_copper_brick_stairs",
 "caverns_and_chasms:waxed_exposed_copper_brick_slab",
-"caverns_and_chasms:waxed_exposed_copper_button",
+"caverns_and_chasms:waxed_exposed_lift_button",
 "caverns_and_chasms:exposed_copper_bars",
 "caverns_and_chasms:copper_bars",
 "caverns_and_chasms:waxed_oxidized_copper_bars",
-"caverns_and_chasms:waxed_oxidized_copper_button",
+"caverns_and_chasms:waxed_oxidized_lift_button",
 "caverns_and_chasms:waxed_oxidized_copper_brick_stairs",
 "caverns_and_chasms:waxed_oxidized_copper_bricks",
 "caverns_and_chasms:waxed_weathered_copper_brick_slab",
@@ -267,7 +264,7 @@ tag("carillon",
 "caverns_and_chasms:waxed_oxidized_copper_brick_slab",
 "caverns_and_chasms:waxed_oxidized_copper_brick_wall",
 "caverns_and_chasms:waxed_oxidized_chiseled_copper_bricks",
-"caverns_and_chasms:waxed_weathered_copper_button",
+"caverns_and_chasms:waxed_weathered_lift_button",
 "caverns_and_chasms:waxed_weathered_copper_bars",
 "caverns_and_chasms:waxed_weathered_copper_bricks",
 "caverns_and_chasms:waxed_weathered_copper_brick_stairs",
@@ -352,7 +349,7 @@ tag("accordion", "buzzier_bees:honeycomb_bricks",
     "buzzier_bees:honey_lamp");
 
 function tag(instrument as string, blocks... as string[]) as void {
-    val a = <tagmanager:blocks>.tag(new ResourceLocation("rosen", instrument + "_noteblocks"));
+    val a = <tagmanager:block>.tag(ResourceLocation.fromNamespaceAndPath("rosen", instrument + "_noteblocks"));
     for i in blocks {
         a.addId(<resource:${i}>);
     }

@@ -1,0 +1,3 @@
+[emi]
+	#If some potions should be hidden from EMI.
+	"Hide Potions" = true

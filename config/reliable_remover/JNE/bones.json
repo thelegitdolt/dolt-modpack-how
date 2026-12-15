@@ -2,6 +2,7 @@
     {
         "action": "remove",
         "items": [
+            "netherexp:bone_pike",
             "netherexp:skull_block",
             "netherexp:burning_skull_block",
             "netherexp:soul_burning_skull_block",
@@ -14,8 +15,7 @@
 
 
             "netherexp:skeleton_skull_candle",
-            "netherexp:soul_skeleton_skull_candle",     
-            "netherexp:ancient_skeleton_skull_candle"
+            "netherexp:soul_skeleton_skull_candle"
         ]
     }
 ]

@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_left_z_layer4",
+  "textures": {
+    "ingot": "cc_compat:block/born_in_chaos_v1_dark_metal_ingot"
+  }
+}

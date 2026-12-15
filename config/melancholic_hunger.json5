@@ -11,12 +11,12 @@
 		restored_hearts_texture: "BLINKING",
 		restored_hearts_overlay_color: -8912876,
 		hide_experience_bar: false,
-		show_experience_in_inventory: false,
-		show_experience_on_screens: false,
-		show_experience_on_gain: false,
-		enable_experience_animation: false,
+		show_experience_in_inventory: true,
+		show_experience_on_screens: true,
+		show_experience_on_gain: true,
+		enable_experience_animation: true,
 		experience_animation_duration: 150,
-		render_experience_over_background: false
+		render_experience_over_background: true
 	},
 	serverOptions: {
 		disable_hunger: true,
@@ -24,7 +24,7 @@
 		hunger_replacement_effect: "minecraft:poison",
 		hunger_replacement_duration_multiplier: 0.5,
 		gradual_health_regeneration: true,
-		gradual_health_regeneration_speed: 0.8,
+		gradual_health_regeneration_speed: 1.0,
 		saturation_based_regeneration: false,
 		regeneration_at_full_health: "STORED",
 		use_custom_food_stack_sizes: false,
@@ -147,10 +147,10 @@
 			"farmersdelight:vegetable_noodles": 4
 		},
 		sprinting: "LIMITED_BY_HEALTH",
-		sprinting_health_limit: 4,
+		sprinting_health_limit: 6,
 		instant_eating: false,
 		show_food_item_tooltips: false,
-		nourishment_health_boost_hearts_count: 3,
-		nourishment_regen_speed_multiplier: 1.5
+		nourishment_health_boost_hearts_count: 4,
+		nourishment_regen_speed_multiplier: 1.0
 	}
 }

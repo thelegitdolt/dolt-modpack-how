@@ -2,15 +2,6 @@
     {
         "action": "remove",
         "items": [
-            "quark:music_disc_drips",
-            "quark:music_disc_rain",
-            "quark:music_disc_wind",
-            "quark:music_disc_fire",
-            "quark:music_disc_clock",
-            "quark:music_disc_chatter",
-            "quark:music_disc_crickets",
-            "quark:music_disc_ocean",
-
             "quark:dirty_glass_pane", 
             "quark:dirty_glass",
             "quark:trowel",

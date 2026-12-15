@@ -22,7 +22,7 @@ public class Warping {
                 }
             ],
             "result": {
-                "item": output.registryName.toString()
+                "id": output.registryName.toString()
             },
             "dimension": "minecraft:the_nether"
         }); 

@@ -1,0 +1,323 @@
+{
+  "disable": false,
+  "removed": [
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:water\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:mundane\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:thick\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:awkward\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:night_vision\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:invisibility\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:leaping\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:fire_resistance\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:swiftness\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:slowness\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:turtle_master\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:water_breathing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:healing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:harming\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:poison\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:regeneration\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:strength\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:weakness\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:luck\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:slow_falling\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:wind_charged\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:weaving\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:oozing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"minecraft:infested\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"mowziesmobs:poison_resist\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"dolt_mod_how:miming\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"dolt_mod_how:generosity\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"the_beyond:deafening\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"galosphere:astral\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"galosphere:haste\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"species:bloodlust\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"windswept:thorns\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"windswept:frost_resistance\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"upgrade_aquatic:insomnia\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"upgrade_aquatic:restfulness\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"upgrade_aquatic:repellence\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"upgrade_aquatic:vibing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"autumnity:extension\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"nomansland:stasis\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"caverns_and_chasms:rewind\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"caverns_and_chasms:subtle\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"caverns_and_chasms:blindness\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"caverns_and_chasms:revenant\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"buzzier_bees:unluck\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"alexscaves:magnetizing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"alexscaves:deepsight\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"alexscaves:glowing\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"alexscaves:strong_hunger\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"alexscaves:sugar_rush\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"atmospheric:relief\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"atmospheric:worsening\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"quark:resilience\"}}",
+      "amount": 1000
+    },
+    {
+      "type": "fluid",
+      "id": "create:potion",
+      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"oreganized:stunning\"}}",
+      "amount": 1000
+    }
+  ]
+}

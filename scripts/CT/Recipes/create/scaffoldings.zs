@@ -2,7 +2,7 @@ DebugUtil.startScript("recipes/create/scaffoldings");
 
 import crafttweaker.api.ingredient.IIngredient;
 
-doScaffolding(<tag:items:forge:ingots/copper>, "create:copper_scaffolding");
+doScaffolding(<tag:item:c:ingots/copper>, "create:copper_scaffolding");
 doScaffolding(<item:create:brass_ingot>, "create:brass_scaffolding");
 doScaffolding(<item:create:andesite_alloy>, "create:andesite_scaffolding");
 
@@ -14,7 +14,7 @@ function doScaffolding(a as IIngredient, scaf as string) as void {
     val fold = <item:${scaf}>;
 
     craftingTable.addShaped(RUtil.split(scaf)[1] + "_based", fold * 6, [
-        [a, <tag:items:minecraft:planks>, a],
+        [a, <tag:item:minecraft:planks>, a],
         [a, RUtil.air, a],
         [a, RUtil.air, a]
     ]);

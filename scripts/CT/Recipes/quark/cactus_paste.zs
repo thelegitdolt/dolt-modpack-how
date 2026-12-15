@@ -1,5 +1,4 @@
-DebugUtil.startScript("/Recipes/quark/cactus_paste.zs/"); 
-    
+DebugUtil.startScript("recipes/quark/cactus_paste"); 
 
 import crafttweaker.api.recipe.FurnaceRecipeManager;
 
@@ -11,9 +10,4 @@ furnace.addRecipe("cactus_paste", <item:quark:moss_paste>, <item:minecraft:cactu
 craftingTable.addShapeless("slime_from_cactus", <item:minecraft:slime_ball>, [<item:farmersdelight:wheat_dough>, <item:quark:moss_paste>]);
 craftingTable.addShapeless("green_dye_from_paste", <item:minecraft:green_dye>, [<item:quark:moss_paste>]);
 
-
-
-
-
-
-DebugUtil.endScript("/Recipes/quark/cactus_paste.zs"); 
+DebugUtil.endScript("recipes/quark/cactus_paste"); 

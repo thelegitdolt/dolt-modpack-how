@@ -3,38 +3,10 @@
   "enabled": true,
   "rules": [
     {
-      "name": "Blockstate definitions",
+      "name": "Suppress OpenAL info spam",
       "enabled": true,
-      "type": "MESSAGE_REGEX",
-      "pattern": "Exception loading blockstate definition:",
-      "action": "DENY"
-    },
-    {
-      "name": "unable to load model definitions",
-      "enabled": true,
-      "type": "MESSAGE_REGEX",
-      "pattern": "Failed to load model",
-      "action": "DENY"
-    },
-    {
-      "name": "unable to load model definitions",
-      "enabled": true,
-      "type": "MESSAGE_REGEX",
-      "pattern": "Unable to load model",
-      "action": "DENY"
-    },
-    {
-      "name": "Sound physics Sound config",
-      "enabled": true,
-      "type": "MESSAGE_REGEX",
-      "pattern": "Unknown sound in sound rate config",
-      "action": "DENY"
-    },
-    {
-      "name": "Missing texture model definitions",
-      "enabled": true,
-      "type": "MESSAGE_REGEX",
-      "pattern": "Missing textures in model",
+      "type": "LOGGER_NAME",
+      "pattern": "org.lwjgl.openal",
       "action": "DENY"
     },
     {
@@ -42,6 +14,20 @@
       "enabled": true,
       "type": "MESSAGE_REGEX",
       "pattern": ".DS_Store",
+      "action": "DENY"
+    },
+    {
+      "name": "quark composting stuff",
+      "enabled": true,
+      "type": "MESSAGE_REGEX",
+      "pattern": "to CompostManager with chance",
+      "action": "DENY"
+    },
+    {
+      "name": "Allows remove recipes by overwriting them with {}",
+      "enabled": true,
+      "type": "MESSAGE_REGEX",
+      "pattern": "gson.JsonParseException: Input does not contain a key [type]: MapLike[{}]",
       "action": "DENY"
     }
   ]

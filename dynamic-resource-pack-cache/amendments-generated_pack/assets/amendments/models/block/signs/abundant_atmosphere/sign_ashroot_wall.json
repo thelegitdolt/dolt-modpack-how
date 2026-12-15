@@ -1,0 +1,8 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "amendments:block/signs/sign_wall",
+	"textures": {
+		"1": "amendments:block/signs/abundant_atmosphere/sign_ashroot",
+		"particle": "amendments:block/signs/abundant_atmosphere/sign_ashroot"
+	}
+}

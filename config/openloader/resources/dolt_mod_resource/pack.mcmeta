@@ -10,6 +10,10 @@
 				"path": "texts/splashes"            
 			},
 			{
+				"namespace": "netherexp",
+				"path": "texts/splashes"            
+			},
+			{
 				"namespace": "dungeonsdelight",
 				"path": "texts/splashes"            
 			}

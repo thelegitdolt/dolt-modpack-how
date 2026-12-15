@@ -5,13 +5,13 @@ import crafttweaker.api.food.FoodProperties;
 import crafttweaker.api.entity.effect.MobEffectInstance;
 
 
-<item:netherexp:cooked_hogham>.food = <item:netherexp:hogham>.food.setNutrition(12);
+<item:netherexp:cooked_hogham>.definition.food = <item:netherexp:hogham>.food.withNutrition(12);
 
-val food = FoodProperties.create(2, 1).setIsFastFood(true)
-    .addEffect(new MobEffectInstance(<mobeffect:minecraft:poison>, 50), 0.05f)
-    .addEffect(new MobEffectInstance(<mobeffect:minecraft:glowing>, 100), 0.5f);
+val lightsporeFood = FoodProperties.create(2, 1, false, 1)
+    .withEffect(MobEffectInstance.of(<mobeffect:minecraft:poison>, 50), 0.05f)
+    .withEffect(MobEffectInstance.of(<mobeffect:minecraft:glowing>, 100), 0.5f);
 
-<item:netherexp:lightspores>.food = food; 
-<item:netherexp:nightspores>.food = food; 
+<item:netherexp:lightspores>.definition.food = lightsporeFood;
+<item:netherexp:nightspores>.definition.food = lightsporeFood;
 
 DebugUtil.endScript("foods/jne/hogham_and_lightspores"); 

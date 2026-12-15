@@ -64,11 +64,11 @@ function lanterns_okay(modid as string, lantern as string, torch as IIngredient)
     craftingTable.addShaped(lantern + "lantern_based", <item:${modid + ":" + lantern + "lantern"
     }>, [
         [
-            <tag:items:forge:nuggets/iron>
+            <tag:item:c:nuggets/iron>
         ], 
         [torch], 
         [
-            <tag:items:forge:nuggets/iron>
+            <tag:item:c:nuggets/iron>
         ]
     ]);
 }
@@ -134,8 +134,6 @@ function cheapen_cringe_gold_food(food as string, gold as string, recipe as stri
 
 lanterns_okay("minecraft", "", <item:minecraft:torch>);
 lanterns_okay("minecraft", "soul_", <item:minecraft:soul_torch>);
-lanterns_okay("endergetic", "ender_", <item:endergetic:ender_torch>);
-lanterns_okay("netherexp", "ancient_", <item:netherexp:ancient_torch>);
 lanterns_okay("caverns_and_chasms", "cupric_", <item:caverns_and_chasms:cupric_torch>);
 
 craftingTable.removeByName("dungeonsdelight:living_lantern");
@@ -149,6 +147,5 @@ cheapen_gold_food("minecraft:carrot", "minecraft:golden_carrot");
 cheapen_gold_food("minecraft:melon_slice", "minecraft:glistering_melon_slice"); 
 cheapen_gold_food("atmospheric:passion_fruit", "atmospheric:shimmering_passion_fruit"); 
 cheapen_gold_food("galosphere:lichen_cordyceps", "galosphere:golden_lichen_cordyceps"); 
-cheapen_cringe_gold_food("minecraft:potato", "sob:golden_potato", "sob:crafting/golden_potato"); 
 
 DebugUtil.endScript("recipes/misc/nugget"); 

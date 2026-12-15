@@ -2,16 +2,28 @@
 
 TLUtil.startScript("tags/minecraft/blocks/mineable/pickaxe"); 
 
-<tag:blocks:forge:glass>.add(<tag:blocks:oreganized:crystal_glass_panes>);
-<tag:blocks:forge:glass>.addId(<resource:netherexp:soul_glass>);
-<tag:blocks:forge:glass>.addId(<resource:netherexp:discernment_glass>);
-<tag:blocks:minecraft:mineable/pickaxe>.add(<tag:blocks:forge:glass>);
-<tag:blocks:minecraft:mineable/pickaxe>.add(<tag:blocks:forge:glass_blocks>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:etcetera:light_bulb>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:etcetera:tinted_light_bulb>);
-<tag:blocks:minecraft:mineable/pickaxe>.add(<tag:blocks:forge:glass_panes>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:upgrade_aquatic:glass_trapdoor>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:upgrade_aquatic:glass_door>);
+for i in TLUtil.colors {
+    <tag:block:c:glass>.addId(<resource:clayworks:${i}_stained_glass_door>);
+    <tag:block:c:glass>.addId(<resource:clayworks:${i}_stained_glass_trapdoor>);
+}
+
+for i in TLUtil.dyeDepotColors {
+    <tag:block:c:glass>.addId(<resource:clayworks:${i}_stained_glass_door>);
+    <tag:block:c:glass>.addId(<resource:clayworks:${i}_stained_glass_trapdoor>);
+}
+
+
+<tag:block:c:glass>.add(<tag:block:oreganized:crystal_glass_panes>);
+<tag:block:c:glass>.addId(<resource:netherexp:soul_glass>);
+<tag:block:c:glass>.addId(<resource:netherexp:discernment_glass>);
+<tag:block:minecraft:mineable/pickaxe>.add(<tag:block:c:glass>);
+<tag:block:minecraft:mineable/pickaxe>.add(<tag:block:c:glass_blocks>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:etcetera:light_bulb>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:etcetera:tinted_light_bulb>);
+<tag:block:minecraft:mineable/pickaxe>.add(<tag:block:c:glass_panes>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:clayworks:glass_trapdoor>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:clayworks:glass_door>);
+
 
 
 var skulls = [
@@ -37,24 +49,6 @@ var skulls = [
     "minecraft:wither_skeleton_wall_skull",
     "supplementaries:enderman_head",
     "supplementaries:enderman_wall_head",
-    "sullysmod:gigantic_ancient_skull",
-    "sullysmod:gigantic_ancient_wall_skull",
-    "sullysmod:ribbed_ancient_skull",
-    "sullysmod:ribbed_ancient_wall_skull",
-    "sullysmod:long_ancient_skull",
-    "sullysmod:long_ancient_wall_skull",
-    "sullysmod:horned_ancient_skull",
-    "sullysmod:horned_ancient_wall_skull",
-    "sullysmod:flatbilled_ancient_skull",
-    "sullysmod:flatbilled_ancient_wall_skull",
-    "sullysmod:tiny_ancient_skull",
-    "sullysmod:tiny_ancient_wall_skull",
-    "sullysmod:cracked_ancient_skull",
-    "sullysmod:cracked_ancient_wall_skull",
-    "sullysmod:wide_ancient_skull",
-    "sullysmod:wide_ancient_wall_skull",
-    "sullysmod:crested_ancient_skull",
-    "sullysmod:crested_ancient_wall_skull",
     "piglinproliferation:zombified_piglin_head",
     "piglinproliferation:zombified_piglin_wall_head",
     "piglinproliferation:piglin_brute_head",
@@ -81,18 +75,18 @@ var skulls = [
 ] as string[];
 
 
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:quark:monster_box>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:quark:monster_box>);
 
 for skull in skulls {
-    <tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:${skull}>);
+    <tag:block:minecraft:mineable/pickaxe>.addId(<resource:${skull}>);
 }
 
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:minecraft:beacon>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:minecraft:glowstone>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:minecraft:lever>);
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:minecraft:sea_lantern>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:minecraft:beacon>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:minecraft:glowstone>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:minecraft:lever>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:minecraft:sea_lantern>);
 
-<tag:blocks:minecraft:mineable/pickaxe>.addId(<resource:alexscaves:enigmatic_engine>);
+<tag:block:minecraft:mineable/pickaxe>.addId(<resource:alexscaves:enigmatic_engine>);
 
 
 

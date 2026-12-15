@@ -6,10 +6,10 @@
         "text": "Dolt spawn (not the mod)"
       }
     ],
-"filter": {
-		"block": [
-		]    
-	}     
+    "filter": {
+        "block": [
+        ]    
+    },     
     "pack_format": 12
   }
 }

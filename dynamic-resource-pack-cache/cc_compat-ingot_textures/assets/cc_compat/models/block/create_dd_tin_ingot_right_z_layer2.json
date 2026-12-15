@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_right_z_layer2",
+  "textures": {
+    "ingot": "cc_compat:block/create_dd_tin_ingot"
+  }
+}

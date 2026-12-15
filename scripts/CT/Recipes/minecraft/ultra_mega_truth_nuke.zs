@@ -5,7 +5,7 @@ RUtil.overwrite("minecraft:ender_eye", (a, b) => {
         <item:minecraft:ender_pearl>, <item:minecraft:diamond>
     ]);
 });
-val stone = <tag:items:minecraft:stone_crafting_materials>;
+val stone = <tag:item:minecraft:stone_crafting_materials>;
 
 RUtil.overwrite("minecraft:brewing_stand", (a, b) => {
     craftingTable.addShaped(a, b, [

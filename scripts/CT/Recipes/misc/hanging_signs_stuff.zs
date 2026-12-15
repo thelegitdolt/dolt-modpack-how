@@ -5,7 +5,7 @@ var builder = WoodGroup.create("wormwood")
     .add("planks", "%s_planks");
 var pairs = builder.build(); 
 
-for i in 0 .. builder.length() {
+for i in 0 .. (pairs["sign"].length) {
     val sign = pairs["sign"][i];
     val plank = pairs["planks"][i];
 
@@ -25,7 +25,5 @@ for i in 0 .. builder.length() {
         [plankItem, plankItem, plankItem]
     ]);
 }
-
-
 
 DebugUtil.endScript("recipes/misc/hanging_signs_stuff"); 

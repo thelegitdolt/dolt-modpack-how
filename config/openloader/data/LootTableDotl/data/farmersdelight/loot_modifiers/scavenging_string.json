@@ -3,11 +3,11 @@
   "conditions": [
     {
       "condition": "minecraft:entity_properties",
-      "entity": "killer",
+      "entity": "attacker",
       "predicate": {
         "equipment": {
           "mainhand": {
-            "tag": "farmersdelight:tools/knives"
+            "items": "#farmersdelight:tools/knives"
           }
         }
       }
@@ -27,13 +27,6 @@
           "entity": "this",
           "predicate": {
             "type": "neapolitan:plantain_spider"
-          }
-        },
-        {
-          "condition": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "type": "sullysmod:jungle_spider"
           }
         },
         {

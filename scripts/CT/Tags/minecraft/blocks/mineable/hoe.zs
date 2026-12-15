@@ -19,7 +19,7 @@ var froglights = [
 ]
  as string[];
 
- <tag:blocks:minecraft:mineable/axe>.removeId(<resource:atmospheric:barrel_cactus_batch>);
+ <tag:block:minecraft:mineable/axe>.removeId(<resource:atmospheric:barrel_cactus_batch>);
 
 add(cacti);
 add(froglights);
@@ -27,11 +27,11 @@ add(froglights);
 
 function add(hi as string[]) as void {
     for hello in hi {
-        <tag:blocks:minecraft:mineable/hoe>.addId(<resource:${hello}>);
+        <tag:block:minecraft:mineable/hoe>.addId(<resource:${hello}>);
     }
 }
 
-<tag:blocks:minecraft:mineable/hoe>.addId(<resource:minecraft:cocoa>);
+<tag:block:minecraft:mineable/hoe>.addId(<resource:minecraft:cocoa>);
  
 
 

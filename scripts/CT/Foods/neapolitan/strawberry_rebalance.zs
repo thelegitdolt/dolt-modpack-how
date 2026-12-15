@@ -13,10 +13,8 @@ setThingStrawb(<item:neapolitan:strawberry_banana_smoothie>, 1);
 setThingStrawb(<item:neapolitan:strawberry_bean_bonbons>, 2);
 
 function setThingStrawb(item as IItemStack, newThing as int) as void {
-    item.food = item.food.setNutrition(newThing);
+    item.definition.food = item.food.withNutrition(newThing);
 }
-
-
 
 
 DebugUtil.endScript("/Foods/neapolitan/strawberry_rebalance"); 

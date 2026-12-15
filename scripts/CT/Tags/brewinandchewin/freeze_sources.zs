@@ -38,7 +38,7 @@ var creams = [
 ] as string[];
 
 for ice in creams{
-    <tag:blocks:brewinandchewin:freeze_sources>.addId(<resource:${ice}>);
+    <tag:block:brewinandchewin:freeze_sources>.addId(<resource:${ice}>);
 }
 
 

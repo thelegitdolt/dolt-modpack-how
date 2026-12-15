@@ -4,41 +4,35 @@ DebugUtil.startScript("recipes/misc/goodbye_chiseled_crafting");
 
 import crafttweaker.api.recipe.type.Recipe;
 import crafttweaker.api.world.Container;
-import crafttweaker.api.item.Ingredient;
+import crafttweaker.api.recipe.RecipeHolder;
 import crafttweaker.api.ingredient.IIngredient;
 import crafttweaker.api.item.IItemStack;
 import crafttweaker.api.recipe.type.ShapedRecipe;
+import crafttweaker.api.recipe.type.CraftingRecipe;
+import crafttweaker.api.recipe.input.type.CraftingInput;
 
 
-
-
-for recipe in (craftingTable.getAllRecipes() as stdlib.List<Recipe<Container>>) {
+for recipe in (craftingTable.allRecipes as stdlib.List<RecipeHolder<CraftingRecipe>>) {
+    println("john id: " + recipe.id);
     val chiseledOrBoard = isTwoSlabsRecipe(recipe);
-    if (chiseledOrBoard) {
-        val path = recipe.resultItem.registryName.getPath();
-        if (!("chiseled" in path) && !("board" in path) && !isStoneCutterResult(recipe.resultItem)) {
+    if chiseledOrBoard {
+        val path = recipe.value.resultItem.registryName.getPath();
+        if (!("chiseled" in path) && !("board" in path)) {
         } else {
             craftingTable.removeByName(recipe.id);
         }
     }
 }
 
-function isStoneCutterResult(item as IItemStack) as bool {
-    for recipe in (stoneCutter.getAllRecipes() as stdlib.List<Recipe<Container>>) {
-        if (recipe.resultItem.asItemLike() == item.asItemLike()) {
-            return true; 
-        }
-    }
-    return false;
-}
-
-function isTwoSlabsRecipe(recipe as Recipe<Container>) as bool {
-    val ings = recipe.ingredients;
+function isTwoSlabsRecipe(recipe as RecipeHolder<CraftingRecipe>) as bool {
+    val ings = recipe.value.ingredients;
     var counter = 0; 
     var stack = RUtil.air as IIngredient;
     for ing in ings {
-        if (!isAir(ing)) {
-            if (!("slab" in ing.items[0].registryName.getPath())) {
+        println(ing.commandString);
+        println("WHAT'S UP YOU DUMB PERSON!!");
+        if !(ing.empty) {
+            if !RUtil.askIng(ing, item => "slab" in item.registryName.getPath()) {
                 return false; 
             }
 

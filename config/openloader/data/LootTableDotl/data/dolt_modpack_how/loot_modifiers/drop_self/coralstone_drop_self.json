@@ -83,7 +83,32 @@
         "upgrade_aquatic:chiseled_chrome_coralstone",
         "upgrade_aquatic:chiseled_pillow_coralstone",
         "upgrade_aquatic:chiseled_rock_coralstone",
-        "upgrade_aquatic:chiseled_silk_coralstone"
+        "upgrade_aquatic:chiseled_silk_coralstone",
+        "upgrade_spawnquatic:reed_coralstone",
+        "upgrade_spawnquatic:heart_coralstone",
+        "upgrade_spawnquatic:heart_coralstone_stairs",
+        "upgrade_spawnquatic:reed_coralstone_stairs",
+        "upgrade_spawnquatic:reed_coralstone_slab",
+        "upgrade_spawnquatic:heart_coralstone_slab",
+        "upgrade_spawnquatic:heart_coralstone_wall",
+        "upgrade_spawnquatic:reed_coralstone_wall",
+        "upgrade_spawnquatic:chiseled_reed_coralstone",
+        "upgrade_spawnquatic:chiseled_heart_coralstone",
+        "upgrade_spawnquatic:chiseled_spike_coralstone",
+        "upgrade_spawnquatic:spike_coralstone_wall",
+        "upgrade_spawnquatic:spike_coralstone_slab",
+        "upgrade_spawnquatic:spike_coralstone_stairs",
+        "upgrade_spawnquatic:spike_coralstone",
+        "upgrade_spawnquatic:thorn_coralstone",
+        "upgrade_spawnquatic:thorn_coralstone_stairs",
+        "upgrade_spawnquatic:wax_coralstone_stairs",
+        "upgrade_spawnquatic:wax_coralstone",
+        "upgrade_spawnquatic:wax_coralstone_slab",
+        "upgrade_spawnquatic:thorn_coralstone_slab",
+        "upgrade_spawnquatic:thorn_coralstone_wall",
+        "upgrade_spawnquatic:wax_coralstone_wall",
+        "upgrade_spawnquatic:chiseled_wax_coralstone",
+        "upgrade_spawnquatic:chiseled_thorn_coralstone"
       ]
     }
   ]

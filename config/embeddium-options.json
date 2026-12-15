@@ -20,11 +20,11 @@
     "use_block_face_culling": true,
     "use_compact_vertex_format": true,
     "use_translucent_face_sorting_v2": true,
+    "use_render_pass_optimization": true,
     "use_no_error_g_l_context": true
   },
   "notifications": {
-    "force_disable_donation_prompts": false,
     "has_cleared_donation_button": false,
-    "has_seen_donation_prompt": true
+    "has_seen_donation_prompt": false
   }
 }

@@ -3,7 +3,11 @@
         "action": "remove",
         "items": [
             "wallpapers:bricks_wallpaper_roll",
-            "wallpapers:bricks_wallpaper_block"
+            "wallpapers:bricks_wallpaper_block",
+            "wallpapers:ultimate_wallpaper_block",
+            "wallpapers:ultra_ultimate_wallpaper_block",
+            "wallpapers:ultimate_wallpaper_roll",
+            "wallpapers:ultra_ultimate_wallpaper_roll"
         ]
     },
     {

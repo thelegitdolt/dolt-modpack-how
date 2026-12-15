@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/silver_ingot_left_x_layer3",
+  "textures": {
+    "ingot": "cc_compat:block/terramity_virentium_alloy_ingot"
+  }
+}

@@ -2,10 +2,14 @@ import os
 from typing import Callable
 import paths
 
+
+def contains(string):
+    return lambda name, contents: string in contents
+
 """
     
 """
-def deepFindWithContent(path: str, pred: Callable[[str, str], bool]):
+def search(path: str, pred: Callable[[str, str], bool]):
     for name in os.listdir(path):
         absolute_path: str = path + '/' + name
 
@@ -19,7 +23,7 @@ def deepFindWithContent(path: str, pred: Callable[[str, str], bool]):
                     continue
 
             if pred(absolute_path, contents):
-                yield absolute_path
+                yield name
 
 def deepFind(path: str, pred: Callable[[str], bool]):
     for name in os.listdir(path):
@@ -29,7 +33,7 @@ def deepFind(path: str, pred: Callable[[str], bool]):
             yield from deepFind(absolute_path, pred)
 
         elif pred(absolute_path):
-            yield absolute_path
+            yield name
 
 if __name__ == '__main__':
     a = f"{paths.test_modpack}/config/openloader/data"

@@ -33,7 +33,7 @@ CUtil.copperRecipe(
             c, c, c, c, c, c, c, c, c
         ]);
     }, 
-    "caverns_and_chasms:chiseled_copper", "copper_ingot");
+    "minecraft:chiseled_copper", "copper_ingot");
 
 CUtil.copperRecipe(
     "chiseled_copper_unpack_based", 
@@ -42,27 +42,27 @@ CUtil.copperRecipe(
             result
         ]);
     }, 
-    "copper_ingot", "caverns_and_chasms:chiseled_copper");
+    "copper_ingot", "minecraft:chiseled_copper");
 
 for oxi in CUtil.coppers {
-    stoneCutter.remove(<item:caverns_and_chasms:${oxi}chiseled_copper>);
+    stoneCutter.remove(<item:minecraft:${oxi}chiseled_copper>);
 }
 
 CUtil.copperRecipe(
     "copper_door_are_good", (name, c, result) => {
         craftingTable.addShaped(name, result * 3, [[c, c], [c, c], [c, c]]);
-    }, "minecraft:copper_block", "caverns_and_chasms:copper_door"
+    }, "minecraft:copper_block", "minecraft:copper_door"
 );
 
 CUtil.copperRecipe(
     "copper_trapdoors_are_good", (name, c, result) => {
         craftingTable.addShaped(name, result * 2, [[c, c, c], [c, c, c]]);
-    }, "minecraft:copper_block", "caverns_and_chasms:copper_trapdoor"
+    }, "minecraft:copper_block", "minecraft:copper_trapdoor"
 );
 
 for i in CUtil.coppers {
-    craftingTable.removeByName("caverns_and_chasms:" + i + "copper_door");
-    craftingTable.removeByName("caverns_and_chasms:" + i + "copper_trapdoor");
+    craftingTable.removeByName("minecraft:" + i + "copper_door");
+    craftingTable.removeByName("minecraft:" + i + "copper_trapdoor");
 }
 
 
