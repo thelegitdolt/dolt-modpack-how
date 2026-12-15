@@ -9,7 +9,8 @@
 
 - Misc
     - The Vanilla Tweaks smoother fonts is now optional and can be turned off in the resource pack menu. 
-
+    - Added the Dye Depot Fusion CT pack by ME so now dye depot glass and arid glass will have connected textures
+    
 - Vanilla
     - Added some game information for the players....
         - Currently stone pickaxe & wheat seeds change
