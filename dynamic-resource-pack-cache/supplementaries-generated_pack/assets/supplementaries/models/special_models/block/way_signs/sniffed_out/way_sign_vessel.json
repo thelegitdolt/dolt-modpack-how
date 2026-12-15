@@ -1,8 +1,0 @@
-{
-	"credit": "Made with Blockbench",
-	"parent": "supplementaries:block/way_signs/template",
-	"textures": {
-		"particle": "supplementaries:block/way_signs/sniffed_out/way_sign_vessel",
-		"sign": "supplementaries:block/way_signs/sniffed_out/way_sign_vessel"
-	}
-}

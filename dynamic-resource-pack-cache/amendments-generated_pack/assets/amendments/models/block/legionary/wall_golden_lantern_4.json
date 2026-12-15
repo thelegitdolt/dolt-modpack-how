@@ -1,9 +1,0 @@
-{
-	"loader": "amendments:wall_lantern",
-	"support": {
-		"parent": "amendments:block/legionary/wall_golden_lantern_4_template",
-		"textures": {
-			"1": "amendments:block/wall_lanterns/legionary/golden_lantern"
-		}
-	}
-}

@@ -1,6 +1,0 @@
-{
-  "parent": "caverns_and_chasms:block/silver_ingot_right_z_layer1",
-  "textures": {
-    "ingot": "cc_compat:block/tconstruct_seared_brick"
-  }
-}
