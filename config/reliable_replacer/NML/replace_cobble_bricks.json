@@ -1,0 +1,12 @@
+{
+  "swapper": {
+    "nomansland:cobblestone_bricks": "caverns_and_chasms:cobblestone_bricks",
+    "nomansland:cobblestone_brick_slab": "caverns_and_chasms:cobblestone_brick_slab",
+    "nomansland:cobblestone_brick_stairs": "caverns_and_chasms:cobblestone_brick_stairs",
+    "nomansland:cobblestone_brick_wall": "caverns_and_chasms:cobblestone_brick_wall",
+    "nomansland:mossy_cobblestone_bricks": "caverns_and_chasms:mossy_cobblestone_bricks",
+    "nomansland:mossy_cobblestone_brick_slab": "caverns_and_chasms:mossy_cobblestone_brick_slab",
+    "nomansland:mossy_cobblestone_brick_stairs": "caverns_and_chasms:mossy_cobblestone_brick_stairs",
+    "nomansland:mossy_cobblestone_brick_wall": "caverns_and_chasms:mossy_cobblestone_brick_wall"
+  }
+}

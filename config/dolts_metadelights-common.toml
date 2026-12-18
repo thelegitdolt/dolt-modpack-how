@@ -12,15 +12,15 @@
 
 	[nethersdelight.magma_cakes]
 		#If frogs should become unable to consume magma cakes
-		"Magma Cakes Good" = false
+		"Magma Cakes Good" = true
 
 	[nethersdelight.ghasta]
 		#If the ghasta with cream should be stopped from regenerating itself
-		"Be normal ghasta" = false
+		"Be normal ghasta" = true
 
 	[nethersdelight."hoglin mounts"]
 		#If hoglin mounts should never zombify and whatever
-		"Abnormal Hoglins" = false
+		"Abnormal Hoglins" = true
 
 	["Dungeon's Delight"."Brewing and Chewing Wardenzola"]
 		#If Wardenzola Dungeons Delight Should be Brewing and Chewingified; this means that they are placeable and have a keg recipe, as well as wedges.
@@ -35,10 +35,10 @@
 	#The persistence effect from atmospheric will check your speed according to how low your health is instead of your hunger.
 	"Other Criterion for Persistence" = true
 	#If quark's food tooltip will display hearts instead of chicken shanks.
-	"Hunger is gone" = false
+	"Hunger is gone" = true
 	#If having the vanilla Hunger effect should prevent the player from sprinting.
 	"Hunger Prevents Sprinting" = true
 	#If strawberries from neapolitan should heal you instantly instead of over time.
-	"Instahealing Strawbs" = false
+	"Instahealing Strawbs" = true
 	#If the nutrition of all foods should be nerfed so they give less hunger
-	"Sweeping Nerfs to Hunger" = false
+	"Sweeping Nerfs to Hunger" = true

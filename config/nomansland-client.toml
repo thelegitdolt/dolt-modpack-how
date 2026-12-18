@@ -27,3 +27,9 @@
 	# Default: 256
 	# Range: -2048 ~ 4096
 	upperAtmosphereEndHeight = 256
+
+[music]
+	#The chance Anachronistic plays instead of other music while high up under open sky. Set to 0 to disable.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	anachronisticChance = 0.1

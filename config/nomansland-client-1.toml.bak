@@ -17,3 +17,13 @@
 [inverted_bell_client]
 	#Whether to apply a blur effect while teleporting via Inverted Bell
 	invertedBellBlur = true
+
+[upper_atmosphere]
+	#The height at which the upper atmosphere starts to fade in.
+	# Default: 180
+	# Range: -2048 ~ 4096
+	upperAtmosphereStartHeight = 180
+	#The height at which the upper atmosphere is fully visible. Must be above the start height.
+	# Default: 256
+	# Range: -2048 ~ 4096
+	upperAtmosphereEndHeight = 256
