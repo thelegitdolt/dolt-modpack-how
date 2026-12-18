@@ -1,0 +1,40 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    {
+      "item": "caverns_and_chasms:silver_ingot"
+    },
+    {
+      "item": "caverns_and_chasms:silver_ingot"
+    },
+    {
+      "item": "caverns_and_chasms:silver_ingot"
+    },
+    {
+      "item": "caverns_and_chasms:silver_ingot"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "caverns_and_chasms:necromium_ingot"
+    }
+  ]
+}

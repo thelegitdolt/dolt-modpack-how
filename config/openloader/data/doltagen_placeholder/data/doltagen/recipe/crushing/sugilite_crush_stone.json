@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:sugilite"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.1,
+      "id": "caverns_and_chasms:spinel"
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:quartz"
+    }
+  ]
+}

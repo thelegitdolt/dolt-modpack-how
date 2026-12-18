@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "alexscaves:toxic_paste"
+    },
+    {
+      "item": "alexscaves:sulfur_dust"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "alexscaves:polymer_plate"
+    }
+  ]
+}

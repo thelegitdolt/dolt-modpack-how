@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:flours/wheat"
+    },
+    {
+      "tag": "c:flours/wheat"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:water"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "farmersdelight:wheat_dough"
+    }
+  ]
+}

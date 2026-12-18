@@ -1,0 +1,15 @@
+{
+  "molding": "json",
+  "remolder": {
+    "type": "replace",
+    "target": "parent",
+    "value": "doltagen:mining/obtain_electrum"
+  },
+  "selector": {
+    "type": "names",
+    "config": [
+      "oreganized:advancement/adventure/terminal_velocity",
+      "oreganized:advancement/story/electrum_gear"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create:zinc_ore"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "count": 3,
+      "id": "create:raw_zinc"
+    },
+    {
+      "chance": 0.25,
+      "count": 2,
+      "id": "create:raw_zinc"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:stone"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

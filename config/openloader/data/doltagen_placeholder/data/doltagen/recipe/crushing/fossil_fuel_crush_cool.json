@@ -1,0 +1,10 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "netherexp:fossil_fuel"
+    }
+  ],
+  "processing_time": 100,
+  "results": []
+}

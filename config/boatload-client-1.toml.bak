@@ -1,8 +1,12 @@
 	[items.boats]
 		#If the model of boats and large boats should have their corners filled in, for a more cubed look (requires restart)
 		"Boat model corners" = false
-		#If a boat item with a banner attached will display the banner info in the tooltip
-		"Display banner in tooltip" = true
+
+		[items.boats.banners]
+			#If a boat item with a banner will display the banner info in the tooltip
+			"Display banner in tooltip" = true
+			#If a boat item with a banner will display an overlay of the banner on its item model (may require restart)
+			"Display banner overlay" = true
 
 	[items.vehicles]
 		#In this context, 'vehicle' refers to both boats and minecarts, not just boats

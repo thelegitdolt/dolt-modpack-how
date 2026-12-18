@@ -10,6 +10,10 @@
 				"path": "silver_ingot_compat_galosphere"            
 			},
 			{
+				"namespace": "farmersrespite",
+				"path": "recipe/brewing/melon_juice"            
+			},
+			{
 				"namespace": "blasted_barrens",
 				"path": "compat/ashen_sand_from_crafting"            
 			},

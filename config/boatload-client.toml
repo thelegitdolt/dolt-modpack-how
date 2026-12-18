@@ -17,10 +17,6 @@
 		[items.vehicles.chests]
 			#If a vehicle item with a chest will display the chest name in the tooltip
 			"Display chest name in tooltip" = false
-			#If a vehicle item with a chest will have a dynamic item name based on the chest
-			#(i.e. 'Spruce Boat with Acacia Chest'
-			#This will likely not work properly for many languages
-			"Dynamic chest vehicle item name" = true
 			#If a vehicle item with a chest will display an overlay of the chest on its item model (may require restart)
 			"Display chest variant overlay" = true
 

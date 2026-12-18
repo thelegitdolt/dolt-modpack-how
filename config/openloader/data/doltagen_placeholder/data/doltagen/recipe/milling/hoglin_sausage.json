@@ -1,0 +1,23 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "c:foods/whole_meats"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 2,
+      "id": "mynethersdelight:hoglin_sausage"
+    },
+    {
+      "chance": 0.5,
+      "id": "mynethersdelight:hoglin_sausage"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:bone_meal"
+    }
+  ]
+}

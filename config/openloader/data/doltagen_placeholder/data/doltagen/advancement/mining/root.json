@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "have_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stone_pickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/deepslate.png",
+    "description": {
+      "translate": "advancements.doltagen.mining.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:stone_pickaxe"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.doltagen.mining.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "have_pickaxe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

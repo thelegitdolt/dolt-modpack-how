@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "darkerdepths:darkslate"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.05,
+      "id": "minecraft:deepslate"
+    },
+    {
+      "chance": 0.05,
+      "id": "minecraft:coal"
+    }
+  ]
+}

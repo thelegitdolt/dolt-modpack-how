@@ -1,0 +1,16 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:sculk_catalyst"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "chance": 0.33,
+      "count": 2,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

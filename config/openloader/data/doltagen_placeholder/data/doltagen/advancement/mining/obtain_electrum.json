@@ -1,0 +1,33 @@
+{
+  "parent": "doltagen:mining/root",
+  "criteria": {
+    "have_electrum": {
+      "conditions": {
+        "items": [
+          {
+            "items": "oreganized:electrum_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.doltagen.mining.obtain_electrum.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "oreganized:electrum_ingot"
+    },
+    "title": {
+      "translate": "advancements.doltagen.mining.obtain_electrum.title"
+    }
+  },
+  "requirements": [
+    [
+      "have_electrum"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

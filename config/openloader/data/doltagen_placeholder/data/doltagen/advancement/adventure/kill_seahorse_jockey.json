@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "kill_john_jockey": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:drowned",
+              "vehicle": {
+                "type": "spawn:seahorse"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.doltagen.adventure.kill_seahorse_jockey.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "spawn:seahorse_bucket"
+    },
+    "title": {
+      "translate": "advancements.doltagen.adventure.kill_seahorse_jockey.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_john_jockey"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

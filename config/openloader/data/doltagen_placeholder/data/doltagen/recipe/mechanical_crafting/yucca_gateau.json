@@ -1,0 +1,18 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "y": {
+      "item": "atmospheric:yucca_gateau"
+    }
+  },
+  "pattern": [
+    "yyyyy",
+    "yyyyy"
+  ],
+  "result": {
+    "count": 1,
+    "id": "atmospheric:yucca_gateau"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:guanostone"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.02,
+      "id": "minecraft:dirt"
+    },
+    {
+      "chance": 0.05,
+      "id": "minecraft:bone_meal"
+    }
+  ]
+}

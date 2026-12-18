@@ -44,8 +44,14 @@
 
 ### Create
 - Only stone tools is required to mine Zinc ore
+- Fixed casing recipes not working 
+- Villagers
 
+### Etcetera
+- mobs now have a small chance to spawn with etcetera's hats and sweaters
 
+### Farmer's Respite
+- Melon juice can no longer be brewed in a kettle
 
-- removed coffee -> restfulness recipe
-
+### Misc
+- Removed some dye depot integration with textures missing

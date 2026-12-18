@@ -21,10 +21,10 @@
 		#If named vehicles will display their name on either side of their model
 		#The text can also be dyed with dyes and made to glow with glow ink
 		"Vehicle naming" = true
-		#If shift right-clicking a vehicle with a chest, furnace, or other allowed content in hand will place it in the vehicle in-world
-		"Place items in vehicles" = true
-		#If shift right-clicking a vehicle that has a chest, furnace, or other content with a pickaxe or axe respectively will remove it in-world 
-		"Remove items from vehicles" = true
+		#If a vehicle item with a chest will have a dynamic item name based on the chest
+		#(i.e. 'Spruce Boat with Acacia Chest'
+		#This will likely not work properly for many languages
+		"Dynamic chest vehicle item name" = true
 
 		[items.vehicles.chests]
 			#If vehicles with chests will render the specific chest variant they were crafted with
@@ -34,6 +34,10 @@
 			"Additional chests vehicles" = true
 			#If the aforementioned additional chest vehicles will show up in Creative mode
 			"Additional chest vehicle in Creative" = true
+			#If shift right-clicking a vehicle with a chest, furnace, or other allowed content in hand will place it in the vehicle in-world
+			"Place items in vehicles" = true
+			#If shift right-clicking a vehicle that has a chest, furnace, or other content with a pickaxe or axe respectively will remove it in-world 
+			"Remove items from vehicles" = true
 
 		[items.vehicles.cushions]
 			#If wool carpets can be put on vehicles by right-clicking to give the boat a cushion

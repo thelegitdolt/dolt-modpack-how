@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ore"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "minecraft:raw_gold"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:raw_gold"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:stone"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

@@ -35,6 +35,8 @@
 		Removable = true
 		#Brushes drop blocks in the mineable tag
 		Mineable = true
+		#Brushes have custom interactions with blocks
+		"Block interactions" = true
 
 	[common.debug]
 		#Logger prints the variant for a given entity of class VariantHolder when brushed

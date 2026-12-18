@@ -1,0 +1,24 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "alexscaves:heavy_bone"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "count": 5,
+      "id": "minecraft:bone_meal"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:white_dye"
+    },
+    {
+      "chance": 0.25,
+      "count": 2,
+      "id": "minecraft:bone_meal"
+    }
+  ]
+}

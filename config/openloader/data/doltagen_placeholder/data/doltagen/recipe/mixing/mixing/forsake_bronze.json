@@ -1,0 +1,32 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "darkerdepths:forsaken_bronze_scrap"
+    },
+    {
+      "item": "darkerdepths:forsaken_bronze_scrap"
+    },
+    {
+      "item": "darkerdepths:forsaken_bronze_scrap"
+    },
+    {
+      "item": "darkerdepths:forsaken_bronze_scrap"
+    },
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "results": [
+    {
+      "id": "darkerdepths:forsaken_bronze_ingot"
+    }
+  ]
+}

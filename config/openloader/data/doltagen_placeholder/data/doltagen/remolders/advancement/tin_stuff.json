@@ -1,0 +1,9 @@
+{
+  "molding": "json",
+  "remolder": {
+    "type": "replace",
+    "target": "parent",
+    "value": "doltagen:mining/mine_tin"
+  },
+  "selector": "caverns_and_chasms:advancement/adventure/find_monolith"
+}

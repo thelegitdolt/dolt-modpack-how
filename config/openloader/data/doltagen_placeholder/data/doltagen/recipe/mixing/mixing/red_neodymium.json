@@ -1,0 +1,32 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "alexscaves:raw_scarlet_neodymium"
+    },
+    {
+      "item": "alexscaves:raw_scarlet_neodymium"
+    },
+    {
+      "item": "alexscaves:raw_scarlet_neodymium"
+    }
+  ],
+  "results": [
+    {
+      "id": "alexscaves:scarlet_neodymium_ingot"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "atmospheric:carmine_husk"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "minecraft:red_dye"
+    },
+    {
+      "chance": 0.25,
+      "id": "dye_depot:coral_dye"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:bone_meal"
+    }
+  ]
+}

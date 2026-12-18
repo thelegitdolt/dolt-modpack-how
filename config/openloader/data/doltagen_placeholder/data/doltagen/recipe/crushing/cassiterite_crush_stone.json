@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:cassiterite"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.05,
+      "id": "caverns_and_chasms:tin_nugget"
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:granite"
+    }
+  ]
+}

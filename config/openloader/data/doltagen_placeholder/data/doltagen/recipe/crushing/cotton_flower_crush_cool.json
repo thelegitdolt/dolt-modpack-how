@@ -1,0 +1,10 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "etcetera:cotton_flower"
+    }
+  ],
+  "processing_time": 100,
+  "results": []
+}

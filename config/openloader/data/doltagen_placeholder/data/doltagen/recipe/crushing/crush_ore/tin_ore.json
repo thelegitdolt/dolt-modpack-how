@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:tin_ore"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "caverns_and_chasms:raw_tin"
+    },
+    {
+      "chance": 0.25,
+      "id": "caverns_and_chasms:raw_tin"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:stone"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

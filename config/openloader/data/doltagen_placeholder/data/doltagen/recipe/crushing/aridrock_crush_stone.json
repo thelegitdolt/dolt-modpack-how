@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "darkerdepths:aridrock"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.05,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "chance": 0.05,
+      "id": "minecraft:sand"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "molding": "json",
+  "remolder": {
+    "type": "replace",
+    "target": "parent",
+    "value": "oreganized:story/lead_to_dust"
+  },
+  "selector": {
+    "type": "names",
+    "config": [
+      "oreganized:advancement/story/like_the_romans",
+      "oreganized:advancement/story/melting_point"
+    ]
+  }
+}

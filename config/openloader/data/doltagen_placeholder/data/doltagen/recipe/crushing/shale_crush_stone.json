@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "windswept:shale"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "chance": 0.25,
+      "id": "dye_depot:slate_dye"
+    },
+    {
+      "chance": 0.1,
+      "id": "caverns_and_chasms:silver_nugget"
+    }
+  ]
+}

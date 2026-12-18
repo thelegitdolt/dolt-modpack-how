@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "alexscaves:fissile_core"
+    },
+    "m": {
+      "item": "alexscaves:scrap_metal"
+    },
+    "n": {
+      "item": "minecraft:nether_star"
+    },
+    "p": {
+      "item": "create:precision_mechanism"
+    },
+    "u": {
+      "item": "alexscaves:block_of_uranium"
+    }
+  },
+  "pattern": [
+    " mmm ",
+    "mfufm",
+    "mpnpm",
+    "mfufm",
+    " mmm "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alexscaves:nuclear_bomb"
+  }
+}

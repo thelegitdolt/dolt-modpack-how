@@ -1,0 +1,28 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "R": {
+      "item": "alexscaves:charred_remnant"
+    },
+    "U": {
+      "item": "alexscaves:uranium_rod"
+    },
+    "Z": {
+      "item": "create:zinc_ingot"
+    }
+  },
+  "pattern": [
+    "ZZZZZ",
+    "RUBUR",
+    "RRRRR"
+  ],
+  "result": {
+    "count": 2,
+    "id": "alexscaves:nuclear_furnace_component"
+  }
+}

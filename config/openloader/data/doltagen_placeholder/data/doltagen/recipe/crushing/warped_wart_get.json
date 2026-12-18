@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:warped_wart_block"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "chance": 0.1,
+      "id": "netherexp:warped_wart"
+    }
+  ]
+}

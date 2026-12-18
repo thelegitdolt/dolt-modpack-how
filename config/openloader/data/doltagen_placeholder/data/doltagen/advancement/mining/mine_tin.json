@@ -1,0 +1,31 @@
+{
+  "parent": "doltagen:mining/root",
+  "criteria": {
+    "mine_tin_ore": {
+      "conditions": {
+        "block": {
+          "blocks": "caverns_and_chasms:tin_ore"
+        }
+      },
+      "trigger": "doltagen:player_break_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.doltagen.mining.mine_tin.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "caverns_and_chasms:tin_ore"
+    },
+    "title": {
+      "translate": "advancements.doltagen.mining.mine_tin.title"
+    }
+  },
+  "requirements": [
+    [
+      "mine_tin_ore"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
