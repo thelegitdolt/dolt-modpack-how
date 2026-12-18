@@ -39,6 +39,7 @@
 
 ### Caverns and Chasms
 - Fixed modded ores not dropping xp
+- Fixed copper tools & armor missing attributes
 - Made spinel ore drop xp
 - Only iron tools is needed to mine tin ore
 
@@ -46,6 +47,8 @@
 - Only stone tools is required to mine Zinc ore
 - Fixed casing recipes not working 
 - Villagers
+- Fixed engine assembly being uncraftable with saws removed 
+- Fixed casing recipes not being changed to use planks instead logs
 
 ### Etcetera
 - mobs now have a small chance to spawn with etcetera's hats and sweaters
