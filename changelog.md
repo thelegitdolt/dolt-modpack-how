@@ -37,6 +37,14 @@
 - Changed lunar tiles to use silver. Change lunar + solar tiles to use ingots
 - Pale cherry leaves now drop environmental cherries
 
+### Caverns and Chasms
+- Fixed modded ores not dropping xp
+- Made spinel ore drop xp
+- Only iron tools is needed to mine tin ore
+
+### Create
+- Only stone tools is required to mine Zinc ore
+
 
 
 - removed coffee -> restfulness recipe
