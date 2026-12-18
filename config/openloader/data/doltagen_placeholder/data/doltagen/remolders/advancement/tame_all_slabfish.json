@@ -1,9 +1,0 @@
-{
-  "molding": "json",
-  "remolder": {
-    "type": "replace",
-    "target": "parent",
-    "value": "environmental:husbandry/backpack_slabfish"
-  },
-  "selector": "environmental:advancement/husbandry/tame_all_slabfish"
-}
