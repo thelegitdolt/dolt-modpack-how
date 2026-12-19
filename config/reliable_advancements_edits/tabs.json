@@ -92,6 +92,20 @@
       "title": "Field Guide",
       "icon": "minecraft:spyglass",
       "background": "minecraft:textures/block/oak_log.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "netherexp:nether/soul_sand_valley/big_brain_time": {
+      "title": "Yeah, This is Big Brain Time",
+      "icon": "netherexp:cerebrage_claret_stem"
     }
   }
 }
