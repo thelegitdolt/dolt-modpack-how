@@ -26,4 +26,6 @@ for i in 0 .. (pairs["sign"].length) {
     ]);
 }
 
+RUtil.replaceAll(<tag:item:minecraft:logs>, <tag:item:minecraft:planks>, "farmersdelight:hanging_canvas_sign");
+
 DebugUtil.endScript("recipes/misc/hanging_signs_stuff"); 

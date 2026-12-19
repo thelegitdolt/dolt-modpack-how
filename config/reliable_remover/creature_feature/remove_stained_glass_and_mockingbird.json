@@ -1,0 +1,15 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "creaturefeature:down_feathers", 
+            "creaturefeature:down_feathers_carpet", 
+            "creaturefeature:mosaic_down_feathers", 
+            "creaturefeature:mosaic_down_feathers_carpet", 
+            "creaturefeature:mockingbird_spawn_egg", 
+            "creaturefeature:living_glass_shards", 
+            "creaturefeature:vitric_arrow", 
+            "creaturefeature:stained_glass_spawn_egg"
+        ]
+    }
+]

@@ -1,6 +1,6 @@
 {
   "from": "Pine",
-  "to": "Grand Fir",
+  "to": "Fir",
   "regex": [
       "block.windswept..*",
       "block.everycomp..*/windswept/.*",

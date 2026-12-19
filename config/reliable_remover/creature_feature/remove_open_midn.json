@@ -2,8 +2,7 @@
     {
         "action": "remove",
         "items": [
-            "create:drill",
-            "create:cart_assembler"
+            "creaturefeature:open_mind"
         ]
     }
 ]

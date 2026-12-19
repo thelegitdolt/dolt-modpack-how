@@ -9,7 +9,8 @@
     },
     {
         "mob": [
-            "creaturefeature:stained_glass"
+            "creaturefeature:stained_glass",
+            "creaturefeature:mockingbird"
         ],
         "result": "deny"
     }

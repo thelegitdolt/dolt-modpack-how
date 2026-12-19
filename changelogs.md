@@ -36,12 +36,17 @@
 ### No Man's Land
 - Changed lunar tiles to use silver. Change lunar + solar tiles to use ingots
 - Pale cherry leaves now drop environmental cherries
+- Merged windswept and NML pines. NML pines are named to "Silver Fir", Windswept fir named "Grand Fir", and they both strip + craft into Fir Planks, which are renamed Windswept pine blocks. 
 
 ### Caverns and Chasms
 - Fixed modded ores not dropping xp
 - Fixed copper tools & armor missing attributes
 - Made spinel ore drop xp
 - Only iron tools is needed to mine tin ore
+
+### Creature feature
+- Removed Stain glass
+- Removed Mockingbird
 
 ### Create
 - Only stone tools is required to mine Zinc ore
@@ -52,6 +57,9 @@
 
 ### Etcetera
 - mobs now have a small chance to spawn with etcetera's hats and sweaters
+
+### Farmer's Delight
+- Made canvas hanging signs be crafted with planks instead of logs
 
 ### Farmer's Respite
 - Melon juice can no longer be brewed in a kettle

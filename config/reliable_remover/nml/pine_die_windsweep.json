@@ -1,0 +1,34 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "nomansland:stripped_pine_log",
+            "nomansland:stripped_pine_wood",
+            "nomansland:pine_planks",
+            "nomansland:trimmed_pine_planks",
+            "nomansland:pine_cabinet",
+            "nomansland:pine_fence",
+            "nomansland:pine_fence_gate",
+            "nomansland:pine_door",
+            "nomansland:pine_trapdoor",
+            "nomansland:pine_pressure_plate",
+            "nomansland:pine_button",
+            "nomansland:pine_leaves",
+            "nomansland:pine_sapling",
+            "nomansland:pine_sign",
+            "nomansland:pine_hanging_sign",
+            "nomansland:pine_boat",
+            "nomansland:pine_chest_boat",
+            "nomansland:pine_chest_boat",
+            "nomansland:pine_furnace_boat",
+            "nomansland:large_pine_boat",
+            "nomansland:stripped_pine_palisade",
+            "nomansland:pine_palisade",
+            "nomansland:pine_seat",
+
+            "everycomp:q/nomansland/pine_vertical_slab",
+            "everycomp:q/nomansland/stripped_pine_post",
+            "everycomp:q/nomansland/pine_ladder"
+        ]
+    }
+]
