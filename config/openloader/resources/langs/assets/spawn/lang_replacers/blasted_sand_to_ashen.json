@@ -1,0 +1,7 @@
+{
+  "from": "Blasted Sand",
+  "to": "Ashen Sand",
+  "regex": [
+      "block\\.spawn\\..*"
+  ]
+}

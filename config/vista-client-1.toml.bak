@@ -134,3 +134,7 @@
 	audio_volume = 1.0
 	#A list of regex which will filter out valid URLs. At least one of these must match for a URL video to work
 	safe_urls = []
+
+[general]
+	#Disables the warning screen shown when Veil is installed without Veil Bonk
+	veil_warn_screen_off = true

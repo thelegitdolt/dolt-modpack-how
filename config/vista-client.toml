@@ -7,9 +7,6 @@
 	# Default: 8
 	# Range: 1 ~ 32
 	resolution_scale = 8
-	#How mirror reflections are dispatched. RENDER_TICK_END (default): mirrors are queued and flushed from a top level frame hook, which is guaranteed to run outside any level render and stays safe when other mods render the level recursively. TEXTURE_REFRESH: rides along with the live feed texture refresh instead, one render per visible mirror at the end of the frame. Try TEXTURE_REFRESH if you suspect a timing related rendering glitch.
-	#Allowed Values: TEXTURE_REFRESH, RENDER_TICK_END
-	update_mode = "RENDER_TICK_END"
 	#How many times per second a mirror re-renders its reflection at most. Throttling and the idle rate below can only lower it. Lowering this will improve performance but make the reflection choppier
 	# Default: 60.0
 	# Range: 1.0 ~ 240.0
@@ -51,6 +48,10 @@
 	# Default: 64
 	# Range: 1 ~ 2048
 	render_distance = 64
+	#Brightness of the light glow coming out of the screen. 0 to disable
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	glow_strength = 0.0
 
 	[television.screen_effects]
 		enabled = true
@@ -104,9 +105,15 @@
 	# Range: 1.0 ~ 512.0
 	update_distance = 32.0
 	#Brightness of the projected image
-	# Default: 0.6499999761581421
+	# Default: 0.6000000238418579
 	# Range: 0.0 ~ 4.0
 	intensity = 0.6499999761581421
+	#Shader driven beam
+	fancy_beam = false
+	#Brightness of the beam
+	# Default: 0.07999999821186066
+	# Range: 0.0 ~ 1.0
+	beam_strength = 0.07999999821186066
 
 [picture_tape]
 	#How a picture is fitted onto the TV screen when the two don't have the same shape
@@ -138,3 +145,9 @@
 [general]
 	#Disables the warning screen shown when Veil is installed without Veil Bonk
 	veil_warn_screen_off = true
+
+[performance]
+	#Don't fire other mods level render events in mirrors and feeds. Can make them faster in big modpacks at the cost of visual accuracy. Turn ON to have more stuff render in mirrors and feeds
+	skip_mod_render_events = true
+	#Skip particles in mirrors and live feeds
+	skip_particles = true

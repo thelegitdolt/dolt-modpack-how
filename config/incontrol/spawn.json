@@ -6,5 +6,11 @@
             "alexscaves:deep_one_mage"
         ],
         "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:stained_glass"
+        ],
+        "result": "deny"
     }
 ]

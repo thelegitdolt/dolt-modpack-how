@@ -699,6 +699,9 @@
 		[types.cake.nomansland]
 			fruit_cake = true
 
+		[types.cake.farmersrespite]
+			coffee_cake = true
+
 		[types.lantern.architects_palette]
 			nether_brass_lantern = true
 

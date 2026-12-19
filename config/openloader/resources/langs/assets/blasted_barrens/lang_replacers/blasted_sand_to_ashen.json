@@ -1,0 +1,7 @@
+{
+  "from": "Ashen Sand",
+  "to": "Blasted Sand",
+  "regex": [
+      "block.blasted_barrens..*"
+  ]
+}

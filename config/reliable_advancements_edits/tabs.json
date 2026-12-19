@@ -67,6 +67,31 @@
       "title": "Species",
       "icon": "species:tab",
       "background": "species:textures/gui/advancements/backgrounds/species.png"
+    },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "alexscaves:alexscaves/root": {
+      "title": "Alex\u0027s Caves",
+      "icon": "alexscaves:advancement_tab_icon",
+      "background": "minecraft:textures/block/stone.png"
+    },
+    "doltagen:mining/root": {
+      "title": "Mining",
+      "icon": "minecraft:stone_pickaxe",
+      "background": "minecraft:textures/block/deepslate.png"
+    },
+    "fieldguide:root": {
+      "title": "Field Guide",
+      "icon": "minecraft:spyglass",
+      "background": "minecraft:textures/block/oak_log.png"
     }
   }
 }

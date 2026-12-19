@@ -15,9 +15,9 @@
 	energy_consumption_rate = 20
 	#Makes TVs consume energy from the Refurbished Furnitures mod
 	use_furniture_electricity = false
+	enabled = true
 
 [picture_tape]
-	#Whether the picture tape (and its recipe) is enabled. Disabling hides it from the creative tab and disables its recipe.
 	enabled = true
 	#Maximum number of pictures (filled maps) a single picture tape can hold.
 	# Default: 32
@@ -25,7 +25,6 @@
 	max_entries = 32
 
 [mirror]
-	#Whether mirrors (and the crystalline item used to craft them) are enabled. Disabling hides them from creative tabs, disables the mirror recipe, and stops crystalline from dropping from elder guardians.
 	enabled = false
 	#Maximum size of connected mirrors (in blocks). Set to 1 to disable multi-block mirrors.
 	# Default: 8
@@ -53,6 +52,7 @@
 	send_viewed_chunks = 4
 	#Server loads chunks that are near a far away view finder linked to a tv that's close to at least 1 player. Will increase server strain
 	load_viewed_chunks = false
+	enabled = true
 
 [projector]
 	#In degrees. Default increases 1 block in size per depth
@@ -63,8 +63,10 @@
 	# Default: 28
 	# Range: 1 ~ 64
 	max_range = 28
+	enabled = true
 
-[drops]
+[cassettes]
+	enabled = true
 	#Whether creepers should drop tapes when killed by the pillagers.
 	creeper_drop = true
 	#Whether loot chests could contain cassette tapes.
