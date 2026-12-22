@@ -1,0 +1,30 @@
+{
+	"pack": {
+		"description": "Some john recipes",
+		"pack_format": 15
+  	},
+	"filter": {
+		"block": [
+			{
+				"namespace": "create",
+				"path": "silver_ingot_compat_galosphere"            
+			},
+			{
+				"namespace": "farmersrespite",
+				"path": "recipe/brewing/melon_juice"            
+			},
+			{
+				"namespace": "blasted_barrens",
+				"path": "compat/ashen_sand_from_crafting"            
+			},
+			{
+				"namespace": "nest_egg",
+				"path": "duck_egg"            
+			},
+			{
+				"namespace": "supplementaies",
+				"path": "recipes/suspicious_gravel_bricks"            
+			}
+		]    
+  	}
+}

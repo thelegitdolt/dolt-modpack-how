@@ -1,6 +1,6 @@
 [ADDON-DOLT] bowling_bulb-2.0.0.jar
 [ADDON-DOLT] dolt_cave_addon-1.1.2.jar
-[ADDON-DOLT] dolt_mod_how-3.0.4.jar
+[ADDON-DOLT] dolt_mod_how-3.0.5.jar
 [ADDON-DOLT] doltagen-1.0.1.jar
 [ADDON-DOLT] doltastic_enchantments-2.0.1.jar
 [ADDON-DOLT] dolts_metadelights-1.1.2.jar
@@ -142,6 +142,8 @@
 [RMS-CLIENT] MouseTweaks-neoforge-mc1.21-2.26.1.jar
 [RMS-CLIENT] cherishedworlds-neoforge-10.1.1+1.21.1.jar
 [RMS-CLIENT] modelfix-1.21-1.10.jar
+[RMS-CLIENT] screenshot-to-clipboard-neoforge-1.0.10.jar
+[RMS-CLIENT] screenshot_viewer-1.3.4-neoforge-mc1.21.1.jar
 [RMS-CLIENT] shadowdrop-3.0.4+1.21.1-neoforge.jar
 [RMS-CLIENT] sound-physics-remastered-neoforge-1.21.1-1.5.5.jar
 [RMS-PERF] dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar

@@ -2,6 +2,7 @@
 
 # Mods
 - Updated a fuck ton of mods 
+- Added [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) and [Screenshot to Clipboard](https://modrinth.com/mod/screenshot-to-clipboard)
 
 # Tweaks
 
