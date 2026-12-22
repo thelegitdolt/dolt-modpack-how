@@ -7,11 +7,19 @@
     "block": [
       {
         "namespace": "windswept",
-        "path": "modifiers/loot_tables/underwater_ruin_small"            
+        "path": "remolders/underwater_ruin_small"            
       },
-	  {
+	    {
         "namespace": "windswept",
-        "path": "modifiers/loot_tables/village_fisher"            
+        "path": "remolders/village_snowy_house"            
+      },
+	    {
+        "namespace": "windswept",
+        "path": "remolders/village_taiga_house"            
+      },
+	    {
+        "namespace": "windswept",
+        "path": "remolders/village_fisher"            
       }
     ]    
   }

@@ -7,8 +7,9 @@
 	square_aspect_ratio = true
 	#Swaps TV clicks: right click pauses the cassette and sneak right click ejects it
 	sneak_to_eject = false
-	#Whether TVs and projectors should consume Forge energy
-	consume_energy = false
+	#Whether Vista devices need power. AUTO enables this only when Vista Aeron is on
+	#Allowed Values: AUTO, ON, OFF
+	consume_energy = "AUTO"
 	#Energy consumption rate per tick when TV is powered and has a cassette.
 	# Default: 20
 	# Range: 1 ~ 10000

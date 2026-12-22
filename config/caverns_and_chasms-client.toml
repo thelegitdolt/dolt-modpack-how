@@ -17,3 +17,13 @@
 	[items.barometer]
 		#Barometers display the weather in the item description
 		"Barometers display weather" = true
+
+	[items.cowl]
+		#The scale for how much a chestplate under a cowl is shrunk by to avoid clipping with the armor
+		# Default: 0.99
+		# Range: 0.0 ~ 2.0
+		"Cowl armor deformation" = 0.99
+		#The scale for how much the cowl is grown by to avoid clipping with the outer skin layers
+		# Default: 1.05
+		# Range: 0.0 ~ 2.0
+		"Cowl helmet deformation" = 1.05

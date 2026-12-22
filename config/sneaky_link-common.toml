@@ -13,3 +13,7 @@
 	"Collection height" = 0.0
 	#Pick up item entities regardless of their cooldown after being dropped from a player's inventory
 	"Ignore pickup delay" = false
+	#Scale pickup radii with the player's block reach attribute
+	"Scale with attribute" = true
+	#Attribute bonus multiplier in case you want to scale it exactly with block reach
+	"Attribute bonus multiplier" = 1.0

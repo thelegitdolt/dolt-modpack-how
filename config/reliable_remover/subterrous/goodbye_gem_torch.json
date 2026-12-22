@@ -1,0 +1,16 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "subterrous:zirconia_torch",
+            "subterrous:turquoise_torch",
+            "subterrous:spinel_torch",
+            "subterrous:amethyst_torch",
+            "subterrous:citrine_torch",
+            "subterrous:quartz_torch",
+            "subterrous:emerald_torch",
+            "subterrous:lapis_torch",
+            "subterrous:diamond_torch"
+        ]
+    }
+]

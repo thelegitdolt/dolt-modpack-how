@@ -9,7 +9,7 @@
     "stoves_place_unlit": false
   },
   "reconnectible_chains": {
-    "enabled": false,
+    "enabled": true,
     "charge_up_ticks": 10,
     "consume_durability": true,
     "consume_chains": true
@@ -35,7 +35,7 @@
   },
   "vanilla_bugfixes": {
     "attack_sleeping_villagers": true,
-    "fix_mobs_crossing_rails": false,
+    "fix_mobs_crossing_rails": true,
     "fix_dying_pufferfish_sting": true,
     "fix_lightning_item_drops": true,
     "fix_experience_orb_lava": true,
@@ -102,22 +102,22 @@
     "fix_rcon_newlines": true
   },
   "vanilla_gameplay": {
-    "flammable_cobwebs": false,
+    "flammable_cobwebs": true,
     "campfires_place_unlit": false,
     "campfires_ignite_entities": false,
     "disable_axe_stripping": false,
     "disable_copper_scraping": false,
-    "no_dinnerlava": false,
-    "ender_pearl_sound": false,
-    "cracking_spawn_eggs": false,
-    "disable_anvil_damage": false,
-    "tridents_in_void_return": false,
+    "no_dinnerlava": true,
+    "ender_pearl_sound": true,
+    "cracking_spawn_eggs": true,
+    "disable_anvil_damage": true,
+    "tridents_in_void_return": true,
     "cactus_punching_hurts": false,
     "chaining_creepers": false,
     "furnace_minecart_any_fuel": false,
     "infibows": false,
     "tridents_accept_sharpness": false,
-    "bedrock_impaling": false,
+    "bedrock_impaling": true,
     "nether_cauldron": false,
     "fire_aspect_is_flint_and_steel": false,
     "no_chest_when_targeted": false,
@@ -131,7 +131,7 @@
     "water_bottles_on_concrete": false,
     "leaves_support_blocks": false,
     "monsters_leave_boats": false,
-    "localized_boss_sounds": false,
+    "localized_boss_sounds": true,
     "private_advancement_messages": false
   },
   "vanilla_gui": {
@@ -152,10 +152,10 @@
     "extra_item_icon_overlays": true,
     "better_copper_tooltips": true,
     "legible_signs": true,
-    "less_annoying_fire": false,
+    "less_annoying_fire": true,
     "pixel_consistent_block_drops": false,
     "hide_own_effect_particles": false,
-    "smooth_light": false,
+    "smooth_light": true,
     "smooth_light_fade_out_only": false,
     "smooth_light_fade_speed": 2,
     "nicer_map_colors": true

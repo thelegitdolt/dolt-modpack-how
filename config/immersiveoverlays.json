@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "enabled": true,
   "avoid_overlapping": true,
   "moved_by_effects": true,
@@ -72,16 +72,14 @@
   "clock_day_count_blocks": [],
   "temperature_enable": true,
   "temperature_icons": true,
-  "temperature_hot_colour": 16759694,
-  "temperature_cold_colour": 9371647,
-  "temperature_temperate_colour": 16777215,
   "temperature_vertical_position": 112,
   "temperature_horizontal_position_left": true,
   "temperature_items": [
     "oreganized:thermometer",
     "toughasnails:thermometer",
     "legendarysurvivaloverhaul:thermometer",
-    "cold_sweat:thermometer"
+    "cold_sweat:thermometer",
+    "homeostatic:thermometer"
   ],
   "temperature_blocks": [],
   "compat_xaeros": true,
@@ -91,6 +89,7 @@
   "compat_cold_sweat_temperature": true,
   "compat_legendary_survival_overhaul_temperature": true,
   "compat_thermoo_temperature": true,
+  "compat_homeostatic_temperature": true,
   "biome_enable": true,
   "biome_icons": true,
   "biome_reduced_info": false,
@@ -138,6 +137,7 @@
   "compat_serene_seasons": true,
   "compat_fabric_seasons": true,
   "compat_simple_seasons": true,
+  "compat_homeostatic_seasons": true,
   "compat_tfc_seasons": true,
   "compat_ecliptic_seasons": true,
   "wind_enable": true,
@@ -145,11 +145,12 @@
   "wind_vertical_position": 90,
   "wind_horizontal_position_left": true,
   "wind_colour": 10254644,
-  "compat_breezy": true,
   "wind_items": [
     "breezy:gust_gauge"
   ],
-  "wind_blocks": [],
+  "wind_blocks": [
+    "supplementaries:wind_vane"
+  ],
   "compat_dead_reckoning": true,
   "compass_lodestone_colour": -1500560,
   "compass_recovery_colour": -7405585,

@@ -3,18 +3,28 @@
 		"Pet regen" = false
 		#Nectar, technically pollen, can be brushed off of bees
 		"Pollen brush" = true
-		#Shearable mobs, such as sheep and yaks, are accidentally shorn on aggro
-		"Shearables shorn" = true
 
 		[common.entity_interactions.brush_snagging]
 			#Snagged brushes trigger hurt sound
 			"Hurt sound" = true
 			#Aggroed mobs target the player
 			"Aggro real" = true
-			#Brushes deal fake (zero) damage upon aggro-ing
+			#Brushes deal mock (zero) damage upon aggro-ing
 			"Aggro mock damage" = false
-			#Basic chance for mobs to aggress
+			#Default chance for mobs in aggro_map to aggress
 			"Base aggro chance" = 0.0
+			#Snagged brushes trigger anger particle
+			"Angry particle" = false
+
+			[common.entity_interactions.brush_snagging.shearables]
+				#Sheep have a chance to get shorn when brushed for resources
+				"Sheep may be shorn" = true
+				#Yaks from Environmental have a chance to get shorn when brushed for resources
+				"Yaks may be shorn" = true
+				#Bears from Naturalist have a chance to get shorn when brushed for resources
+				"Bears may be shorn" = true
+				#Wraptors from Species have a chance to lose a feather stage when brushed for resources
+				"Wraptors may be clipped" = true
 
 		[common.entity_interactions.pandas]
 			#Pandas sneeze when aggroed
@@ -39,7 +49,5 @@
 		"Block interactions" = true
 
 	[common.debug]
-		#Logger prints the variant for a given entity of class VariantHolder when brushed
-		"Print variants" = false
-		#Logger prints the Mixed Litter variant for an entity with Mixed Litter variants when brushed
-		"Print Mixed Litter variants" = false
+		#Logger prints the NBT data for a given entity when brushed
+		"Print NBT data" = false

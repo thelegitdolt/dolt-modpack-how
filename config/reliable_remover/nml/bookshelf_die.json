@@ -2,7 +2,8 @@
     {
         "action": "remove",
         "patterns": [
-            "nomansland:.*_bookshelf"
+            "nomansland:.*_bookshelf",
+            "everycomp:nml/.*/.*_bookshelf"
         ]
     }
 ]

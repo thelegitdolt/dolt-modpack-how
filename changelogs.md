@@ -1,4 +1,31 @@
-1.21.1 port
+# 2.0.2 Emergency Hotfix 2
+
+# Mods
+- Updated a fuck ton of mods 
+
+# Tweaks
+
+### Abundant Atmosphere
+- Made rust moss carpet only drop w/ silk touch or shears, as with the other moss carpets
+    - Also moved this task to a loot modifier!
+
+### Carry On
+- Only chests and cabinets and barrels can be carry-oned now. 
+
+### Spawn Spires
+- Fixed server crash wrt spawn spires
+
+### Windswept
+- Removed mutton pie and wooden bucket loot remolder, decreasing load time by 0.00001 seconds
+
+### Misc 
+
+- Fixed clay blocks not dropping themselves
+
+
+--------------------------------------------------------
+
+# DOLT MODPACK HOW 2.0.1 EMERGENCY HOTFIX (hot as in like sex)
 
 # Mods
 - Added No man's land
@@ -21,6 +48,7 @@
 - Added Modulation
 - Added upgrade spawnquatic by cosmic gelatin who is my goat
 - Added all the new doltslop
+- Added subterrous
 
 - Removed S&R
 - Removed Forgery
@@ -32,11 +60,11 @@
 - Removed all the integration the above mods added
 
 # Changes
-
 ### No Man's Land
 - Changed lunar tiles to use silver. Change lunar + solar tiles to use ingots
 - Pale cherry leaves now drop environmental cherries
-- Merged windswept and NML pines. NML pines are named to "Silver Fir", Windswept fir named "Grand Fir", and they both strip + craft into Fir Planks, which are renamed Windswept pine blocks. 
+- Siltstone now drops cobblestone when mined without silk touch
+- Merged windswept and NML pines. NML pines are named to "Silver Fir" and craft into Fir Planks, which are renamed Windswept pine blocks. 
 
 ### Caverns and Chasms
 - Fixed modded ores not dropping xp
@@ -63,6 +91,11 @@
 
 ### Farmer's Respite
 - Melon juice can no longer be brewed in a kettle
+
+### Subterrous
+- easy compats: make wolfram nugget 1 : 4
+- removed virid woodset
+- removed gem torches
 
 ### Misc
 - Removed some dye depot integration with textures missing

@@ -35,6 +35,7 @@ make_nuggie_four("gold", <item:minecraft:gold_nugget>, <item:minecraft:gold_ingo
 make_nuggie_four("iron", <item:minecraft:iron_nugget>, <item:minecraft:iron_ingot>);
 make_nuggie_four("copper", <item:caverns_and_chasms:copper_nugget>, <item:minecraft:copper_ingot>);
 make_nuggie_four("netherite", <item:caverns_and_chasms:netherite_nugget>, <item:minecraft:netherite_ingot>);
+make_nuggie_four("wolfram", <item:subterrous:wolfram_nugget>, <item:subterrous:wolfram_ingot>);
 
 make_nuggie_four("lead", <item:oreganized:lead_nugget>, <item:oreganized:lead_ingot>);
 make_nuggie_four("electrum", <item:oreganized:electrum_nugget>, <item:oreganized:electrum_ingot>);

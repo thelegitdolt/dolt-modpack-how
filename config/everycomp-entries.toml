@@ -49,6 +49,9 @@
 		[types.lantern.windswept]
 			ice_lantern = true
 
+		[types.lantern.subterrous]
+			redstone_lantern = true
+
 		[types.wood_type.abundant_atmosphere]
 			red_bamboo = true
 			ashroot = true
@@ -120,6 +123,10 @@
 
 		[types.wood_type.sniffed_out]
 			vessel = true
+
+		[types.wood_type.subterrous]
+			rootwood = true
+			virid = true
 
 		[types.leaves_type.abundant_atmosphere]
 			ashroot = true
@@ -196,6 +203,10 @@
 
 		[types.leaves_type.spawn]
 			date = true
+
+		[types.leaves_type.subterrous]
+			yellow_azalea = true
+			white_azalea = true
 
 		[entries.wood_type.architects_palette]
 			board_stairs = true

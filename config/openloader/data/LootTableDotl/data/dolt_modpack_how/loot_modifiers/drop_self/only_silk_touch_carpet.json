@@ -1,0 +1,17 @@
+{
+  "type": "dolt_mod_how:drop_self",
+  "shears": true,
+  "silkTouch": true,
+  "conditions": [
+    {
+      "condition": "dolt_mod_how:trichotomy",
+      "blocks": [
+        "minecraft:moss_carpet",
+        "windswept:dry_moss_carpet",
+        "spawn:red_algae_carpet",
+        "abundant_atmosphere:rust_moss_carpet",
+        "species:alphacene_moss_carpet"
+      ]
+    }
+  ]
+}

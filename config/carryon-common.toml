@@ -41,7 +41,7 @@
 	#Allow babies to be carried even when adult mob is blacklisted (or not whitelisted)
 	allowBabies = false
 	#Use Whitelist instead of Blacklist for Blocks
-	useWhitelistBlocks = false
+	useWhitelistBlocks = true
 	#Use Whitelist instead of Blacklist for Entities
 	useWhitelistEntities = false
 	#Use Whitelist instead of Blacklist for Stacking
@@ -68,7 +68,7 @@
 	#Entities that CAN be picked up (useWhitelistEntities must be true)
 	allowedEntities = []
 	#Blocks that CAN be picked up (useWhitelistBlocks must be true)
-	allowedBlocks = []
+	allowedBlocks = ["#c:chests/wooden", "#farmersdelight:cabinets/wooden", "minecraft:barrel", "alexscaves:metal_barrel", "alexscaves:rusty_barrel"]
 	#Entities that CAN have other entities stacked on top of them (useWhitelistStacking must be true)
 	allowedStacking = []
 
