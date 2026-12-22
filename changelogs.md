@@ -25,7 +25,8 @@
 ### Misc 
 
 - Fixed clay blocks not dropping themselves
-
+- Removed quark's vertical slabs
+- Trapdoor recipe now makes 6
 
 --------------------------------------------------------
 

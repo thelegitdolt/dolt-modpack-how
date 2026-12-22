@@ -1,4 +1,4 @@
-DebugUtil.startScript("recipes/misc/hanging_signs_stuff/"); 
+DebugUtil.startScript("recipes/misc/hanging_signs_stuff"); 
     
 var builder = WoodGroup.create("wormwood")
     .add("sign", "%s_hanging_sign")
