@@ -2,29 +2,29 @@ DebugUtil.startScript("recipes/misc/cookie");
     
 
 
-addCookie("minecraft:cookie", "minecraft:cocoa_beans", "");
-addCookie("spawn:date_cookie", "spawn:dates", "date_");
-addCookie("farmersrespite:green_tea_cookie", "farmersrespite:green_tea_leaves", "green_tea_");
+addCookie("minecraft:cookie", "minecraft:cocoa_beans");
+addCookie("spawn:date_cookie", "spawn:dates");
+addCookie("farmersrespite:green_tea_cookie", "farmersrespite:green_tea_leaves");
 
-val a = [
-    "windswept:gingerbread_cookie",
-    "farmersdelight:sweet_berry_cookie",
-    "abnormals_delight:cherry_cookie",
-    "abnormals_delight:mulberry_cookie",
-    "farmersdelight:honey_cookie",
-    "abnormals_delight:maple_cookie"
-];
+val a = {
+    "windswept:gingerbread_cookie": "windswept:ginger_root",
+    "farmersdelight:sweet_berry_cookie": "minecraft:sweet_berries",
+    "abnormals_delight:cherry_cookie": "environmental:cherries",
+    "abnormals_delight:mulberry_cookie": "upgrade_aquatic:mulberry",
+    "farmersdelight:honey_cookie": "minecraft:honey_bottle",
+    "abnormals_delight:maple_cookie": "autumnity:syrup_bottle"
+};
 
-for i in a {
-    RUtil.changeCount(i, 4);
+for cookie, mat in a {
+    addCookie(cookie, mat);
 }
 
 
-function addCookie(result as string, ing as string, cookieType as string) as void {
-    val wheat = <item:minecraft:wheat> | <tag:item:c:flours/wheat>;
+function addCookie(result as string, ing as string) as void {
+    val wheat = <item:minecraft:wheat> | <item:create:wheat_flour>;
 
     craftingTable.remove(<item:${result}>);
-    craftingTable.addShapeless(cookieType + "cookie_based", <item:${result}> * 4, [
+    craftingTable.addShapeless(SUtil.tryParseRL(ing).getPath() + "_based", <item:${result}> * 4, [
         <item:${ing}>, wheat, wheat
     ]);
 }

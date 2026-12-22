@@ -1,24 +1,24 @@
 DebugUtil.startScript("recipes/create/flour_is_actually_worth_it"); 
 
-val wheat = <item:minecraft:wheat> | <tag:item:c:flours/wheat>;
+val wheat = <item:minecraft:wheat> | <item:create:wheat_flour>;
 
 RUtil.replaceAll(
     <item:minecraft:wheat>, wheat, 
     "neapolitan:cake", 
-    "neapolitan:vanilla/vanilla_cake",
-    "neapolitan:chocolate/chocolate_cake",
-    "neapolitan:strawberry/strawberry_cake",
-    "neapolitan:banana/banana_cake",
-    "neapolitan:mint/mint_cake",
+    "neapolitan:vanilla_cake",
+    "neapolitan:chocolate_cake",
+    "neapolitan:strawberry_cake",
+    "neapolitan:banana_cake",
+    "neapolitan:mint_cake",
     "farmersrespite:coffee_cake",
     "farmersdelight:pie_crust",
     "farmersdelight:apple_pie",
     "brewinandchewin:pizza",
-    "neapolitan:strawberry/strawberry_scones",
+    "neapolitan:strawberry_scones",
     "windswept:christmas_pudding",
-    "neapolitan:banana/banana_bread",
+    "neapolitan:banana_bread",
     "minecraft:bread",
-    "abnormals_delight:autumnity/pumpkin_bread"
+    "abnormals_delight:pumpkin_bread"
 );
 
 DebugUtil.endScript("recipes/create/flour_is_actually_worth_it"); 
