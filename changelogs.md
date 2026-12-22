@@ -12,6 +12,9 @@
 ### Carry On
 - Only chests and cabinets and barrels can be carry-oned now. 
 
+### Dungeons Delight
+- Fix an issue with monster jockey sandwiches uncraftable
+
 ### Spawn Spires
 - Fixed server crash wrt spawn spires
 
