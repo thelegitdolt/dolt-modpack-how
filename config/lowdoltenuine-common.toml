@@ -33,3 +33,7 @@
 	["John Species"."Combustion Effect"]
 		#If explosions caused by mobs that die with the Species Combustion effect should not any blocks
 		"Less combusty combustion" = true
+
+	["John Caverns Chasms".Toolboxites]
+		#If toolboxes should in addition allow any item with max stack size 1 to be placed inside thems
+		"More Permissive Tool Box" = true

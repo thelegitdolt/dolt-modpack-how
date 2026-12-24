@@ -2,8 +2,8 @@
 
 # Mods 
 
+- Added Biome Cleaner mod
 - REMOVED Autumnity. Yeah. That's right. 
-    - Autumnityslop. 
     - All integration foods crafted using snail slime/maple syrup have been retroactively made into integration for spawn snail slime + NML maple syrup. 
 
 # Tweaks
@@ -12,7 +12,10 @@
 - C&C Toolboxes can now have any item that stacks to 1 inside them
 
 ### Creature Feature
-- Remove Pathogens
+- Remove Pathogens and bacterium balls
+
+### Irregular Chef
+- Added recipes for chimp head + turtle gallimaufry blocks that put their container in the recipe
 
 ### Misc
 - Players can now step up 1-block tall blocks without jumping. we'll see how this affect the trout population in Bolivia
@@ -26,6 +29,8 @@
     - 6 shanks heal 3.5 hearts
     - 7 shanks heal 4 hearts
 - Removed rabbit hide. Rabbits now drop normal leather.
+- Hid quark stools from emi
+
 
 
 # 2.0.2 Emergency Hotfix 2

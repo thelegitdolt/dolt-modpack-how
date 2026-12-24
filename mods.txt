@@ -3,8 +3,8 @@
 [ADDON-DOLT] dolt_mod_how-3.0.5.jar
 [ADDON-DOLT] doltagen-1.0.3.jar
 [ADDON-DOLT] doltastic_enchantments-2.0.1.jar
-[ADDON-DOLT] dolts_metadelights-1.1.2.jar
-[ADDON-DOLT] lowdoltenuine-1.2.2.jar
+[ADDON-DOLT] dolts_metadelights-1.1.3.jar
+[ADDON-DOLT] lowdoltenuine-1.2.3.jar
 [ADDON] BrewinAndChewin-neoforge-4.5.0+1.21.1.jar
 [ADDON] DelightoFlight-1.21.1-1.4.3.jar
 [ADDON] MyNethersDelight-1.21.1-1.10.4.1.jar
@@ -92,6 +92,7 @@
 [MINOR] architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar
 [MINOR] berry_good-1.21.1-8.0.2.jar
 [MINOR] betterdays-1.21.1-3.3.6.3-NEOFORGE.jar
+[MINOR] biomecleaner-mc1.21.1-1.1.8-neoforge.jar
 [MINOR] boatload-1.21.1-6.1.4.jar
 [MINOR] carryon-neoforge-1.21.1-2.2.8.jar
 [MINOR] change_of_cart-1.21.1-3.0.1.jar

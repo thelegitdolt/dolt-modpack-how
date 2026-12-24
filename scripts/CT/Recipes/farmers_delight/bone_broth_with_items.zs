@@ -11,7 +11,6 @@ for broth in broths {
     <tag:item:crafttweaker:bone_broth_ingredients>.add(<item:${broth}>);
 }
 
-
 <recipetype:farmersdelight:cooking>.addRecipe("cooking/bone_broth_based", <item:farmersdelight:bone_broth>,
 [<item:minecraft:bone>, <tag:item:crafttweaker:bone_broth_ingredients>],  <constant:farmersdelight:cooking_pot_recipe_book_tab:meals>,
  <item:minecraft:bowl>, 1, 200);

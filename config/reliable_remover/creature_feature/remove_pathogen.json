@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "creaturefeature:bacterium_ball", 
+            "creaturefeature:pathogen_spawn_egg"
+        ]
+    }
+]

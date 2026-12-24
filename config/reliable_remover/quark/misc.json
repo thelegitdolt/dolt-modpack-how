@@ -22,8 +22,9 @@
             "quark:stone_lamp",
 
             "quark:gunpowder_sack"
-
-
+        ],
+        "patterns": [
+            "quark:.*_stool"
         ]
     }
 ]

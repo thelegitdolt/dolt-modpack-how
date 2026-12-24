@@ -1,14 +1,31 @@
 {
-  "items": [
-     "abnormals_delight:maple_cookie"
-  ],
-  "before": false,
-  "predicate": {
-    "type": "items_match",
-    "items": [
-      "minecraft:cookie"
+    "additions": [
+        {
+            "items": [
+                "abnormals_delight:maple_cookie"
+            ],
+            "before": false,
+            "predicate": {
+                "type": "items_match",
+                "items": [
+                    "minecraft:cookie"
+                ]
+            }
+        },
+        {
+            "items": [
+                "abnormals_delight:maple_glazed_bacon"
+            ],
+            "before": false,
+            "predicate": {
+                "type": "items_match",
+                "items": [
+                    "minecraft:cooked_porkchop"
+                ]
+            }
+        }
+    ],
+    "targets": [
+        "minecraft:food_and_drinks"
     ]
-  },
-     "targets": ["minecraft:food"]
-
 }
