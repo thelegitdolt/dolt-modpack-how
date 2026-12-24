@@ -700,7 +700,7 @@
 [tweaks]
 	golden_apple_disenchant = true
 	#allow gravel to be raked with a hoe
-	raked_gravel = true
+	raked_gravel = false
 	#Adds dragon banner pattern made from dragon head
 	dragon_banner_pattern = true
 

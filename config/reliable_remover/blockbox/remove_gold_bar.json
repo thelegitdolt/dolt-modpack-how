@@ -2,7 +2,7 @@
     {
         "action": "remove",
         "items": [
-            "supplementaries:lunch_basket"
+            "blockbox:golden_bars"
         ]
     }
 ]

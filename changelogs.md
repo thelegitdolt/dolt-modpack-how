@@ -10,11 +10,22 @@
 - Made rust moss carpet only drop w/ silk touch or shears, as with the other moss carpets
     - Also moved this task to a loot modifier!
 
+### Block Box
+- Remove stone bricks 
+- Remove golden bars (C&C better)
+
+### Caverns and Chasms
+- Removed braziers. I'll decide between block box & AA braziers now
+
 ### Carry On
 - Only chests and cabinets and barrels can be carry-oned now. 
 
 ### Dungeons Delight
 - Fix an issue with monster jockey sandwiches uncraftable
+
+### No Man's Land
+- Removed some dirt paths blocks that already exist
+- Succulents now only drop with shears
 
 ### Spawn Spires
 - Fixed server crash wrt spawn spires
@@ -23,10 +34,11 @@
 - Removed mutton pie and wooden bucket loot remolder, decreasing load time by 0.00001 seconds
 
 ### Misc 
-
+- Zombies, Husks, and Chilleds have a 1 in 10 chance to drop canvas upon death
 - Fixed clay blocks not dropping themselves
 - Removed quark's vertical slabs
 - Trapdoor recipe now makes 6
+- Remove duplicated heartbeat painting
 
 --------------------------------------------------------
 

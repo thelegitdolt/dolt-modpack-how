@@ -2,9 +2,9 @@
     {
         "action": "remove",
         "items": [
-            "subterrous:zirconia_torch",
-            "subterrous:turquoise_torch",
-            "subterrous:spinel_torch",
+            "caverns_and_chasms:zirconia_torch",
+            "caverns_and_chasms:turquoise_torch",
+            "caverns_and_chasms:spinel_torch",
             "subterrous:amethyst_torch",
             "subterrous:citrine_torch",
             "subterrous:quartz_torch",

@@ -1,0 +1,11 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:brazier",
+            "caverns_and_chasms:soul_brazier",
+            "caverns_and_chasms:cupric_brazier",
+            "netherexp:treacherous_brazier"
+        ]
+    }
+]

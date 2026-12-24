@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:lunch_basket",
+            "supplementaries:raked_gravel"
+        ]
+    }
+]

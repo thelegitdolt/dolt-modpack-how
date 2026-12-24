@@ -1,0 +1,37 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "blockbox:granite_bricks",
+            "blockbox:granite_brick_slab",
+            "blockbox:granite_brick_wall",
+            "blockbox:granite_brick_stairs",
+            "clutternomore:blockbox/vertical_granite_brick_slab",
+            "clutternomore:blockbox/vertical_granite_brick_step",
+            "blockbox:andesite_bricks",
+            "blockbox:andesite_brick_slab",
+            "blockbox:andesite_brick_wall",
+            "blockbox:andesite_brick_stairs",
+            "clutternomore:blockbox/vertical_andesite_brick_slab",
+            "clutternomore:blockbox/vertical_andesite_brick_step",
+            "blockbox:sandstone_bricks",
+            "blockbox:sandstone_brick_slab",
+            "blockbox:sandstone_brick_wall",
+            "blockbox:sandstone_brick_stairs",
+            "clutternomore:blockbox/vertical_sandstone_brick_slab",
+            "clutternomore:blockbox/vertical_sandstone_brick_step",
+            "blockbox:red_sandstone_bricks",
+            "blockbox:red_sandstone_brick_slab",
+            "blockbox:red_sandstone_brick_wall",
+            "blockbox:red_sandstone_brick_stairs",
+            "clutternomore:blockbox/vertical_red_sandstone_brick_slab",
+            "clutternomore:blockbox/vertical_red_sandstone_brick_step",
+            "blockbox:diorite_bricks",
+            "blockbox:diorite_brick_slab",
+            "blockbox:diorite_brick_wall",
+            "blockbox:diorite_brick_stairs",
+            "clutternomore:blockbox/vertical_diorite_brick_slab",
+            "clutternomore:blockbox/vertical_diorite_brick_step"
+        ]
+    }
+]

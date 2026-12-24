@@ -27,7 +27,9 @@ val a = [<resource:resonance:finite_time>,
 <resource:resonance:how_to_see_through_walls>,
 <resource:resonance:new_twilight>,
 <resource:resonance:one_nine_nine_nine_nine>,
-<resource:resonance:yes_da_da_da>];
+<resource:resonance:yes_da_da_da>,
+
+<resource:portfolio:heartbeat>];
 
 for i in a {
     <tag:painting_variant:minecraft:placeable>.removeId(i);
