@@ -27,7 +27,7 @@
 [CLIENT] PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar
 [CLIENT] better_cloud_shadows-neoforge-1.21.1-1.4.4.jar
 [CLIENT] emi-1.1.24+1.21.1+neoforge.jar
-[CLIENT] fusion-1.3.18-neoforge-mc1.21.1.jar
+[CLIENT] fusion-1.3.18.1-neoforge-mc1.21.1.jar
 [CLIENT] immersiveoverlays-1.8.10+1.21.1-neoforge.jar
 [CLIENT] music_tweaks-2.1.1+1.21.1-neoforge.jar
 [CLIENT] personality-1.21.1-5.0.2.jar
@@ -110,7 +110,7 @@
 [MINOR] incubation-1.21.1-5.0.2.jar
 [MINOR] item_descriptions-2.8.0+1.21.1-neoforge.jar
 [MINOR] jumpboat-1.21.0-1.0.5.jar
-[MINOR] modulation-4.5.5+1.21.1-neoforge.jar
+[MINOR] modulation-4.5.6+1.21.1-neoforge.jar
 [MINOR] moyai-1.21-2.1.8-neoforge.jar
 [MINOR] netherportalfix-neoforge-1.21.1-21.1.1.jar
 [MINOR] ominous_phantoms-1.0.6.jar
@@ -128,7 +128,7 @@
 [MINOR] sneaky_link-3.1.0.jar
 [MINOR] sniffed_out-1.21.1-1.0.0-beta3.jar
 [MINOR] snowundertrees-1.21.1-1.7.jar
-[MINOR] vista-1.21.1-7.0.0-neoforge.jar
+[MINOR] vista-1.21.1-7.1.1-neoforge.jar
 [MINOR] wilderflowers-1.3.1+1.21.1-neoforge.jar
 [MINOR] woodworks-1.21.1-4.1.1.jar
 [PERF] Ixeris-4.7.1+1.21.1-neoforge.jar
@@ -183,7 +183,7 @@
 {LIB} lodestone-1.21.1-1.8.2.jar
 {LIB} melody_neoforge_1.0.10_MC_1.21.jar
 {LIB} mezz_config-1.21.1-neoforge-0.7.6-standalone.jar
-{LIB} moonlight-1.21.1-3.9.6-neoforge.jar
+{LIB} moonlight-1.21.1-3.9.7-neoforge.jar
 {LIB} mru-1.0.41+1.21.1-neoforge.jar
 {LIB} neoforge-runiclib-1.21.1-5.0.7.jar
 {LIB} nexuslib-neoforge-1.21.1-1.2.3.jar
@@ -192,5 +192,5 @@
 {LIB} reliable_recipes-3.9.1+1.21.1-neoforge.jar
 {LIB} sable-neoforge-1.21.1-2.0.7.jar
 {LIB} teallib-1.3.teal.jar
-{LIB} veil-neoforge-1.21.1-4.6.0.jar
+{LIB} veil-neoforge-1.21.1-4.6.1.jar
 {LIB} yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
