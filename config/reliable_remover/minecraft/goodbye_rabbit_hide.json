@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "minecraft:rabbit_hide"
+        ],
+        "replace_with": "minecraft:leather"
+    }
+]

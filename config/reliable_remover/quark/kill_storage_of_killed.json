@@ -1,0 +1,10 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "quark:apple_crate",
+            "quark:bonded_rabbit_hide",
+            "quark:golden_apple_crate"
+        ]
+    }
+]

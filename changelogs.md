@@ -1,4 +1,4 @@
-# 2.0.3 Update
+# 2.1.0 Update Actually
 
 # Tweaks
 
@@ -9,6 +9,7 @@
 - Remove Pathogens
 
 ### Misc
+- Players can now step up 1-block tall blocks without jumping. we'll see how this affect the trout population in Bolivia
 - Cookie recipes now output 3 instead of 4
 - Food nutrition has been squashed down a little more! 
     - 2 shank foods (rotten flesh, apples) now heal in half a heart
@@ -18,6 +19,7 @@
     - 5 shanks heal 3 hearts
     - 6 shanks heal 3.5 hearts
     - 7 shanks heal 4 hearts
+- Removed rabbit hide. Rabbits now drop normal leather.
 
 
 

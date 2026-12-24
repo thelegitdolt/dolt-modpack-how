@@ -1,4 +1,11 @@
 {
+    "player": [
+        {
+            "attribute": "minecraft:generic.step_height",
+            "value": 1.1,
+            "operation": "BASE"
+        }
+    ],
     "sniffer": [
         {
             "attribute": "minecraft:generic.max_health",

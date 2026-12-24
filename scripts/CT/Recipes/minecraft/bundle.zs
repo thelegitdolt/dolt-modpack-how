@@ -1,4 +1,4 @@
-DebugUtil.startScript("/recipes/minecraft/bundle/"); 
+DebugUtil.startScript("/recipes/minecraft/bundle"); 
 
 craftingTable.removeByName("caverns_and_chasms:bundle");
 craftingTable.removeByName("nomansland:bundle");
