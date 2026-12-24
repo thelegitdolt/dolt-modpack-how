@@ -8,5 +8,7 @@
     "items": [
       "minecraft:cookie"
     ]
-  }
+  },
+     "targets": ["minecraft:food"]
+
 }

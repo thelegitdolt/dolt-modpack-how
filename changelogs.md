@@ -1,4 +1,10 @@
-# 2.1.0 Update Actually
+# 2.1.0 HUGE update Actually
+
+# Mods 
+
+- REMOVED Autumnity. Yeah. That's right. 
+    - Autumnityslop. 
+    - All integration foods crafted using snail slime/maple syrup have been retroactively made into integration for spawn snail slime + NML maple syrup. 
 
 # Tweaks
 
@@ -20,7 +26,6 @@
     - 6 shanks heal 3.5 hearts
     - 7 shanks heal 4 hearts
 - Removed rabbit hide. Rabbits now drop normal leather.
-
 
 
 # 2.0.2 Emergency Hotfix 2
