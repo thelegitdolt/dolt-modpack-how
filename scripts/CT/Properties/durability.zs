@@ -108,7 +108,6 @@ DebugUtil.startScript("properties/durability");
 <item:minecraft:fishing_rod>.definition.maxDamage = 384;
 <item:minecraft:trident>.definition.maxDamage = 1024;
 <item:minecraft:brush>.definition.maxDamage = 384;
-<item:autumnity:snail_shell_chestplate>.definition.maxDamage = 512;
 <item:piglinproliferation:buckler>.definition.maxDamage = 256;
 <item:minecraft:flint_and_steel>.definition.maxDamage = 192;
 <item:oreganized:flint_and_pewter>.definition.maxDamage = 192;

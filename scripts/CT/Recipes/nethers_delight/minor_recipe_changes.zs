@@ -13,7 +13,7 @@ craftingTable.removeByName("mynethersdelight:crafting/hotcream_bucket");
 craftingTable.removeByName("mynethersdelight:crafting/breakfast_sampler");
 craftingTable.addShapeless("crafting/breakfast_sampler_good_sex", <item:mynethersdelight:breakfast_sampler>, 
     [<item:mynethersdelight:roasted_sausage>, <item:mynethersdelight:roasted_sausage>, 
-    <item:minecraft:honey_bottle> | <item:autumnity:syrup_bottle>, 
+    <item:minecraft:honey_bottle> | <item:nomansland:maple_syrup_bottle>, 
     <tag:item:c:foods/cooked_egg>, <tag:item:c:foods/cooked_egg>, <tag:item:c:foods/bread>]);
 
 craftingTable.removeByName("mynethersdelight:crafting/striderloaf");

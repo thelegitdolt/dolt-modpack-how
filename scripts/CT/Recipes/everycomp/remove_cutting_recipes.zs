@@ -19,8 +19,6 @@ val a = [
     "everycomp:fd/environmental/cutting/willow_wood",
     "everycomp:fd/environmental/cutting/wisteria_log",
     "everycomp:fd/environmental/cutting/wisteria_wood",
-    "everycomp:fd/autumnity/cutting/maple_log",
-    "everycomp:fd/autumnity/cutting/maple_wood",
     "everycomp:fd/nomansland/cutting/willow_log",
     "everycomp:fd/nomansland/cutting/willow_wood",
     "everycomp:fd/windswept/cutting/pine_log",

@@ -12,7 +12,7 @@ val a = {
     "abnormals_delight:cherry_cookie": "environmental:cherries",
     "abnormals_delight:mulberry_cookie": "upgrade_aquatic:mulberry",
     "farmersdelight:honey_cookie": "minecraft:honey_bottle",
-    "abnormals_delight:maple_cookie": "autumnity:syrup_bottle"
+    "abnormals_delight:maple_cookie": "nomansland:maple_syrup_bottle"
 };
 
 for cookie, mat in a {

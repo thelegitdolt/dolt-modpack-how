@@ -2,6 +2,9 @@
 
 # Tweaks
 
+### Caverns and Chasms
+- C&C Toolboxes can now have any item that stacks to 1 inside them
+
 ### Creature Feature
 - Remove Pathogens
 

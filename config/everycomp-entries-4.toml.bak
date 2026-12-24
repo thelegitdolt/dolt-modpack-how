@@ -49,6 +49,10 @@
 		[types.lantern.windswept]
 			ice_lantern = true
 
+		[types.lantern.spicedcider]
+			tin_lantern = true
+			sulfur_lantern = true
+
 		[types.wood_type.abundant_atmosphere]
 			red_bamboo = true
 			ashroot = true
@@ -198,6 +202,13 @@
 
 		[types.leaves_type.spawn]
 			date = true
+
+		[types.leaves_type.spicedcider]
+			cacao = true
+			flowering_cacao = true
+			pear = true
+			flowering_pear = true
+			flowering_avocado = true
 
 		[entries.wood_type.architects_palette]
 			board_stairs = true

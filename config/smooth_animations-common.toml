@@ -1,0 +1,35 @@
+#Fixes entity bodies rotating choppily when head rotates
+smooth_body_turning = true
+#Mobs standing still keep their facing in line with their body. Prevent snapping back of previoys body rot when they start walking again
+idle_yaw_follows_body = true
+#Fixes mob heads getting stuck sideways in boats
+boat_rider_head_fix = true
+#Slows down turning of mobs slightly, mostly matter from a standstill. In essence you'll see less mobs instantly flipping to the other direction when gaining a new goal. This works by making their max turn 40 instead of 90 and slowing down their speed as they do so
+smooth_walk_turning = true
+#Entities snap to their server position every tick. Off makes them trail behind it over 3 ticks like vanilla. Mobs still turn over a few ticks either way, snapping that too makes them flick around. True singleplayer.
+snap_entity_position = true
+#Fixes sheep and drowned head pitch anim not being interpolated
+pitch_lerp_fix = true
+#Fixes slime and magma cube squish not being interpolated
+slime_squish_lerp = true
+#Smooth transition for falling block entity to block transformation
+smooth_falling_block_landing = true
+#Fixes withers shaking lika crazy left and right when pathfinding a far target
+wither_yaw_fix = true
+#Fixes many issues with wither model like offcentered head, tail, heads not aiming from the right side or being interpolated
+wither_model_fix = true
+#Ghast fireballs come out of the mouth instead of its eyes
+ghast_mouth_fireball = true
+#Ghasts will swell up before shooting like they did before 1.3!! :0. VANILLA squashes them like 1.2.5, SWELL also stretches them up so they look like they're taking in air
+#Allowed Values: OFF, VANILLA, SWELL
+ghast_swell = "VANILLA"
+#Sends entity positions AFTER they move instead ov before like vanilla does. This makes the server and client agree on their position EXACTLY (instead of being 1 tick behind). Projectiles and similar are unaffected and still client driven. Also holds the hurt flash and sound for a tick so they land with the knockback
+zero_tick_entity_sync = true
+#Multiplayer only, needs the mod on the server. Makes mobs that were just hit send their position instantly so knockback appears faster. Obviously not as fast as the singleplayer behavior due to server latency.
+early_knockback_sync = true
+#When the server lags, the client stops waiting for it and runs on its own like vanilla, until the server catches up. Off makes the whole game slow down with the server, player included. No more 'client' or 'server' lag, just lag. True singleplayer.
+server_lag_fallback = true
+#Fixes a tiny hitch on frames that run a tick
+catch_up_frame_time_after_tick = true
+#Draws a purple debug box where the integrated server has each entity. Render might jitter a as it's not interpolated
+debug_server_hitboxes = false

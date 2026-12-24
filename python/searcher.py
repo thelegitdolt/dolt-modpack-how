@@ -14,7 +14,7 @@ def search(path: str, pred: Callable[[str, str], bool]):
         absolute_path: str = path + '/' + name
 
         if os.path.isdir(absolute_path):
-            yield from deepFindWithContent(absolute_path, pred)
+            yield from search(absolute_path, pred)
         else:
             with open(absolute_path, 'r') as file:
                 try:
@@ -36,5 +36,5 @@ def deepFind(path: str, pred: Callable[[str], bool]):
             yield name
 
 if __name__ == '__main__':
-    a = f"{paths.test_modpack}/config/openloader/data"
-    print(list(deepFindWithContent(a, lambda name, content: "sniffed_out" in content)))
+    a = f"{paths.test_modpack}/scripts/"
+    print(list(search(a, lambda name, content: "autumnity" in content)))

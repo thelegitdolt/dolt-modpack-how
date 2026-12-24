@@ -25,10 +25,6 @@ for normal in normals {
 <recipetype:farmersdelight:cooking>.addRecipe("cooking/dumplings_based", <item:farmersdelight:dumplings> * 2,
 [<item:farmersdelight:wheat_dough>, <tag:item:c:foods/leafy_green>, <item:farmersdelight:onion>, <tag:item:crafttweaker:dumpling_ingredients>],  <constant:farmersdelight:cooking_pot_recipe_book_tab:misc>,
  <item:minecraft:air>, 1, 200);
-
-<recipetype:farmersdelight:cooking>.addRecipe("cooking/dumplings_based_with_turkeys", <item:farmersdelight:dumplings> * 2,
-[<item:farmersdelight:wheat_dough>, <tag:item:c:foods/leafy_green>, <item:farmersdelight:onion>, <item:autumnity:turkey_piece>, <item:autumnity:turkey_piece>],  <constant:farmersdelight:cooking_pot_recipe_book_tab:misc>,
- <item:minecraft:air>, 1, 200);
  
 
 

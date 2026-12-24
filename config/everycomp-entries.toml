@@ -69,9 +69,6 @@
 			kousa = true
 			grimwood = true
 
-		[types.wood_type.autumnity]
-			maple = true
-
 		[types.wood_type.caverns_and_chasms]
 			azalea = true
 
@@ -147,12 +144,6 @@
 			kousa = true
 			currant = true
 			grimwood = true
-
-		[types.leaves_type.autumnity]
-			maple = true
-			yellow_maple = true
-			orange_maple = true
-			red_maple = true
 
 		[types.leaves_type.environmental]
 			pink_wisteria = true

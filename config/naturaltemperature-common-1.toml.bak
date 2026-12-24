@@ -2,7 +2,7 @@
 # Default: 12
 # Range: 0 ~ 105
 generation_mode = 12
-# Default: 20000.0
+# Default: 5000.0
 # Range: 0.0 ~ 6.0E12
 equatorial_distance = 20000.0
 # Default: 0.0
@@ -253,7 +253,7 @@ randomize_underground_below_y = 45.0
 # Default: 1
 # Range: 0 ~ 2
 underground_randomization_type = 1
-# Default: -64
+# Default: -63
 # Range: -100000000 ~ 100000000
 last_bedrock_y_level = -64
 custom_mode_id_1 = "default"

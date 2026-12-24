@@ -157,7 +157,6 @@ public class WoodListTwo {
         "aspen": WoodResourcePair.defaultMake("atmospheric", "aspen"),
         "grimwood": WoodResourcePair.defaultMake("atmospheric", "grimwood"),
         "laurel": WoodResourcePair.defaultMake("atmospheric", "laurel"),
-        "maple": WoodResourcePair.forOverlap("autumnity", "maple", "nomansland"),
         "driftwood": WoodResourcePair.defaultMake("upgrade_aquatic", "driftwood"),
         "river": WoodResourcePair.defaultMake("upgrade_aquatic", "river"),
         "azalea": WoodResourcePair.forOverlap("caverns_and_chasms", "azalea", "quark"),
