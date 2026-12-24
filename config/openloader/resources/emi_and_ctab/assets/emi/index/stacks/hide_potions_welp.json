@@ -226,12 +226,6 @@
     {
       "type": "fluid",
       "id": "create:potion",
-      "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"autumnity:extension\"}}",
-      "amount": 1000
-    },
-    {
-      "type": "fluid",
-      "id": "create:potion",
       "nbt": "{\"create:potion_fluid_bottle_type\":\"regular\",\"minecraft:potion_contents\":{potion:\"nomansland:stasis\"}}",
       "amount": 1000
     },
