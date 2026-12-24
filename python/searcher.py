@@ -36,5 +36,5 @@ def deepFind(path: str, pred: Callable[[str], bool]):
             yield name
 
 if __name__ == '__main__':
-    a = f"{paths.test_modpack}/config/openloader"
+    a = f"{paths.test_modpack}/config/reliable_remover"
     print(list(search(a, lambda name, content: "autumnity" in content)))

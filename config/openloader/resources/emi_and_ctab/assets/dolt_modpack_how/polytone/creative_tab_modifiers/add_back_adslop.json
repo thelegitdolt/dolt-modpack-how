@@ -1,0 +1,12 @@
+{
+  "items": [
+     "abnormals_delight:maple_cookie"
+  ],
+  "before": false,
+  "predicate": {
+    "type": "items_match",
+    "items": [
+      "minecraft:cookie"
+    ]
+  }
+}
