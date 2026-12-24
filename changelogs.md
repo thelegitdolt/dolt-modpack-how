@@ -1,3 +1,23 @@
+# 2.0.3 Update
+
+# Tweaks
+
+### Creature Feature
+- Remove Pathogens
+
+### Misc
+- Cookie recipes now output 3 instead of 4
+- Food nutrition has been squashed down a little more! 
+    - 2 shank foods (rotten flesh, apples) now heal in half a heart
+    - 2.5 shanks now heals 1 heart
+    - 3 shanks heal 1.5 heart
+    - 4 shanks heal 2 hearts
+    - 5 shanks heal 3 hearts
+    - 6 shanks heal 3.5 hearts
+    - 7 shanks heal 4 hearts
+
+
+
 # 2.0.2 Emergency Hotfix 2
 
 # Mods

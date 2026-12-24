@@ -24,7 +24,7 @@ function addCookie(result as string, ing as string) as void {
     val wheat = <item:minecraft:wheat> | <item:create:wheat_flour>;
 
     craftingTable.remove(<item:${result}>);
-    craftingTable.addShapeless(SUtil.tryParseRL(ing).getPath() + "_based", <item:${result}> * 4, [
+    craftingTable.addShapeless(SUtil.tryParseRL(ing).getPath() + "_based", <item:${result}> * 3, [
         <item:${ing}>, wheat, wheat
     ]);
 }
