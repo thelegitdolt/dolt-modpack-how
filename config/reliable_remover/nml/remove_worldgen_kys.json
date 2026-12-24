@@ -1,0 +1,10 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "nomansland:beachgrass",
+            "nomansland:tall_beachgrass",
+            "nomansland:seashells"
+        ]
+    }
+]

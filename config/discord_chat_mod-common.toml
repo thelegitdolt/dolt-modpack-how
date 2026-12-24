@@ -166,7 +166,7 @@ permissionsProvider = "auto"
 	# Messages in the game are not changed, so Xaero's Minimap still recognizes shared waypoints.
 	formatXaeroWaypoints = true
 	# Link to a place on the web map. Leave blank to send waypoints to Discord without links
-	# Parameters: {world}, {y}, {z}, {x}
+	# Parameters: {y}, {x}, {z}, {world}
 	# Examples:
 	# BlueMap: "https://map.example.com/#{world}:{x}:{y}:{z}:200:0:0:0:1:flat"
 	# squaremap: "https://map.example.com/?world={world}&zoom=3&x={x}&z={z}"
@@ -187,7 +187,7 @@ permissionsProvider = "auto"
 	# Color of links in game chat
 	minecraftChatLinkColor = "#00b7ff"
 	# Style for displaying Discord messages in game chat
-	# Parameters: {guild}, {message}, {member}
+	# Parameters: {message}, {member}, {guild}
 	# Default: "**<#5f78d9>[discord]<#5f78d9/>** <{member}> {message}"
 	minecraftDiscordMessagesStyle = "**<#5f78d9>[discord]<#5f78d9/>** <{member}> {message}"
 	# Chat message from player
@@ -211,31 +211,31 @@ permissionsProvider = "auto"
 	minecraftPlayerDeathSecondEntityNameStyle = "{second_entity}"
 	minecraftPlayerDeathWeaponStyle = "{item}"
 	# Player has made the advancement
-	# Parameters: {chat.type.advancement.task}, {player}, {advancement}
+	# Parameters: {advancement}, {chat.type.advancement.task}, {player}
 	# Default: "{player} {chat.type.advancement.task} <green>{advancement}<green/>"
 	minecraftPlayerAdvancementTaskStyle = "{player} {chat.type.advancement.task} <green>{advancement}<green/>"
 	# Player has reached the goal
-	# Parameters: {player}, {advancement}, {chat.type.advancement.goal}
+	# Parameters: {advancement}, {player}, {chat.type.advancement.goal}
 	# Default: "{player} {chat.type.advancement.goal} <green>{advancement}<green/>"
 	minecraftPlayerAdvancementGoalStyle = "{player} {chat.type.advancement.goal} <green>{advancement}<green/>"
 	# Player has completed the challenge
-	# Parameters: {player}, {advancement}, {chat.type.advancement.challenge}
+	# Parameters: {advancement}, {player}, {chat.type.advancement.challenge}
 	# Default: "{player} {chat.type.advancement.challenge} <darkpurple>{advancement}<darkpurple/>"
 	minecraftPlayerAdvancementChallengeStyle = "{player} {chat.type.advancement.challenge} <darkpurple>{advancement}<darkpurple/>"
 	# Team message sent by the player
-	# Parameters: {player}, {message}, {team}
+	# Parameters: {message}, {team}, {player}
 	# Default: "-> {team} <{player}> {message}"
 	minecraftTeamMessageSentStyle = "-> {team} <{player}> {message}"
 	# Team message received from any player
-	# Parameters: {player}, {message}, {team}
+	# Parameters: {message}, {team}, {player}
 	# Default: "{team} <{player}> {message}"
 	minecraftTeamMessageReceivedStyle = "{team} <{player}> {message}"
 	# Private message sent by the player using /tell or /msg command
-	# Parameters: {commands.message.display.outgoing}, {receiver}, {message}
+	# Parameters: {message}, {commands.message.display.outgoing}, {receiver}
 	# Default: "<grey>*{commands.message.display.outgoing} {receiver} {message}*<grey/>"
 	minecraftTellMessageSentStyle = "<grey>*{commands.message.display.outgoing} {receiver} {message}*<grey/>"
 	# Private message received from any player who used the /tell or /msg command
-	# Parameters: {message}, {sender}, {commands.message.display.incoming}
+	# Parameters: {sender}, {commands.message.display.incoming}, {message}
 	# Default: "<grey>*{sender} {commands.message.display.incoming} {message}*<grey/>"
 	minecraftTellMessageReceivedStyle = "<grey>*{sender} {commands.message.display.incoming} {message}*<grey/>"
 	# Chat message from player sent using /say command
@@ -317,7 +317,7 @@ permissionsProvider = "auto"
 }
 """
 	# Player has made the advancement
-	# Parameters: {icon_url}, {chat.type.advancement.task}, {advancement}, {player}, {description}
+	# Parameters: {icon_url}, {player}, {advancement}, {chat.type.advancement.task}, {description}
 	discordPlayerAdvancementTaskStyle = """
 {
     "embed": {
@@ -335,7 +335,7 @@ permissionsProvider = "auto"
 }
 """
 	# Player has reached the goal
-	# Parameters: {icon_url}, {chat.type.advancement.goal}, {advancement}, {player}, {description}
+	# Parameters: {icon_url}, {player}, {chat.type.advancement.goal}, {advancement}, {description}
 	discordPlayerAdvancementGoalStyle = """
 {
     "embed": {
@@ -353,7 +353,7 @@ permissionsProvider = "auto"
 }
 """
 	# Player has completed the challenge
-	# Parameters: {icon_url}, {chat.type.advancement.challenge}, {advancement}, {player}, {description}
+	# Parameters: {icon_url}, {chat.type.advancement.challenge}, {player}, {advancement}, {description}
 	discordPlayerAdvancementChallengeStyle = """
 {
     "embed": {
@@ -429,7 +429,7 @@ permissionsProvider = "auto"
 """
 	# Item shown by a player with the /show_item command or the [i] placeholder in a chat message
 	# For the [i] placeholder: "content" (if set) replaces [i] in the message text, "embed" (if set) is attached to the message.
-	# Parameters: {enchantments}, {item}, {player}, {icon_url}
+	# Parameters: {item}, {icon_url}, {enchantments}, {player}
 	discordItemDisplayStyle = """
 {
     "embed": {
@@ -498,7 +498,7 @@ permissionsProvider = "auto"
 	# Parameters: {counter}, {player} (counter can be used to number players in order)
 	discordPinnedStatusMessagePlayerListNicknameStyle = "{player}"
 	# Pinned server status message when there are players on the server
-	# Parameters: {player_count}, {max_players}, {discord_chat_mod.server.status.online_players}, {player_list}
+	# Parameters: {discord_chat_mod.server.status.online_players}, {player_list}, {player_count}, {max_players}
 	discordPinnedStatusMessageStyle = """
 {
     "embed": {
@@ -509,10 +509,10 @@ permissionsProvider = "auto"
 }
 """
 	# The webhook username displayed in Discord when forwarding a message from another guild
-	# Parameters: {user}, {guild}, {member}
+	# Parameters: {user}, {member}, {guild}
 	discordGuildForwardedMessageWebhookUsernameStyle = "{user} ({guild})"
 	# Style of a message forwarded from another guild
-	# Parameters: {avatar_url}, {user}, {guild}, {discord_chat_mod.discord.forwarded_guild_message}, {message}, {member}
+	# Parameters: {avatar_url}, {user}, {message}, {member}, {guild}, {discord_chat_mod.discord.forwarded_guild_message}
 	discordGuildForwardedMessageStyle = """
 {
     "content": "{discord_chat_mod.discord.forwarded_guild_message}
@@ -521,7 +521,7 @@ permissionsProvider = "auto"
 """
 	# Style of a waypoint shared by Xaero's Minimap in messages sent to Discord (see the [webMap] section)
 	# If there is a link to the web map, the whole text becomes a link
-	# Parameters: {x}, {y}, {waypoint}, {dimension}, {z}
+	# Parameters: {x}, {z}, {dimension}, {y}, {waypoint}
 	discordXaeroWaypointStyle = "[{dimension}] {waypoint} ({x}, {y}, {z})"
 
 # Public API: other mods can send messages to Discord through this mod.

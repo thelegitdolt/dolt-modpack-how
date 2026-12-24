@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:none",
+  "biomes": "#nomansland:is_shoreline",
+  "features": "nomansland:seashells",
+  "step": "vegetal_decoration"
+}

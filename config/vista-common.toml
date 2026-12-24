@@ -7,15 +7,6 @@
 	square_aspect_ratio = true
 	#Swaps TV clicks: right click pauses the cassette and sneak right click ejects it
 	sneak_to_eject = false
-	#Whether Vista devices need power. AUTO enables this only when Vista Aeron is on
-	#Allowed Values: AUTO, ON, OFF
-	consume_energy = "AUTO"
-	#Energy consumption rate per tick when TV is powered and has a cassette.
-	# Default: 20
-	# Range: 1 ~ 10000
-	energy_consumption_rate = 20
-	#Makes TVs consume energy from the Refurbished Furnitures mod
-	use_furniture_electricity = false
 	enabled = true
 
 [picture_tape]
@@ -54,6 +45,9 @@
 	#Server loads chunks that are near a far away view finder linked to a tv that's close to at least 1 player. Will increase server strain
 	load_viewed_chunks = false
 	enabled = true
+	#Makes view finders record nearby sounds and play them on linked TVs. AUTO is off unless Vista Aero is on
+	#Allowed Values: AUTO, ON, OFF
+	record_audio = "AUTO"
 
 [projector]
 	#In degrees. Default increases 1 block in size per depth
@@ -72,3 +66,18 @@
 	creeper_drop = true
 	#Whether loot chests could contain cassette tapes.
 	chest_drop = true
+
+[burned_cassette]
+	#Cassette that plays a URL. Conflicts with Wave Gate so only enable one for best experience
+	enabled = false
+	#Survival crafting and burning
+	craftable = false
+	one_time_use = true
+
+[misc]
+	#What powers TVs and projectors. AUTO picks the first available source and only works when Vista Aero is on. OFF needs no power
+	consume_energy = "AUTO"
+	#Energy consumption rate per tick when a TV or projector is powered and has a cassette.
+	# Default: 20
+	# Range: 1 ~ 10000
+	energy_consumption_rate = 20

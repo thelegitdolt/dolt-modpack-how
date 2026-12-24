@@ -25,10 +25,15 @@
 
 ### No Man's Land
 - Removed some dirt paths blocks that already exist
-- Succulents now only drop with shears
+- Succulents and barrel cactuses now only drop with shears
+- Removed seashells and beachgrass from beaches.
+- Renamed barrel cactuses to prickly pears
 
 ### Spawn Spires
 - Fixed server crash wrt spawn spires
+
+### Subterrous
+- The subterrous advancement tab has been merged with the Mining Tab. Except for Wolfram. i might remove wolfram
 
 ### Windswept
 - Removed mutton pie and wooden bucket loot remolder, decreasing load time by 0.00001 seconds
@@ -39,6 +44,7 @@
 - Removed quark's vertical slabs
 - Trapdoor recipe now makes 6
 - Remove duplicated heartbeat painting
+- Fixed beachgrass & giant tall grass etc dropping straws even if broken w/o knife
 
 --------------------------------------------------------
 

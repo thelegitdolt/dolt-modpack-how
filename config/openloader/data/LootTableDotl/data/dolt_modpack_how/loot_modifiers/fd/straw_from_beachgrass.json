@@ -8,12 +8,15 @@
     {
       "condition": "minecraft:match_tool",
       "predicate": {
-        "tag": "farmersdelight:straw_harvesters"
+        "items": "#farmersdelight:straw_harvesters"
       }
     },
     {
-      "condition": "block_state_property",
-      "block": "upgrade_aquatic:beachgrass"
+      "condition": "dolt_mod_how:trichotomy",
+      "blocks": [
+        "upgrade_aquatic:beachgrass",
+        "upgrade_aquatic:tall_beachgrass"
+      ]
     }
   ],
   "item": "farmersdelight:straw"

@@ -1,6 +1,19 @@
 {
   "version": 1,
-  "tabs": {},
+  "tabs": {
+    "subterrous:root": {
+      "positions": {
+        "subterrous:obtain_note_channel": [
+          64,
+          270
+        ],
+        "subterrous:bash_bulwark": [
+          95,
+          324
+        ]
+      }
+    }
+  },
   "deleted_advancements": {},
   "derived_presentation": {
     "minecraft:story/root": {
