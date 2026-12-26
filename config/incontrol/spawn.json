@@ -10,8 +10,7 @@
     {
         "mob": [
             "creaturefeature:stained_glass",
-            "creaturefeature:mockingbird",
-            "creaturefeature:pathogen"
+            "creaturefeature:mockingbird"
         ],
         "result": "deny"
     }

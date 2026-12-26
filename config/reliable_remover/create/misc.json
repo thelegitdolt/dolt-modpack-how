@@ -20,7 +20,8 @@
 
             "create:dough",
             "create:chocolate_bucket",
-            "create:honey_bucket"
+            "create:honey_bucket",
+            "nomansland:honeyed_apple"
         ]
     }
 ]

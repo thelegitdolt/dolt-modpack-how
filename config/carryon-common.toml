@@ -43,7 +43,7 @@
 	#Use Whitelist instead of Blacklist for Blocks
 	useWhitelistBlocks = true
 	#Use Whitelist instead of Blacklist for Entities
-	useWhitelistEntities = false
+	useWhitelistEntities = true
 	#Use Whitelist instead of Blacklist for Stacking
 	useWhitelistStacking = false
 	#Whether the player can hit blocks and entities while carrying or not

@@ -1,0 +1,10 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "mowziesmobs:naga_spawn_egg",
+            "mowziesmobs:grottol_spawn_egg",
+            "mowziesmobs:captured_grottol"
+        ]
+    }
+]

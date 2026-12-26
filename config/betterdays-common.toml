@@ -4,19 +4,19 @@
 	#MINUTES: Uses daySpeedMinutes and nightSpeedMinutes settings.
 	#REALTIME: Sets day and night to 12 real-world hours each.
 	#Allowed Values: RATIO, MINUTES, REALTIME
-	speedMethod = "RATIO"
+	speedMethod = "MINUTES"
 	#The speed at which time passes during the day.
 	#Day is defined as any time between dayStart (see below) and nightStart (see below) the next day.
 	#This is the RATIO of time passing relative to vanilla.
 	#Vanilla speed: 1.0
 	#Range: 0.0 ~ 24000.0
-	daySpeed = 1.0
+	daySpeed = 0.5
 	#The speed at which time passes during the night.
 	#Night is defined as any time between dayStart (see below) and nightStart (see below).
 	#This is the RATIO of time passing relative to vanilla.
 	#Vanilla speed: 1.0
 	#Range: 0.0 ~ 24000.0
-	nightSpeed = 1.0
+	nightSpeed = 0.5
 	#An alternative way to set day speed. This setting is mutually exclusive with daySpeed.
 	#If both are set, speedMethod (see above) determines which setting is used.
 	#This setting defines the length of the day in real-world minutes.

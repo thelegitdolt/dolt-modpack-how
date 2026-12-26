@@ -1,7 +1,7 @@
 DebugUtil.startScript("recipes/bowling_bulb/put_container_in_recipe"); 
 
 <recipetype:farmersdelight:cooking>.addRecipe("john_chimp_head_lol", <item:irregular_chef:stewed_chimp_head_block>, [
-    <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:spawn:mucus>, <item:spawn:mucus>, <item:minecraft:sugar>, <item:neapolitan:chimpanzee_head>
+    <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:spawn:mucus>, <item:atmospheric:carmine_husk>, <item:minecraft:sugar>, <item:neapolitan:chimpanzee_head>
 ], <constant:farmersdelight:cooking_pot_recipe_book_tab:meals>, <item:minecraft:air>, 1, 200);
 
 <recipetype:farmersdelight:cooking>.removeByName("irregular_chef:cooking/turtle_gallimaufry_block");

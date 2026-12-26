@@ -473,7 +473,7 @@
 			#Smaller number causes less spawning, 0 to disable spawning
 			# Default: 2
 			# Range: > 0
-			spawn_rate = 2
+			spawn_rate = 0
 			#Minimum number of mobs that appear in a spawn group
 			# Default: 1
 			# Range: > 1
@@ -671,7 +671,7 @@
 			#Smaller number causes less spawning, 0 to disable spawning
 			# Default: 20
 			# Range: > 0
-			spawn_rate = 20
+			spawn_rate = 0
 			#Minimum number of mobs that appear in a spawn group
 			# Default: 1
 			# Range: > 1

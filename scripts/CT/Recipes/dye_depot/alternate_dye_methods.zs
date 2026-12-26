@@ -28,7 +28,6 @@ RUtil.oneToOneConversion("currant_dye_its_indigo", <item:atmospheric:currant>, <
 
 
 # maroon
-RUtil.oneToOneConversion("orange_to_orange_dye_wow", <item:atmospheric:blood_orange>, <item:dye_depot:maroon_dye>);
 RUtil.oneToOneConversion("treacherous_wax_to_maroon", <item:netherexp:treacherous_wax>, <item:dye_depot:maroon_dye>, 2);
 
 # mint
@@ -40,7 +39,6 @@ RUtil.oneToOneConversion("turquoise_to_mint_dye", <item:caverns_and_chasms:turqu
 RUtil.oneToOneConversion("wardstone_blend_to_navy", <item:architects_palette:wardstone_blend>, <item:dye_depot:navy_dye>);
 
 # orange 
-RUtil.oneToOneConversion("blood_orange_to_orange_dye_wow", <item:atmospheric:orange>, <item:minecraft:orange_dye>);
 
 # tan
 craftingTable.removeByName("minecraft:orange_dye_from_torchflower"); 

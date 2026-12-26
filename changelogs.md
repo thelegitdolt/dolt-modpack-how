@@ -1,3 +1,32 @@
+# 2.1.1 Hotfix
+
+# Mods
+- Removed jitterfix because it was bugging falling blocks
+
+# Tweaks
+
+### Misc
+- Fixed brewing stand fuel bar still showing up
+- made step height tweaks better
+- Made days and nights last 20 minutes like for real now (real not click bait)
+
+### Carryon
+- Fixed carryon not letting you carry entities
+
+### Environmental
+- Made cherries drop less often
+
+### Mowzie's Mobs
+- Removed Grottols
+
+### No man's land
+- Removed honeyed apple in favor of buzzier bee's
+
+### Subterrous
+- Made wolfram ore drop xp
+
+
+
 # 2.1.0 HUGE update Actually
 
 # Mods 
