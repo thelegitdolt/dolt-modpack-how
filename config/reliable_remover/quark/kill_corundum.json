@@ -1,0 +1,43 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "quark:red_corundum",
+            "quark:waxed_red_corundum",
+            "quark:red_corundum_pane",
+            "quark:red_corundum_cluster",
+            "quark:orange_corundum",
+            "quark:waxed_orange_corundum",
+            "quark:orange_corundum_pane",
+            "quark:orange_corundum_cluster",
+            "quark:yellow_corundum",
+            "quark:waxed_yellow_corundum",
+            "quark:yellow_corundum_pane",
+            "quark:yellow_corundum_cluster",
+            "quark:green_corundum",
+            "quark:waxed_green_corundum",
+            "quark:green_corundum_pane",
+            "quark:green_corundum_cluster",
+            "quark:blue_corundum",
+            "quark:waxed_blue_corundum",
+            "quark:blue_corundum_pane",
+            "quark:blue_corundum_cluster",
+            "quark:indigo_corundum",
+            "quark:waxed_indigo_corundum",
+            "quark:indigo_corundum_pane",
+            "quark:indigo_corundum_cluster",
+            "quark:violet_corundum",
+            "quark:waxed_violet_corundum",
+            "quark:violet_corundum_pane",
+            "quark:violet_corundum_cluster",
+            "quark:white_corundum",
+            "quark:waxed_white_corundum",
+            "quark:white_corundum_pane",
+            "quark:white_corundum_cluster",
+            "quark:black_corundum",
+            "quark:waxed_black_corundum",
+            "quark:black_corundum_pane",
+            "quark:black_corundum_cluster"
+        ]
+    }
+]

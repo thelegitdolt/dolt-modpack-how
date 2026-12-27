@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "nomansland:flower_patches/flowerbed_autumnal",
+    "nomansland:flower_patches/flowerbed_jungle",
+    "nomansland:flower_patches/flowerbed_red",
+    "nomansland:flower_patches/flowerbed_red_and_violet",
+    "nomansland:flower_patches/flowerbed_savanna",
+    "nomansland:flower_patches/flowerbed_taiga",
+    "nomansland:flower_patches/flowerbed_violet",
+    "nomansland:flower_patches/flowerbed_white",
+    "nomansland:flower_patches/flowerbed_white_and_violet",
+    "nomansland:flower_patches/flowerbed_white_and_yellow",
+    "nomansland:flower_patches/flowerbed_yellow"
+  ]
+}

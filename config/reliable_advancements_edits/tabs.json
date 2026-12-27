@@ -1,19 +1,6 @@
 {
   "version": 1,
-  "tabs": {
-    "subterrous:root": {
-      "positions": {
-        "subterrous:obtain_note_channel": [
-          64,
-          270
-        ],
-        "subterrous:bash_bulwark": [
-          95,
-          324
-        ]
-      }
-    }
-  },
+  "tabs": {},
   "deleted_advancements": {},
   "derived_presentation": {
     "minecraft:story/root": {
@@ -21,10 +8,35 @@
       "icon": "minecraft:grass_block",
       "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
     },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
     "aeronautics:root": {
       "title": "Create Aeronautics",
       "icon": "aeronautics:white_envelope",
       "background": "aeronautics:textures/gui/advancement.png"
+    },
+    "alexscaves:alexscaves/root": {
+      "title": "Alex\u0027s Caves",
+      "icon": "alexscaves:advancement_tab_icon",
+      "background": "minecraft:textures/block/stone.png"
     },
     "architects_palette:main/root": {
       "title": "Architect\u0027s Palette",
@@ -56,6 +68,11 @@
       "icon": "delighto_flight:phantom_wing",
       "background": "delighto_flight:textures/block/cloud.png"
     },
+    "doltagen:mining/root": {
+      "title": "Mining",
+      "icon": "minecraft:stone_pickaxe",
+      "background": "minecraft:textures/block/deepslate.png"
+    },
     "dungeonsdelight:main/root": {
       "title": "Dungeon\u0027s Delight",
       "icon": "dungeonsdelight:monster_pot",
@@ -66,10 +83,19 @@
       "icon": "farmersdelight:cooking_pot",
       "background": "minecraft:textures/block/bricks.png"
     },
+    "fieldguide:root": {
+      "title": "Field Guide",
+      "icon": "minecraft:spyglass",
+      "background": "minecraft:textures/block/oak_log.png"
+    },
     "mowziesmobs:root": {
       "title": "Mowzie\u0027s Mobs",
       "icon": "mowziesmobs:logo",
       "background": "minecraft:textures/block/stone.png"
+    },
+    "netherexp:nether/soul_sand_valley/big_brain_time": {
+      "title": "Yeah, This is Big Brain Time",
+      "icon": "netherexp:cerebrage_claret_stem"
     },
     "simulated:root": {
       "title": "Create Simulated",
@@ -80,45 +106,6 @@
       "title": "Species",
       "icon": "species:tab",
       "background": "species:textures/gui/advancements/backgrounds/species.png"
-    },
-    "minecraft:adventure/root": {
-      "title": "Adventure",
-      "icon": "minecraft:map",
-      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
-    },
-    "minecraft:husbandry/root": {
-      "title": "Husbandry",
-      "icon": "minecraft:hay_block",
-      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
-    },
-    "alexscaves:alexscaves/root": {
-      "title": "Alex\u0027s Caves",
-      "icon": "alexscaves:advancement_tab_icon",
-      "background": "minecraft:textures/block/stone.png"
-    },
-    "doltagen:mining/root": {
-      "title": "Mining",
-      "icon": "minecraft:stone_pickaxe",
-      "background": "minecraft:textures/block/deepslate.png"
-    },
-    "fieldguide:root": {
-      "title": "Field Guide",
-      "icon": "minecraft:spyglass",
-      "background": "minecraft:textures/block/oak_log.png"
-    },
-    "minecraft:nether/root": {
-      "title": "Nether",
-      "icon": "minecraft:red_nether_bricks",
-      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
-    },
-    "minecraft:end/root": {
-      "title": "The End",
-      "icon": "minecraft:end_stone",
-      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
-    },
-    "netherexp:nether/soul_sand_valley/big_brain_time": {
-      "title": "Yeah, This is Big Brain Time",
-      "icon": "netherexp:cerebrage_claret_stem"
     },
     "subterrous:root": {
       "title": "Subterrous",

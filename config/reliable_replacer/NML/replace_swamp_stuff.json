@@ -1,0 +1,6 @@
+[
+  {
+    "inputs": ["nomansland:duckweed"],
+    "output": "environmental:duckweed"
+  }
+]

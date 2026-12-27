@@ -4,7 +4,9 @@
         "items": [
             "nomansland:beachgrass",
             "nomansland:tall_beachgrass",
-            "nomansland:seashells"
+            "nomansland:seashells",
+            "nomansland:mycelium_sprouts",
+            "nomansland:duckweed"
         ]
     }
 ]

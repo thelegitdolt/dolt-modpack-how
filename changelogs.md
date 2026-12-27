@@ -2,6 +2,7 @@
 
 # Mods
 - Removed jitterfix because it was bugging falling blocks
+- Removed Mod Descriptions because chud
 
 # Tweaks
 
@@ -9,7 +10,12 @@
 - Fixed brewing stand fuel bar still showing up
 - made step height tweaks better
 - Made days and nights last 20 minutes like for real now (real not click bait)
-- Fixed sand paper recipes being overriden by suspicious sand recipes
+- Fixed sand paper recipes being overriden by supp suspicious sand recipes
+- Water animals are now no longer affected by bubble columns
+- Deabnormalization
+
+### Caverns & Chasms
+- Fixed copper pickaxes breaking tools slightly slower than iron ones
 
 ### Carryon
 - Fixed carryon not letting you carry entities
@@ -17,16 +23,27 @@
 ### Environmental
 - Made cherries drop less often
 
+### Farmer's Respite
+- Made lavender tea from Windswept be brewed with a kettle
+
 ### Mowzie's Mobs
 - Removed Grottols
+- Fixed nagas not being removed
+
+### Quark
+- Hid a substantial amount of disabled content from EMI
 
 ### No man's land
+- Renamed Cobblestone Bricks to Faded Cobblestone Bricks, crafted with 8 C&C cobblestone bricks and 1 water bucket
 - Removed honeyed apple in favor of buzzier bee's
+- Removed lavender tea No mans' delight in favor of Windswept's
+- Remove clovers + flower patches in favor of wilder flower/spawn/windswept's
+- Remove duckweed in favor of environmental's
+- Remove mycelium sprouts in favor of enviromental's
 
 ### Subterrous
 - Made wolfram ore drop xp
-
-
+- Moved wolfram advancement to mining tab too since it's being kept
 
 # 2.1.0 HUGE update Actually
 

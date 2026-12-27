@@ -12,7 +12,11 @@
       {
         "namespace": "oreganized",
         "path": "neoforge/biome_modifier/add_silver_ores"            
-      } 
+      },
+      {
+        "namespace": "nomansland",
+        "path": "neoforge/biome_modifier/add_flower_patches/.*"            
+      }
     ]    
   }         
 }

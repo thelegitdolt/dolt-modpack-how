@@ -1,0 +1,44 @@
+[
+  {
+    "inputs": ["nomansland:clover_patch"],
+    "output": "wilderflowers:clovers",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  },
+  {
+    "inputs": ["nomansland:red_flowerbed"],
+    "output": "spawn:tropical_wildflowers",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  },
+  {
+    "inputs": ["nomansland:white_flowerbed"],
+    "output": "wilderflowers:cheery_wildflowers",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  },
+  {
+    "inputs": ["nomansland:blue_flowerbed"],
+    "output": "wilderflowers:hopeful_wildflowers",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  },
+  {
+    "inputs": ["nomansland:yellow_flowerbed"],
+    "output": "windswept:yellow_petals",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  },
+  {
+    "inputs": ["nomansland:purple_flowerbed"],
+    "output": "wilderflowers:moody_wildflowers",
+    "output_state_properties": {
+      "flower_amount": 4
+    }
+  }
+]

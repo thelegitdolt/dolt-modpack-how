@@ -1,0 +1,13 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "nomansland:clover_patch",
+            "nomansland:red_flowerbed",
+            "nomansland:white_flowerbed",
+            "nomansland:blue_flowerbed",
+            "nomansland:yellow_flowerbed",
+            "nomansland:purple_flowerbed"
+        ]
+    }
+]

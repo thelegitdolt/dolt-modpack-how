@@ -1,0 +1,7 @@
+{
+  "from": "Cobblestone Brick",
+  "to": "Faded Cobblestone Brick",
+  "regex": [
+      ".*nomansland.*"
+  ]
+}

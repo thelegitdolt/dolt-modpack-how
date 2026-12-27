@@ -345,6 +345,9 @@
 	"Torch Arrow" = true
 	Trowel = false
 
+	[tools.abacus]
+		"Max Counting Range" = 48
+
 		[tools.abacus.highlight_color]
 			A = 0.4
 			R = 0.0
@@ -573,7 +576,7 @@
 		#List of changes to apply to repair items, format is "<item>=<repair_item>" as seen in the defualt.
 		#Multiple repair items can be applied for the same base item, and as long as at least one is provided, any vanilla option will be removed.
 		#To use multiple items, comma separate them (e.g. "minecraft:diamond_sword=minecraft:diamond,minecraft:emerald")If you want the vanilla option back, you must add it again manually.
-		"Repair Item Changes" = ["minecraft:netherite_sword=minecraft:diamond", "minecraft:netherite_pickaxe=minecraft:diamond", "minecraft:netherite_axe=minecraft:diamond", "minecraft:netherite_shovel=minecraft:diamond", "minecraft:netherite_hoe=minecraft:diamond", "minecraft:netherite_helmet=minecraft:diamond", "minecraft:netherite_chestplate=minecraft:diamond", "minecraft:netherite_leggings=minecraft:diamond", "minecraft:netherite_boots=minecraft:diamond"]
+		"Repair Item Changes" = ["minecraft:netherite_sword=minecraft:diamond", "minecraft:netherite_pickaxe=minecraft:diamond", "minecraft:netherite_axe=minecraft:diamond", "minecraft:netherite_shovel=minecraft:diamond", "minecraft:netherite_hoe=minecraft:diamond", "minecraft:netherite_helmet=minecraft:diamond", "minecraft:netherite_chestplate=minecraft:diamond", "minecraft:netherite_leggings=minecraft:diamond", "minecraft:netherite_boots=minecraft:diamond","farmersdelight:netherite_knife=minecraft:diamond", "create:netherite_diving_helmet=minecraft:diamond", "create:netherite_backtank=minecraft:diamond", "create:netherite_diving_boots=minecraft:diamond", "caverns_and_chasms:necromium_sword=minecraft:diamond", "caverns_and_chasms:necromium_pickaxe=minecraft:diamond", "caverns_and_chasms:necromium_axe=minecraft:diamond", "caverns_and_chasms:necromium_shovel=minecraft:diamond", "caverns_and_chasms:necromium_hoe=minecraft:diamond", "caverns_and_chasms:necromium_helmet=minecraft:diamond", "caverns_and_chasms:necromium_chestplate=minecraft:diamond", "caverns_and_chasms:necromium_leggings=minecraft:diamond", "caverns_and_chasms:necromium_boots=minecraft:diamond", "caverns_and_chasms:necromium_knife=minecraft:diamond"]
 		"Unrepairable Items" = []
 		"Enable Jei Hints" = true
 
@@ -813,6 +816,8 @@
 		#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension,
 		#do "block|dimension", as we do for netherrack and end stone by default.
 		"Blocks To Replace" = ["minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:netherrack|minecraft:the_nether", "minecraft:end_stone|minecraft:the_end", "quark:limestone", "quark:jasper", "quark:slate"]
+		#If true, generate hints for JEI based on the config that shows all possible biomes. These may not be 100% accurate if you have unusual configs
+		"Generate Hints" = true
 
 		[world.big_stone_clusters.calcite]
 			Enabled = false
@@ -1184,6 +1189,10 @@
 		#Should a chunk have spikes, how many would the generator try to place
 		"Tries Per Chunk" = 4
 		"Big Spike Spawners" = true
+		#How many blocks deep do the spikes go into the ground
+		"Spike Depth" = 5
+		#The chance for any given Obsidian block in the spike to be Crying Obsidian (1 is 100%, 0 is 0%)
+		"Crying Obsidian Chance" = 0.05
 
 		[world.nether_obsidian_spikes.dimensions]
 			"Is Blacklist" = false
@@ -1607,7 +1616,7 @@
 		#The value of each shank of food.
 		#Tweak this when using mods like Hardcore Hunger which change that value.
 		"Food Divisor" = 2
-		"Show Saturation" = true
+		"Show Saturation" = false
 		"Food Compression Threshold" = 4
 		"Fuel Time Divisor" = 200
 		#Should item attributes be colored relative to your current equipped item?

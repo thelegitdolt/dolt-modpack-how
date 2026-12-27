@@ -1,0 +1,6 @@
+[
+  {
+    "inputs": ["nomansland:mycelium_sprouts"],
+    "output": "environmental:mycelium_sprouts"
+  }
+]

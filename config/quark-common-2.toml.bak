@@ -1,5 +1,5 @@
 [general]
-	"Enable 'q' Button" = true
+	"Enable 'q' Button" = false
 	"'q' Button on the Right" = false
 	"Disable Q Menu Effects" = false
 	#How many advancements deep you can see in the advancement screen. Vanilla is 2.
@@ -18,7 +18,7 @@
 	#Set to false to disable the popup message telling you that you can config quark in the q menu
 	"Enable Onboarding" = true
 	#The amount of slots the chest button system should seek when trying to figure out if a container should be eligible for them.
-	""environmental:blossom_woods,2,6,13,6b0303", "minecraft:swamp,2,7,14,0b3b10", "atmospheric:rainforest,3,9,16,9f24a3", "minecraft:jungle,3,8,15,36a300", "minecraft:badlands,4,11,18,964630", "minecraft:ice_spikes,4,10,17,adf5ff", "minecraft:mushroom_fields,5,12,19,696170"Chest Button Slot Target" = 27
+	"Chest Button Slot Target" = 27
 	#Set this to false to not show the Quark Programmer Art resource pack in the resource pack selection screen
 	"Generate Programmer Art" = true
 	#Set this to false to prevent Quark from ever disabling any vanilla data files. This will break certain modules, so only do this if you know what you're doing!
