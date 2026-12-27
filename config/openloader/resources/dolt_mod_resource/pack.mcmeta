@@ -16,6 +16,14 @@
 			{
 				"namespace": "dungeonsdelight",
 				"path": "texts/splashes"            
+			},
+			{
+				"namespace": "clayworks",
+				"path": "texts/blueprint/splashes"            
+			},
+			{
+				"namespace": "woodworks",
+				"path": "texts/blueprint/splashes"            
 			}
 		]    
 	}

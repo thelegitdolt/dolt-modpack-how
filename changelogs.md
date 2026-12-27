@@ -9,6 +9,7 @@
 - Fixed brewing stand fuel bar still showing up
 - made step height tweaks better
 - Made days and nights last 20 minutes like for real now (real not click bait)
+- Fixed sand paper recipes being overriden by suspicious sand recipes
 
 ### Carryon
 - Fixed carryon not letting you carry entities

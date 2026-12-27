@@ -124,12 +124,12 @@
 	#Set to 'true' for the weather to clear when players wake up in the morning as it does in vanilla.
 	#Set to 'false' to force weather to pass naturally. Adds realism when accelerateWeather is enabled.
 	#Note: This setting is ignored if game rule doWeatherCycle is false.
-	clearWeatherOnWake = true
+	clearWeatherOnWake = false
 	#When true, players are allowed to sleep at all times of day in dimensions controlled by Better Days.
 	#Note: Other mods may override this ability.
 	allowDaySleep = false
 	#When true, a clock is displayed in the sleep interface.
-	displayBedClock = true
+	displayBedClock = false
 	#The ratio of players in a dimension that must be sleeping to skip to morning.
 	#A value of 1 means all players must be sleeping, 0.5 means half the players must be sleeping, etc.
 	#A value of 0 effectively disables this feature.
@@ -156,7 +156,7 @@
 			#sleepingPlayers -> the number of players in the current dimension who were sleeping.
 			#totalPlayers -> the number of players in the current dimension (spectators are not counted).
 			#sleepingPercentage -> the percentage of players in the current dimension who are sleeping (does not include % symbol).
-			message = "§e§oTempus fugit!"
+			message = ""
 			#Sets where this message appears.
 			#Allowed Values: SYSTEM, GAME_INFO
 			type = "GAME_INFO"

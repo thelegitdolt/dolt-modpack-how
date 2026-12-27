@@ -84,3 +84,7 @@
 	[Vanilla.enchantments]
 		#If enchantments other than protection should be buffed. Experimental!
 		"Erm what the sigma" = true
+
+	[Vanilla.Players]
+		#Whether players can step up blocks unless they are sneaking which in case they cannot
+		"Step height changes" = true

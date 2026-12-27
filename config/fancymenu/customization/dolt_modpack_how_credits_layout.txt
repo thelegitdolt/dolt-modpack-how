@@ -429,7 +429,7 @@ element {
 
 element {
   interactable = true
-  source = - Author: Dolt (Me)%n%- Feedback, Extensive QA testing, Suggestions, Love: PoulpoTheOctopus%n%- Lucy Lucy, for making several modded materials trimmable%n%- Fusz, for the skull Recovery Compass texture%n%- Mloren0 from Enchanting Revised for the enchanting table retexture%n%- Shoutout to the regulars in MathSMP: ushank, water ore, tianyulong, aeternal, carmen, hibby, apocip%n%- My goat EvanBones for porting all the mods%n%- Team Abnormals, Peculiar Room, Vectorwing, Umpaz, Tutta, Alexander, Team Galena, Jaden, Mowzie, Mortusaar, MehVahd, and Moonflower, for making some of my favorite mods in this pack
+  source = - Author: Dolt (Me)%n%- Feedback, Extensive QA testing, Suggestions, Love: PoulpoTheOctopus%n%- Lucy Lucy, for making several modded materials trimmable%n%- Fusz, for the skull Recovery Compass texture%n%- Mloren0 from Enchanting Revised for the enchanting table retexture%n%- Shoutout to the regulars in MathSMP: ushank, water ore, tianyulong, aeternal, carmen, hibby, apocip%n%- My goat EvanBones for porting all the mods%n%- Peculiar Room, Vectorwing, Umpaz, Tutta, Alexander, Team Galena, Jaden, Mowzie, Mortusaar, MehVahd, and Moonflower, for making some of my favorite mods in this pack
   source_mode = direct
   shadow = true
   enable_scrolling = true
