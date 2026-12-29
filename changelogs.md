@@ -1,3 +1,21 @@
+# 2.2.0
+
+# Tweaks
+
+### Atmospheric
+- Nerfs hunger given by sorbets
+
+### No Man's Land
+- Made trail mixes craftable with AC pine nuts + Spawn roasted sunflowers seeds
+
+### Upgrade Aquatic
+- Removed restfulness potions (ominous phantoms exist already)
+
+### Misc
+- Fixed Applied Quotient Topology working when you change dimensions
+- Fixed toolboxes being able to contain arbitary shulker boxes
+- Gold tools now have stone-level harvesting, so they cannot break diamond ores
+
 # 2.1.1 Hotfix
 
 # Mods

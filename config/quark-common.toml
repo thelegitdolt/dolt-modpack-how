@@ -613,7 +613,7 @@
 		#Allowed values: [0,)
 		"Fortune Level" = 2
 		#Allowed values: [0,4]
-		"Harvest Level" = 2
+		"Harvest Level" = 1
 		"Display Baked Enchantments In Tooltip" = true
 		"Italic Tooltip" = true
 		#Enchantments other than Gold's Fortune/Looting to bake into items. Format is "item+enchant@level", such as "minecraft:stick+minecraft:sharpness@10".

@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove_potion",
+        "items": [
+            "upgrade_aquatic:restfulness",
+            "upgrade_aquatic:restfulness_strong"
+        ]
+    }
+]

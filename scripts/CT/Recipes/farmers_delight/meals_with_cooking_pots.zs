@@ -15,13 +15,5 @@ craftingTable.removeByName("alexscaves:vesper_stew");
     <constant:farmersdelight:cooking_pot_recipe_book_tab:meals>,
     <item:minecraft:bowl>, 1.0, 200);
 
-val all_weird_things = [
-    "abnormals_delight:adzuki_curry"
-];
-
-for thing in all_weird_things {
-    craftingTable.removeByName(thing);
-}
-
 
 DebugUtil.endScript("recipes/farmers_delight/meals_with_cooking_pots"); 
