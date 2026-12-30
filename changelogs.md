@@ -3,10 +3,14 @@
 # Tweaks
 
 ### Atmospheric
-- Nerfs hunger given by sorbets
+- Orange & Passionfruit Sorbets now give 2 hearts, down from 4
+
+### Neapolitan
+- Removed adzuki completely. Goodbye adzuki.
 
 ### No Man's Land
 - Made trail mixes craftable with AC pine nuts + Spawn roasted sunflowers seeds
+- Fixed cobble bricks outputing 1 instead of 8
 
 ### Upgrade Aquatic
 - Removed restfulness potions (ominous phantoms exist already)
@@ -15,6 +19,7 @@
 - Fixed Applied Quotient Topology working when you change dimensions
 - Fixed toolboxes being able to contain arbitary shulker boxes
 - Gold tools now have stone-level harvesting, so they cannot break diamond ores
+- Golden Carrots now restore 2 hearts, up from 1.5
 
 # 2.1.1 Hotfix
 
