@@ -10,7 +10,7 @@ scrolling = true
 hold = "HOLD"
 # If a copy of the runtime resourcepack should be generated
 # default: false
-runtime_asset_generation = false
+runtime_asset_generation = true
 # If a small indicator on menu items with shapes should be displayed
 # default: true
 shape_indicator = true

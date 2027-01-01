@@ -5,17 +5,24 @@
 ### Atmospheric
 - Orange & Passionfruit Sorbets now give 2 hearts, down from 4
 
+### Heart Crystals
+- Made cupid arrows craft 2
+
 ### Neapolitan
 - Tolerable Creepies now heal you if they explode in a strawberry bush
 - Removed adzuki completely. Goodbye adzuki.
 
 ### No Man's Land
 - Made trail mixes craftable with AC pine nuts + Spawn roasted sunflowers seeds
+- Trimmed planks now belong to the same Clutter no more item group as planks
 - Fixed cobble bricks outputing 1 instead of 8
 - Fixed there being very much lodestone recipes
 
 ### Upgrade Aquatic
 - Removed restfulness potions (ominous phantoms exist already)
+
+### Woodworks
+- Removed woodworks boards
 
 ### Misc
 - Fixed Applied Quotient Topology working when you change dimensions

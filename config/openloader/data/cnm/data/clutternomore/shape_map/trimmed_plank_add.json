@@ -1,0 +1,11 @@
+{
+    "priority": 500,
+    "add": {
+      "/(?<ns>[^:]+):(?<wood>.+)_planks/":  {
+        "shapes": [
+          "nomansland:trimmed_${wood}_planks",
+          "everycomp:nml/${ns}/trimmed_${wood}_planks"
+        ]
+      }
+    }
+}
