@@ -17,6 +17,13 @@
       "action": "DENY"
     },
     {
+      "name": "blockstate stuff",
+      "enabled": true,
+      "type": "MESSAGE_REGEX",
+      "pattern": "Exception loading blockstate definition:",
+      "action": "DENY"
+    },
+    {
       "name": "quark composting stuff",
       "enabled": true,
       "type": "MESSAGE_REGEX",

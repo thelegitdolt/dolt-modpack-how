@@ -1,0 +1,7 @@
+{
+  //-----[General]------
+
+      //Toggles RunicLib's custom commands
+      //(default: true)
+      "rlCommands": true
+}

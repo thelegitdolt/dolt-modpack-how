@@ -3,7 +3,7 @@ DebugUtil.startScript("recipes/minecraft/lodestone");
 
 val thing = <item:minecraft:chiseled_stone_bricks>;
 
-craftingTable.removeByName("minecraft:lodestone");
+craftingTable.removeByName("nomansland:lodestone");
 
 
 craftingTable.addShaped("lodestone_not_stupid", <item:minecraft:lodestone>, [

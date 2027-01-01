@@ -6,11 +6,13 @@
 - Orange & Passionfruit Sorbets now give 2 hearts, down from 4
 
 ### Neapolitan
+- Tolerable Creepies now heal you if they explode in a strawberry bush
 - Removed adzuki completely. Goodbye adzuki.
 
 ### No Man's Land
 - Made trail mixes craftable with AC pine nuts + Spawn roasted sunflowers seeds
 - Fixed cobble bricks outputing 1 instead of 8
+- Fixed there being very much lodestone recipes
 
 ### Upgrade Aquatic
 - Removed restfulness potions (ominous phantoms exist already)

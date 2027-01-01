@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Advancements to byebye",
+    "pack_format": 15
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "subterrous",
+        "path": "advancement/root"            
+      }
+    ]    
+  }
+}
