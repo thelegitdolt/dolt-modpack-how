@@ -111,6 +111,14 @@
       "title": "Subterrous",
       "icon": "subterrous:throwing_pick",
       "background": "minecraft:textures/block/deepslate.png"
+    },
+    "caverns_and_chasms:adventure/break_item_atoning": {
+      "title": "Atone-Deaf",
+      "icon": "caverns_and_chasms:atoning_table"
+    },
+    "caverns_and_chasms:adventure/repair_pants_with_zirconia": {
+      "title": "Do You Like How I Dance?",
+      "icon": "minecraft:diamond_leggings"
     }
   }
 }

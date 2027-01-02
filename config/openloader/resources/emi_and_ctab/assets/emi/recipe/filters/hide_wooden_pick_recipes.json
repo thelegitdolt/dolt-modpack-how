@@ -1,0 +1,19 @@
+{
+  "filters": [
+    {
+      "id": "emi:/crafting/repairing/minecraft/wooden_pickaxe"
+    },
+    {
+      "id": "emi:/anvil/repairing/material/minecraft/wooden_pickaxe/minecraft/oak_planks"
+    },
+    {
+      "id": "emi:/anvil/repairing/tool/minecraft/wooden_pickaxe"
+    },
+    {
+      "id": "emi:/grindstone/repairing/minecraft/wooden_pickaxe"
+    },
+    {
+      "id": "emi:/grindstone/disenchanting/tool/minecraft/wooden_pickaxe"
+    }
+  ]
+}

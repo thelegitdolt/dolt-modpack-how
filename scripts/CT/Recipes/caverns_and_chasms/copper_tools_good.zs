@@ -4,6 +4,7 @@ import crafttweaker.api.item.IItemStack;
 
 val stick = <item:minecraft:stick>;
 val ing = <item:create:copper_sheet>;
+val block = <item:minecraft:chiseled_copper>;
 
 
 
@@ -43,25 +44,25 @@ craftingTable.addShaped("john_copper_knife_knife_good", knife, [
 
 val helmet = <item:caverns_and_chasms:copper_helmet>;
     craftingTable.addShaped("john_copper_copper_helmet_good", helmet, [
-        [ing, ing, ing], [ing, RUtil.air, ing]
+        [ing, block, ing], [ing, RUtil.air, ing]
     ]);
 
 
 val chestplate = <item:caverns_and_chasms:copper_chestplate>;
     craftingTable.addShaped("john_copper_copper_chestplate_good", chestplate, [
-        [ing, RUtil.air, ing], [ing, ing, ing], [ing, ing, ing]
+        [ing, RUtil.air, ing], [ing, block, ing], [ing, ing, ing]
     ]);
 
 
 val leggings = <item:caverns_and_chasms:copper_leggings>;
     craftingTable.addShaped("john_copper_copper_leggings_good", leggings, [
-        [ing, ing, ing], [ing, RUtil.air, ing], [ing, RUtil.air, ing]
+        [ing, block, ing], [ing, RUtil.air, ing], [ing, RUtil.air, ing]
     ]);
 
 
 val boots = <item:caverns_and_chasms:copper_boots>;
     craftingTable.addShaped("john_copper_copper_boots_good", boots, [
-        [ing, RUtil.air, ing], [ing, RUtil.air, ing]
+        [RUtil.air, block, RUtil.air], [ing, RUtil.air, ing], [ing, RUtil.air, ing]
     ]);
 
 for i in CUtil.coppers {

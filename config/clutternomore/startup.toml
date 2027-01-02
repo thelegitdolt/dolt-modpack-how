@@ -18,7 +18,7 @@ vertical_steps = false
 recipe_fixes = true
 # If shapes should inherit their parent block's loot table
 # default: true
-inherit_loot_tables = true
+inherit_loot_tables = false
 # If detailed warnings should be logged for development purposes
 # default: false
 detailed_logs = false

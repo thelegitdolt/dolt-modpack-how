@@ -8,7 +8,13 @@
       {
         "namespace": "subterrous",
         "path": "advancement/root"            
-      }
+      },
+      { "namespace": "horseman", "path": "advancement/husbandry/summon_horse" },
+      { "namespace": "caverns_and_chasms", "path": "advancement/adventure/atone_item" },
+      { "namespace": "caverns_and_chasms", "path": "advancement/adventure/bejeweled_anvil_repair" },
+      { "namespace": "caverns_and_chasms", "path": "advancement/adventure/repair_with_zirconia" },
+      { "namespace": "caverns_and_chasms", "path": "advancement/adventure/break_item_atoning" },
+      { "namespace": "caverns_and_chasms", "path": "advancement/adventure/repair_pants_with_zirconia" }
     ]    
   }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:minecraft:wooden_pickaxe"
+  ],
+  "text": "info.dolt_modpack_how.wooden_pickaxe"
+}

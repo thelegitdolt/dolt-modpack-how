@@ -1,12 +1,22 @@
 # 2.2.0
 
+# Mods
+- Removed Property Modifier; moved all of its features to Doltagen. This fixes the massive startup lag. 
+- Updated doltastic enchantments so it works with newest immersive enchanting
+
 # Tweaks
+
+### Aeronautics
+- Fixed gyroscopic mechanisms being uncraftable
 
 ### Atmospheric
 - Orange & Passionfruit Sorbets now give 2 hearts, down from 4
 
 ### Heart Crystals
 - Made cupid arrows craft 2
+
+### Horseman
+- Remove horseman copper horns
 
 ### Neapolitan
 - Tolerable Creepies now heal you if they explode in a strawberry bush
@@ -18,6 +28,11 @@
 - Fixed cobble bricks outputing 1 instead of 8
 - Fixed there being very much lodestone recipes
 
+### Subterrous
+- Unremoved gem torch
+- Made marl drop themselves + craft into 4 marl balls a la clay
+- Removed some disabled integration items
+
 ### Upgrade Aquatic
 - Removed restfulness potions (ominous phantoms exist already)
 
@@ -25,8 +40,11 @@
 - Removed woodworks boards
 
 ### Misc
+- Every cooked meats give 3/2 hearts of hunger. 
+- Every cooked fish restores 1 heart of hunger. 
+- Awkward potions can now be brewed using nether wart and awkward residue again. However, they do not do anything. 
 - Fixed Applied Quotient Topology working when you change dimensions
-- Fixed toolboxes being able to contain arbitary shulker boxes
+- Fixed toolboxes being able to contain arbitary shulker box-like items
 - Gold tools now have stone-level harvesting, so they cannot break diamond ores
 - Golden Carrots now restore 2 hearts, up from 1.5
 

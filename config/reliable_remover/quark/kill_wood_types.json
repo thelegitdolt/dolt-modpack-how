@@ -6,6 +6,7 @@
             "quark:.*_leaf_carpet",
 
             "everycomp:q/.*_leaf_carpet",
+            "everycomp:q/.*_ladder",
             "everycomp:q/.*/hollow_.*_log",
 
             "quark:.*trumpet.*",

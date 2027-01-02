@@ -33,8 +33,8 @@ def deepFind(path: str, pred: Callable[[str], bool]):
             yield from deepFind(absolute_path, pred)
 
         elif pred(absolute_path):
-            yield name
+            yield path + "/" + name
 
 if __name__ == '__main__':
-    a = f"{paths.test_modpack}/config/reliable_remover"
-    print(list(search(a, lambda name, content: "autumnity" in content)))
+    a = f"/Users/drewgame/Desktop/Raspberry Flavoured-3.3.1"
+    print(list(deepFind(a, lambda name: "shear" in name)))
